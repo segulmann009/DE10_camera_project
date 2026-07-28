@@ -1,0 +1,3672 @@
+
+masterCODE.elf:     file format elf32-littlenios2
+masterCODE.elf
+architecture: nios2:r1, flags 0x00000112:
+EXEC_P, HAS_SYMS, D_PAGED
+start address 0x00000020
+
+Program Header:
+    LOAD off    0x00001000 vaddr 0x00000000 paddr 0x00000000 align 2**12
+         filesz 0x00000020 memsz 0x00000020 flags r-x
+    LOAD off    0x00001020 vaddr 0x00000020 paddr 0x00000020 align 2**12
+         filesz 0x00001ae4 memsz 0x00001ae4 flags r-x
+    LOAD off    0x00002b04 vaddr 0x00001b04 paddr 0x00001c0c align 2**12
+         filesz 0x00000108 memsz 0x00000108 flags rw-
+    LOAD off    0x00002d14 vaddr 0x00001d14 paddr 0x00001d14 align 2**12
+         filesz 0x00000000 memsz 0x00000010 flags rw-
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .entry        00000020  00000000  00000000  00001000  2**5
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .exceptions   00000000  00000020  00000020  00002c0c  2**0
+                  CONTENTS
+  2 .text         00001894  00000020  00000020  00001020  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  3 .rodata       00000250  000018b4  000018b4  000028b4  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  4 .rwdata       00000108  00001b04  00001c0c  00002b04  2**2
+                  CONTENTS, ALLOC, LOAD, DATA, SMALL_DATA
+  5 .bss          00000010  00001d14  00001d14  00002d14  2**2
+                  ALLOC, SMALL_DATA
+  6 .sdramCONTROLLER 00000000  00001d24  00001d24  00002c0c  2**0
+                  CONTENTS
+  7 .comment      00000023  00000000  00000000  00002c0c  2**0
+                  CONTENTS, READONLY
+  8 .debug_aranges 00000330  00000000  00000000  00002c30  2**3
+                  CONTENTS, READONLY, DEBUGGING
+  9 .debug_info   000051e8  00000000  00000000  00002f60  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_abbrev 00001b0a  00000000  00000000  00008148  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_line   00001dfb  00000000  00000000  00009c52  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_frame  0000052c  00000000  00000000  0000ba50  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 13 .debug_str    00001350  00000000  00000000  0000bf7c  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 14 .debug_loc    0000277e  00000000  00000000  0000d2cc  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 15 .debug_alt_sim_info 00000030  00000000  00000000  0000fa4c  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 16 .debug_ranges 00000518  00000000  00000000  0000fa80  2**3
+                  CONTENTS, READONLY, DEBUGGING
+ 17 .thread_model 00000003  00000000  00000000  000112d2  2**0
+                  CONTENTS, READONLY
+ 18 .cpu          0000000a  00000000  00000000  000112d5  2**0
+                  CONTENTS, READONLY
+ 19 .qsys         00000001  00000000  00000000  000112df  2**0
+                  CONTENTS, READONLY
+ 20 .simulation_enabled 00000001  00000000  00000000  000112e0  2**0
+                  CONTENTS, READONLY
+ 21 .stderr_dev   0000000a  00000000  00000000  000112e1  2**0
+                  CONTENTS, READONLY
+ 22 .stdin_dev    0000000a  00000000  00000000  000112eb  2**0
+                  CONTENTS, READONLY
+ 23 .stdout_dev   0000000a  00000000  00000000  000112f5  2**0
+                  CONTENTS, READONLY
+ 24 .sopc_system_name 00000019  00000000  00000000  000112ff  2**0
+                  CONTENTS, READONLY
+ 25 .quartus_project_dir 00000026  00000000  00000000  00011318  2**0
+                  CONTENTS, READONLY
+ 26 .jdi          00010d9f  00000000  00000000  0001133e  2**0
+                  CONTENTS, READONLY
+ 27 .sopcinfo     000bf023  00000000  00000000  000220dd  2**0
+                  CONTENTS, READONLY
+SYMBOL TABLE:
+00000000 l    d  .entry	00000000 .entry
+00000020 l    d  .exceptions	00000000 .exceptions
+00000020 l    d  .text	00000000 .text
+000018b4 l    d  .rodata	00000000 .rodata
+00001b04 l    d  .rwdata	00000000 .rwdata
+00001d14 l    d  .bss	00000000 .bss
+00001d24 l    d  .sdramCONTROLLER	00000000 .sdramCONTROLLER
+00000000 l    d  .comment	00000000 .comment
+00000000 l    d  .debug_aranges	00000000 .debug_aranges
+00000000 l    d  .debug_info	00000000 .debug_info
+00000000 l    d  .debug_abbrev	00000000 .debug_abbrev
+00000000 l    d  .debug_line	00000000 .debug_line
+00000000 l    d  .debug_frame	00000000 .debug_frame
+00000000 l    d  .debug_str	00000000 .debug_str
+00000000 l    d  .debug_loc	00000000 .debug_loc
+00000000 l    d  .debug_alt_sim_info	00000000 .debug_alt_sim_info
+00000000 l    d  .debug_ranges	00000000 .debug_ranges
+00000000 l    df *ABS*	00000000 ../masterCODE_bsp//obj/HAL/src/crt0.o
+00000068 l       .text	00000000 alt_after_alt_main
+00000000 l    df *ABS*	00000000 hello_world_small.c
+0000006c l     F .text	00000054 grayscale_pixel
+000000c0 l     F .text	00000044 print_quad_rotation
+00000104 l     F .text	00000044 print_single_mode
+00000148 l     F .text	00000350 processed_pixel
+00000000 l    df *ABS*	00000000 lib2-divmod.c
+00000000 l    df *ABS*	00000000 printf.c
+00000000 l    df *ABS*	00000000 vfprintf.c
+00000d6c l     F .text	0000006c print_repeat
+00000000 l    df *ABS*	00000000 fvwrite_small_dev.c
+00000000 l    df *ABS*	00000000 impure.c
+00001b04 l     O .rwdata	000000e0 impure_data
+00000000 l    df *ABS*	00000000 strlen.c
+00000000 l    df *ABS*	00000000 writer.c
+00000000 l    df *ABS*	00000000 int_errno.c
+00000000 l    df *ABS*	00000000 alt_load.c
+00000000 l    df *ABS*	00000000 alt_main.c
+00000000 l    df *ABS*	00000000 alt_putstr.c
+00000000 l    df *ABS*	00000000 alt_write.c
+00000000 l    df *ABS*	00000000 alt_sys_init.c
+00001be4 l     O .rwdata	00000010 mutex
+00000000 l    df *ABS*	00000000 altera_avalon_jtag_uart_write.c
+00000000 l    df *ABS*	00000000 altera_avalon_mutex.c
+00000000 l    df *ABS*	00000000 alt_dcache_flush_all.c
+00000000 l    df *ABS*	00000000 alt_dev_llist_insert.c
+00000000 l    df *ABS*	00000000 alt_errno.c
+00000000 l    df *ABS*	00000000 alt_find_dev.c
+00000000 l    df *ABS*	00000000 alt_icache_flush_all.c
+00000000 l    df *ABS*	00000000 altera_nios2_gen2_irq.c
+00000000 l    df *ABS*	00000000 alt_icache_flush.c
+00000000 l    df *ABS*	00000000 memcmp.c
+00001524 g     F .text	0000002c alt_main
+00001c0c g       *ABS*	00000000 __flash_rwdata_start
+00000d20 g     F .text	0000004c printf
+000016c0 g     F .text	00000028 altera_avalon_mutex_trylock
+00001550 g     F .text	00000038 alt_putstr
+00001844 g     F .text	00000008 altera_nios2_gen2_irq_init
+00000000 g     F .entry	0000001c __reset
+00001708 g     F .text	00000028 altera_avalon_mutex_is_mine
+00000020 g       *ABS*	00000000 __flash_exceptions_start
+00001d14 g     O .bss	00000004 errno
+00001d1c g     O .bss	00000004 alt_argv
+00009bf4 g       *ABS*	00000000 _gp
+000017c4 g     F .text	00000074 alt_find_dev
+00000ce4 g     F .text	0000003c _printf_r
+00000c28 g     F .text	00000064 .hidden __udivsi3
+00000000 g       *ABS*	00000000 __alt_mem_sdramCONTROLLER
+0000184c g     F .text	00000038 alt_icache_flush
+00001730 g     F .text	00000010 altera_avalon_mutex_first_lock
+00001bf4 g     O .rwdata	00000004 _global_impure_ptr
+00001d24 g       *ABS*	00000000 __bss_end
+0000164c g     F .text	0000004c altera_avalon_mutex_open
+00001740 g     F .text	00000018 alt_dcache_flush_all
+00001c0c g       *ABS*	00000000 __ram_rwdata_end
+00001588 g     F .text	00000060 write
+00001c00 g     O .rwdata	00000008 alt_mutex_list
+00001b04 g       *ABS*	00000000 __ram_rodata_end
+00000c8c g     F .text	00000058 .hidden __umodsi3
+00001d24 g       *ABS*	00000000 end
+00100000 g       *ABS*	00000000 __alt_stack_pointer
+00001618 g     F .text	00000034 altera_avalon_jtag_uart_write
+00000dd8 g     F .text	00000524 ___vfprintf_internal_r
+00000020 g     F .text	0000004c _start
+00001608 g     F .text	00000010 alt_sys_init
+000016e8 g     F .text	00000020 altera_avalon_mutex_unlock
+00001b04 g       *ABS*	00000000 __ram_rwdata_start
+000018b4 g       *ABS*	00000000 __ram_rodata_start
+00001884 g     F .text	00000030 memcmp
+00001d24 g       *ABS*	00000000 __alt_stack_base
+00001758 g     F .text	0000006c alt_dev_llist_insert
+00001318 g     F .text	000000b8 __sfvwrite_small_dev
+00001d14 g       *ABS*	00000000 __bss_start
+00000498 g     F .text	00000698 main
+00001d18 g     O .bss	00000004 alt_envp
+0000169c g     F .text	00000024 altera_avalon_mutex_lock
+00001c08 g     O .rwdata	00000004 alt_errno
+00000b30 g     F .text	00000084 .hidden __divsi3
+00001bfc g     O .rwdata	00000004 masterJTAG
+000018b4 g       *ABS*	00000000 __flash_rodata_start
+000015e8 g     F .text	00000020 alt_irq_init
+000013ec g     F .text	00000058 _write_r
+00001bf8 g     O .rwdata	00000004 _impure_ptr
+00001d20 g     O .bss	00000004 alt_argc
+00000020 g       *ABS*	00000000 __ram_exceptions_start
+00001c0c g       *ABS*	00000000 _edata
+00001d24 g       *ABS*	00000000 _end
+00000020 g       *ABS*	00000000 __ram_exceptions_end
+00000bb4 g     F .text	00000074 .hidden __modsi3
+00100000 g       *ABS*	00000000 __alt_data_end
+0000001c g       .entry	00000000 _exit
+000013d0 g     F .text	0000001c strlen
+00001838 g     F .text	0000000c alt_icache_flush_all
+000012fc g     F .text	0000001c __vfprintf_internal
+00001698 g     F .text	00000004 altera_avalon_mutex_close
+00001444 g     F .text	000000e0 alt_load
+
+
+
+Disassembly of section .entry:
+
+00000000 <__reset>:
+#if NIOS2_ICACHE_SIZE > 0 && defined(ALT_ALLOW_CODE_AT_RESET) && (!defined(ALT_SIM_OPTIMIZE) || defined(NIOS2_ECC_PRESENT))
+    /* Assume the instruction cache size is always a power of two. */
+#if NIOS2_ICACHE_SIZE > 0x8000
+    movhi r2, %hi(NIOS2_ICACHE_SIZE)
+#else
+    movui r2, NIOS2_ICACHE_SIZE
+   0:	00840014 	movui	r2,4096
+#endif
+
+0:
+    initi r2
+   4:	1001483a 	initi	r2
+    addi r2, r2, -NIOS2_ICACHE_LINE_SIZE
+   8:	10bff804 	addi	r2,r2,-32
+    bgt r2, zero, 0b
+   c:	00bffd16 	blt	zero,r2,4 <__alt_data_end+0xfff00004>
+ * Jump to the _start entry point in the .text section if reset code
+ * is allowed or if optimizing for RTL simulation.
+ */
+#if defined(ALT_ALLOW_CODE_AT_RESET) || defined(ALT_SIM_OPTIMIZE)
+    /* Jump to the _start entry point in the .text section. */
+    movhi r1, %hi(_start)
+  10:	00400034 	movhi	at,0
+    ori r1, r1, %lo(_start)
+  14:	08400814 	ori	at,at,32
+    jmp r1
+  18:	0800683a 	jmp	at
+
+0000001c <_exit>:
+  1c:	00000000 	call	0 <__reset>
+
+Disassembly of section .text:
+
+00000020 <_start>:
+
+    /* Assume the data cache size is always a power of two. */
+#if NIOS2_DCACHE_SIZE > 0x8000
+    movhi r2, %hi(NIOS2_DCACHE_SIZE)
+#else
+    movui r2, NIOS2_DCACHE_SIZE
+      20:	00820014 	movui	r2,2048
+#endif
+
+0:
+    initd 0(r2)
+      24:	10000033 	initd	0(r2)
+#ifdef NIOS2_ECC_PRESENT
+    addi r2, r2, -4
+#else
+    addi r2, r2, -NIOS2_DCACHE_LINE_SIZE
+      28:	10bff804 	addi	r2,r2,-32
+#endif
+    bgt r2, zero, 0b
+      2c:	00bffd16 	blt	zero,r2,24 <__alt_data_end+0xfff00024>
+
+    /*
+     * Now that the caches are initialized, set up the stack pointer and global pointer.
+     * The values provided by the linker are assumed to be correctly aligned.
+     */
+    movhi sp, %hi(__alt_stack_pointer)
+      30:	06c00434 	movhi	sp,16
+    ori sp, sp, %lo(__alt_stack_pointer)
+      34:	dec00014 	ori	sp,sp,0
+    movhi gp, %hi(_gp)
+      38:	06800034 	movhi	gp,0
+    ori gp, gp, %lo(_gp)
+      3c:	d6a6fd14 	ori	gp,gp,39924
+ */
+#ifndef ALT_SIM_OPTIMIZE
+    /* Log that the BSS is about to be cleared. */
+    ALT_LOG_PUTS(alt_log_msg_bss)
+
+    movhi r2, %hi(__bss_start)
+      40:	00800034 	movhi	r2,0
+    ori r2, r2, %lo(__bss_start)
+      44:	10874514 	ori	r2,r2,7444
+
+    movhi r3, %hi(__bss_end)
+      48:	00c00034 	movhi	r3,0
+    ori r3, r3, %lo(__bss_end)
+      4c:	18c74914 	ori	r3,r3,7460
+
+    beq r2, r3, 1f
+      50:	10c00326 	beq	r2,r3,60 <_start+0x40>
+
+0:
+    stw zero, (r2)
+      54:	10000015 	stw	zero,0(r2)
+    addi r2, r2, 4
+      58:	10800104 	addi	r2,r2,4
+    bltu r2, r3, 0b
+      5c:	10fffd36 	bltu	r2,r3,54 <__alt_data_end+0xfff00054>
+     * section aren't defined until alt_load() has been called).
+     */
+    mov   et, zero
+#endif
+
+    call alt_load
+      60:	00014440 	call	1444 <alt_load>
+
+    /* Log that alt_main is about to be called. */
+    ALT_LOG_PUTS(alt_log_msg_alt_main)
+
+    /* Call the C entry point. It should never return. */
+    call alt_main
+      64:	00015240 	call	1524 <alt_main>
+
+00000068 <alt_after_alt_main>:
+
+    /* Wait in infinite loop in case alt_main does return. */
+alt_after_alt_main:
+    br alt_after_alt_main
+      68:	003fff06 	br	68 <__alt_data_end+0xfff00068>
+
+0000006c <grayscale_pixel>:
+static int is_neutral_tilt(int value) {
+    return value > -NEUTRAL_THRESHOLD && value < NEUTRAL_THRESHOLD;
+}
+
+static alt_u8 get_red(int x, int y, int width) {
+    return RED_BUF[y * width + x] & 0x0F;
+      6c:	298b383a 	mul	r5,r5,r6
+      70:	00a02434 	movhi	r2,32912
+      74:	2909883a 	add	r4,r5,r4
+      78:	2085883a 	add	r2,r4,r2
+
+    /*
+     * Integer approximation of:
+     * grayscale = 0.299R + 0.587G + 0.114B
+     */
+    return (77 * r + 150 * g + 29 * b) >> 8;
+      7c:	10800003 	ldbu	r2,0(r2)
+static alt_u8 get_green(int x, int y, int width) {
+    return GREEN_BUF[y * width + x] & 0x0F;
+}
+
+static alt_u8 get_blue(int x, int y, int width) {
+    return BLUE_BUF[y * width + x] & 0x0F;
+      80:	01602534 	movhi	r5,32916
+
+    /*
+     * Integer approximation of:
+     * grayscale = 0.299R + 0.587G + 0.114B
+     */
+    return (77 * r + 150 * g + 29 * b) >> 8;
+      84:	108003cc 	andi	r2,r2,15
+      88:	10c01364 	muli	r3,r2,77
+static alt_u8 get_red(int x, int y, int width) {
+    return RED_BUF[y * width + x] & 0x0F;
+}
+
+static alt_u8 get_green(int x, int y, int width) {
+    return GREEN_BUF[y * width + x] & 0x0F;
+      8c:	00a024b4 	movhi	r2,32914
+      90:	2085883a 	add	r2,r4,r2
+
+    /*
+     * Integer approximation of:
+     * grayscale = 0.299R + 0.587G + 0.114B
+     */
+    return (77 * r + 150 * g + 29 * b) >> 8;
+      94:	10800003 	ldbu	r2,0(r2)
+static alt_u8 get_green(int x, int y, int width) {
+    return GREEN_BUF[y * width + x] & 0x0F;
+}
+
+static alt_u8 get_blue(int x, int y, int width) {
+    return BLUE_BUF[y * width + x] & 0x0F;
+      98:	2149883a 	add	r4,r4,r5
+
+    /*
+     * Integer approximation of:
+     * grayscale = 0.299R + 0.587G + 0.114B
+     */
+    return (77 * r + 150 * g + 29 * b) >> 8;
+      9c:	108003cc 	andi	r2,r2,15
+      a0:	108025a4 	muli	r2,r2,150
+      a4:	1885883a 	add	r2,r3,r2
+      a8:	20c00003 	ldbu	r3,0(r4)
+      ac:	18c003cc 	andi	r3,r3,15
+      b0:	18c00764 	muli	r3,r3,29
+      b4:	10c5883a 	add	r2,r2,r3
+}
+      b8:	1004d23a 	srli	r2,r2,8
+      bc:	f800283a 	ret
+
+000000c0 <print_quad_rotation>:
+        alt_putstr("Single mode: Edge detection\n");
+    }
+}
+
+static void print_quad_rotation(int quad_rotation) {
+    if (quad_rotation == 0) {
+      c0:	2000031e 	bne	r4,zero,d0 <print_quad_rotation+0x10>
+        alt_putstr("Quad rotation 0: TL=Original, TR=Flipped, BL=Blurred, BR=Edge\n");
+      c4:	01000034 	movhi	r4,0
+      c8:	21062d04 	addi	r4,r4,6324
+      cc:	00000c06 	br	100 <print_quad_rotation+0x40>
+    }
+    else if (quad_rotation == 1) {
+      d0:	00800044 	movi	r2,1
+      d4:	2080031e 	bne	r4,r2,e4 <print_quad_rotation+0x24>
+        alt_putstr("Quad rotation 1: TL=Blurred, TR=Original, BL=Edge, BR=Flipped\n");
+      d8:	01000034 	movhi	r4,0
+      dc:	21063d04 	addi	r4,r4,6388
+      e0:	00000706 	br	100 <print_quad_rotation+0x40>
+    }
+    else if (quad_rotation == 2) {
+      e4:	00800084 	movi	r2,2
+      e8:	2080031e 	bne	r4,r2,f8 <print_quad_rotation+0x38>
+        alt_putstr("Quad rotation 2: TL=Edge, TR=Blurred, BL=Flipped, BR=Original\n");
+      ec:	01000034 	movhi	r4,0
+      f0:	21064d04 	addi	r4,r4,6452
+      f4:	00000206 	br	100 <print_quad_rotation+0x40>
+    }
+    else {
+        alt_putstr("Quad rotation 3: TL=Flipped, TR=Edge, BL=Original, BR=Blurred\n");
+      f8:	01000034 	movhi	r4,0
+      fc:	21065d04 	addi	r4,r4,6516
+     100:	00015501 	jmpi	1550 <alt_putstr>
+
+00000104 <print_single_mode>:
+        return 2;
+    }
+}
+
+static void print_single_mode(int mode) {
+    if (mode == 0) {
+     104:	2000031e 	bne	r4,zero,114 <print_single_mode+0x10>
+        alt_putstr("Single mode: Original\n");
+     108:	01000034 	movhi	r4,0
+     10c:	21066d04 	addi	r4,r4,6580
+     110:	00000c06 	br	144 <print_single_mode+0x40>
+    }
+    else if (mode == 1) {
+     114:	00800044 	movi	r2,1
+     118:	2080031e 	bne	r4,r2,128 <print_single_mode+0x24>
+        alt_putstr("Single mode: Flipped\n");
+     11c:	01000034 	movhi	r4,0
+     120:	21067304 	addi	r4,r4,6604
+     124:	00000706 	br	144 <print_single_mode+0x40>
+    }
+    else if (mode == 2) {
+     128:	00800084 	movi	r2,2
+     12c:	2080031e 	bne	r4,r2,13c <print_single_mode+0x38>
+        alt_putstr("Single mode: Blurred\n");
+     130:	01000034 	movhi	r4,0
+     134:	21067904 	addi	r4,r4,6628
+     138:	00000206 	br	144 <print_single_mode+0x40>
+    }
+    else {
+        alt_putstr("Single mode: Edge detection\n");
+     13c:	01000034 	movhi	r4,0
+     140:	21067f04 	addi	r4,r4,6652
+     144:	00015501 	jmpi	1550 <alt_putstr>
+
+00000148 <processed_pixel>:
+    }
+
+    return pack_pixel(15, 15, 15);
+}
+
+static alt_u16 processed_pixel(int image_mode, int x, int y, int width, int height) {
+     148:	defff404 	addi	sp,sp,-48
+     14c:	dfc00b15 	stw	ra,44(sp)
+     150:	df000a15 	stw	fp,40(sp)
+     154:	ddc00915 	stw	r23,36(sp)
+     158:	dd800815 	stw	r22,32(sp)
+     15c:	dd400715 	stw	r21,28(sp)
+     160:	dd000615 	stw	r20,24(sp)
+     164:	dcc00515 	stw	r19,20(sp)
+     168:	dc800415 	stw	r18,16(sp)
+     16c:	dc400315 	stw	r17,12(sp)
+     170:	dc000215 	stw	r16,8(sp)
+     174:	d8800c17 	ldw	r2,48(sp)
+    if (image_mode == 0) {
+     178:	2000031e 	bne	r4,zero,188 <processed_pixel+0x40>
+static int is_neutral_tilt(int value) {
+    return value > -NEUTRAL_THRESHOLD && value < NEUTRAL_THRESHOLD;
+}
+
+static alt_u8 get_red(int x, int y, int width) {
+    return RED_BUF[y * width + x] & 0x0F;
+     17c:	31cf383a 	mul	r7,r6,r7
+     180:	394b883a 	add	r5,r7,r5
+     184:	00000806 	br	1a8 <processed_pixel+0x60>
+
+static alt_u16 processed_pixel(int image_mode, int x, int y, int width, int height) {
+    if (image_mode == 0) {
+        return original_pixel(x, y, width);
+    }
+    else if (image_mode == 1) {
+     188:	00c00044 	movi	r3,1
+     18c:	20c0171e 	bne	r4,r3,1ec <processed_pixel+0xa4>
+static int is_neutral_tilt(int value) {
+    return value > -NEUTRAL_THRESHOLD && value < NEUTRAL_THRESHOLD;
+}
+
+static alt_u8 get_red(int x, int y, int width) {
+    return RED_BUF[y * width + x] & 0x0F;
+     190:	10bfffc4 	addi	r2,r2,-1
+     194:	118dc83a 	sub	r6,r2,r6
+     198:	31cd383a 	mul	r6,r6,r7
+     19c:	39ffffc4 	addi	r7,r7,-1
+     1a0:	394bc83a 	sub	r5,r7,r5
+     1a4:	314b883a 	add	r5,r6,r5
+static alt_u8 get_green(int x, int y, int width) {
+    return GREEN_BUF[y * width + x] & 0x0F;
+}
+
+static alt_u8 get_blue(int x, int y, int width) {
+    return BLUE_BUF[y * width + x] & 0x0F;
+     1a8:	00a02534 	movhi	r2,32916
+     1ac:	2885883a 	add	r2,r5,r2
+ * bits [11:8] = blue
+ * bits [7:4]  = green
+ * bits [3:0]  = red
+ */
+static alt_u16 pack_pixel(alt_u8 r, alt_u8 g, alt_u8 b) {
+    return ((b & 0x0F) << 8) |
+     1b0:	10800003 	ldbu	r2,0(r2)
+static int is_neutral_tilt(int value) {
+    return value > -NEUTRAL_THRESHOLD && value < NEUTRAL_THRESHOLD;
+}
+
+static alt_u8 get_red(int x, int y, int width) {
+    return RED_BUF[y * width + x] & 0x0F;
+     1b4:	01e02434 	movhi	r7,32912
+ * bits [11:8] = blue
+ * bits [7:4]  = green
+ * bits [3:0]  = red
+ */
+static alt_u16 pack_pixel(alt_u8 r, alt_u8 g, alt_u8 b) {
+    return ((b & 0x0F) << 8) |
+     1b8:	108003cc 	andi	r2,r2,15
+     1bc:	1006923a 	slli	r3,r2,8
+static alt_u8 get_red(int x, int y, int width) {
+    return RED_BUF[y * width + x] & 0x0F;
+}
+
+static alt_u8 get_green(int x, int y, int width) {
+    return GREEN_BUF[y * width + x] & 0x0F;
+     1c0:	00a024b4 	movhi	r2,32914
+     1c4:	2885883a 	add	r2,r5,r2
+ * bits [11:8] = blue
+ * bits [7:4]  = green
+ * bits [3:0]  = red
+ */
+static alt_u16 pack_pixel(alt_u8 r, alt_u8 g, alt_u8 b) {
+    return ((b & 0x0F) << 8) |
+     1c8:	10800003 	ldbu	r2,0(r2)
+static int is_neutral_tilt(int value) {
+    return value > -NEUTRAL_THRESHOLD && value < NEUTRAL_THRESHOLD;
+}
+
+static alt_u8 get_red(int x, int y, int width) {
+    return RED_BUF[y * width + x] & 0x0F;
+     1cc:	29cb883a 	add	r5,r5,r7
+ * bits [11:8] = blue
+ * bits [7:4]  = green
+ * bits [3:0]  = red
+ */
+static alt_u16 pack_pixel(alt_u8 r, alt_u8 g, alt_u8 b) {
+    return ((b & 0x0F) << 8) |
+     1d0:	108003cc 	andi	r2,r2,15
+     1d4:	1004913a 	slli	r2,r2,4
+     1d8:	1884b03a 	or	r2,r3,r2
+     1dc:	28c00003 	ldbu	r3,0(r5)
+     1e0:	18c003cc 	andi	r3,r3,15
+     1e4:	10c4b03a 	or	r2,r2,r3
+static alt_u16 processed_pixel(int image_mode, int x, int y, int width, int height) {
+    if (image_mode == 0) {
+        return original_pixel(x, y, width);
+    }
+    else if (image_mode == 1) {
+        return flipped_pixel(x, y, width, height);
+     1e8:	00009f06 	br	468 <processed_pixel+0x320>
+    }
+    else if (image_mode == 2) {
+     1ec:	00c00084 	movi	r3,2
+     1f0:	3821883a 	mov	r16,r7
+     1f4:	3023883a 	mov	r17,r6
+     1f8:	282b883a 	mov	r21,r5
+     1fc:	20c04b1e 	bne	r4,r3,32c <processed_pixel+0x1e4>
+        get_blue(src_x, src_y, width)
+    );
+}
+
+static alt_u16 blurred_pixel(int x, int y, int width, int height) {
+    if (x <= 0 || x >= width - 1 || y <= 0 || y >= height - 1) {
+     200:	0140980e 	bge	zero,r5,464 <processed_pixel+0x31c>
+     204:	38ffffc4 	addi	r3,r7,-1
+     208:	28c0960e 	bge	r5,r3,464 <processed_pixel+0x31c>
+     20c:	0180950e 	bge	zero,r6,464 <processed_pixel+0x31c>
+     210:	10bfffc4 	addi	r2,r2,-1
+     214:	3080930e 	bge	r6,r2,464 <processed_pixel+0x31c>
+     218:	347fffc4 	addi	r17,r6,-1
+     21c:	89e3383a 	mul	r17,r17,r7
+static int is_neutral_tilt(int value) {
+    return value > -NEUTRAL_THRESHOLD && value < NEUTRAL_THRESHOLD;
+}
+
+static alt_u8 get_red(int x, int y, int width) {
+    return RED_BUF[y * width + x] & 0x0F;
+     220:	02202434 	movhi	r8,32912
+}
+
+static alt_u8 get_green(int x, int y, int width) {
+    return GREEN_BUF[y * width + x] & 0x0F;
+     224:	026024b4 	movhi	r9,32914
+}
+
+static alt_u8 get_blue(int x, int y, int width) {
+    return BLUE_BUF[y * width + x] & 0x0F;
+     228:	02a02534 	movhi	r10,32916
+     22c:	894b883a 	add	r5,r17,r5
+        get_blue(src_x, src_y, width)
+    );
+}
+
+static alt_u16 blurred_pixel(int x, int y, int width, int height) {
+    if (x <= 0 || x >= width - 1 || y <= 0 || y >= height - 1) {
+     230:	00c000c4 	movi	r3,3
+     234:	0025883a 	mov	r18,zero
+     238:	0023883a 	mov	r17,zero
+     23c:	0009883a 	mov	r4,zero
+static int is_neutral_tilt(int value) {
+    return value > -NEUTRAL_THRESHOLD && value < NEUTRAL_THRESHOLD;
+}
+
+static alt_u8 get_red(int x, int y, int width) {
+    return RED_BUF[y * width + x] & 0x0F;
+     240:	423fffc4 	addi	r8,r8,-1
+}
+
+static alt_u8 get_green(int x, int y, int width) {
+    return GREEN_BUF[y * width + x] & 0x0F;
+     244:	4a7fffc4 	addi	r9,r9,-1
+}
+
+static alt_u8 get_blue(int x, int y, int width) {
+    return BLUE_BUF[y * width + x] & 0x0F;
+     248:	52bfffc4 	addi	r10,r10,-1
+     24c:	29c000c4 	addi	r7,r5,3
+    }
+
+    return pack_pixel(15, 15, 15);
+}
+
+static alt_u16 processed_pixel(int image_mode, int x, int y, int width, int height) {
+     250:	2805883a 	mov	r2,r5
+static int is_neutral_tilt(int value) {
+    return value > -NEUTRAL_THRESHOLD && value < NEUTRAL_THRESHOLD;
+}
+
+static alt_u8 get_red(int x, int y, int width) {
+    return RED_BUF[y * width + x] & 0x0F;
+     254:	120d883a 	add	r6,r2,r8
+    for (int dy = -1; dy <= 1; dy++) {
+        for (int dx = -1; dx <= 1; dx++) {
+            int sx = x + dx;
+            int sy = y + dy;
+
+            r_sum += get_red(sx, sy, width);
+     258:	31800003 	ldbu	r6,0(r6)
+     25c:	318003cc 	andi	r6,r6,15
+     260:	2189883a 	add	r4,r4,r6
+static alt_u8 get_red(int x, int y, int width) {
+    return RED_BUF[y * width + x] & 0x0F;
+}
+
+static alt_u8 get_green(int x, int y, int width) {
+    return GREEN_BUF[y * width + x] & 0x0F;
+     264:	124d883a 	add	r6,r2,r9
+        for (int dx = -1; dx <= 1; dx++) {
+            int sx = x + dx;
+            int sy = y + dy;
+
+            r_sum += get_red(sx, sy, width);
+            g_sum += get_green(sx, sy, width);
+     268:	31800003 	ldbu	r6,0(r6)
+     26c:	318003cc 	andi	r6,r6,15
+     270:	89a3883a 	add	r17,r17,r6
+static alt_u8 get_green(int x, int y, int width) {
+    return GREEN_BUF[y * width + x] & 0x0F;
+}
+
+static alt_u8 get_blue(int x, int y, int width) {
+    return BLUE_BUF[y * width + x] & 0x0F;
+     274:	128d883a 	add	r6,r2,r10
+            int sx = x + dx;
+            int sy = y + dy;
+
+            r_sum += get_red(sx, sy, width);
+            g_sum += get_green(sx, sy, width);
+            b_sum += get_blue(sx, sy, width);
+     278:	31800003 	ldbu	r6,0(r6)
+     27c:	10800044 	addi	r2,r2,1
+     280:	318003cc 	andi	r6,r6,15
+     284:	91a5883a 	add	r18,r18,r6
+    int r_sum = 0;
+    int g_sum = 0;
+    int b_sum = 0;
+
+    for (int dy = -1; dy <= 1; dy++) {
+        for (int dx = -1; dx <= 1; dx++) {
+     288:	38bff21e 	bne	r7,r2,254 <__alt_data_end+0xfff00254>
+     28c:	18ffffc4 	addi	r3,r3,-1
+     290:	2c0b883a 	add	r5,r5,r16
+
+    int r_sum = 0;
+    int g_sum = 0;
+    int b_sum = 0;
+
+    for (int dy = -1; dy <= 1; dy++) {
+     294:	183fed1e 	bne	r3,zero,24c <__alt_data_end+0xfff0024c>
+            b_sum += get_blue(sx, sy, width);
+        }
+    }
+
+    return pack_pixel(
+        clamp_4bit(r_sum / 9),
+     298:	01400244 	movi	r5,9
+     29c:	0000b300 	call	b30 <__divsi3>
+
+    return value;
+}
+
+static alt_u8 clamp_4bit(int value) {
+    if (value < 0) {
+     2a0:	10000416 	blt	r2,zero,2b4 <processed_pixel+0x16c>
+        return 0;
+    }
+
+    if (value > 15) {
+     2a4:	00c003c4 	movi	r3,15
+     2a8:	18800416 	blt	r3,r2,2bc <processed_pixel+0x174>
+        return 15;
+    }
+
+    return value;
+     2ac:	1021883a 	mov	r16,r2
+     2b0:	00000306 	br	2c0 <processed_pixel+0x178>
+    return value;
+}
+
+static alt_u8 clamp_4bit(int value) {
+    if (value < 0) {
+        return 0;
+     2b4:	0021883a 	mov	r16,zero
+     2b8:	00000106 	br	2c0 <processed_pixel+0x178>
+    }
+
+    if (value > 15) {
+        return 15;
+     2bc:	1821883a 	mov	r16,r3
+        }
+    }
+
+    return pack_pixel(
+        clamp_4bit(r_sum / 9),
+        clamp_4bit(g_sum / 9),
+     2c0:	01400244 	movi	r5,9
+     2c4:	8809883a 	mov	r4,r17
+     2c8:	0000b300 	call	b30 <__divsi3>
+
+    return value;
+}
+
+static alt_u8 clamp_4bit(int value) {
+    if (value < 0) {
+     2cc:	10000416 	blt	r2,zero,2e0 <processed_pixel+0x198>
+        return 0;
+    }
+
+    if (value > 15) {
+     2d0:	00c003c4 	movi	r3,15
+     2d4:	18800416 	blt	r3,r2,2e8 <processed_pixel+0x1a0>
+        return 15;
+    }
+
+    return value;
+     2d8:	1023883a 	mov	r17,r2
+     2dc:	00000306 	br	2ec <processed_pixel+0x1a4>
+    return value;
+}
+
+static alt_u8 clamp_4bit(int value) {
+    if (value < 0) {
+        return 0;
+     2e0:	0023883a 	mov	r17,zero
+     2e4:	00000106 	br	2ec <processed_pixel+0x1a4>
+    }
+
+    if (value > 15) {
+        return 15;
+     2e8:	1823883a 	mov	r17,r3
+    }
+
+    return pack_pixel(
+        clamp_4bit(r_sum / 9),
+        clamp_4bit(g_sum / 9),
+        clamp_4bit(b_sum / 9)
+     2ec:	01400244 	movi	r5,9
+     2f0:	9009883a 	mov	r4,r18
+     2f4:	0000b300 	call	b30 <__divsi3>
+
+    return value;
+}
+
+static alt_u8 clamp_4bit(int value) {
+    if (value < 0) {
+     2f8:	10000416 	blt	r2,zero,30c <processed_pixel+0x1c4>
+        return 0;
+    }
+
+    if (value > 15) {
+     2fc:	00c003c4 	movi	r3,15
+     300:	18800316 	blt	r3,r2,310 <processed_pixel+0x1c8>
+        return 15;
+    }
+
+    return value;
+     304:	1007883a 	mov	r3,r2
+     308:	00000106 	br	310 <processed_pixel+0x1c8>
+    return value;
+}
+
+static alt_u8 clamp_4bit(int value) {
+    if (value < 0) {
+        return 0;
+     30c:	0007883a 	mov	r3,zero
+ * bits [11:8] = blue
+ * bits [7:4]  = green
+ * bits [3:0]  = red
+ */
+static alt_u16 pack_pixel(alt_u8 r, alt_u8 g, alt_u8 b) {
+    return ((b & 0x0F) << 8) |
+     310:	88803fcc 	andi	r2,r17,255
+     314:	1004913a 	slli	r2,r2,4
+     318:	84003fcc 	andi	r16,r16,255
+     31c:	18c03fcc 	andi	r3,r3,255
+     320:	1404b03a 	or	r2,r2,r16
+     324:	1806923a 	slli	r3,r3,8
+     328:	003fae06 	br	1e4 <__alt_data_end+0xfff001e4>
+}
+
+static alt_u16 edge_pixel(int x, int y, int width, int height) {
+    int threshold = 8;
+
+    if (x <= 0 || x >= width - 1 || y <= 0 || y >= height - 1) {
+     32c:	01404d0e 	bge	zero,r5,464 <processed_pixel+0x31c>
+     330:	38ffffc4 	addi	r3,r7,-1
+     334:	28c04b0e 	bge	r5,r3,464 <processed_pixel+0x31c>
+     338:	01804a0e 	bge	zero,r6,464 <processed_pixel+0x31c>
+     33c:	10bfffc4 	addi	r2,r2,-1
+     340:	3080480e 	bge	r6,r2,464 <processed_pixel+0x31c>
+        return 0;
+    }
+
+    int gx = 0;
+
+    gx += grayscale_pixel(x - 1, y - 1, width);
+     344:	2cffffc4 	addi	r19,r5,-1
+     348:	35ffffc4 	addi	r23,r6,-1
+     34c:	9809883a 	mov	r4,r19
+     350:	380d883a 	mov	r6,r7
+     354:	b80b883a 	mov	r5,r23
+     358:	000006c0 	call	6c <grayscale_pixel>
+    gx += 2 * grayscale_pixel(x - 1, y,     width);
+     35c:	880b883a 	mov	r5,r17
+     360:	9809883a 	mov	r4,r19
+     364:	800d883a 	mov	r6,r16
+        return 0;
+    }
+
+    int gx = 0;
+
+    gx += grayscale_pixel(x - 1, y - 1, width);
+     368:	15003fcc 	andi	r20,r2,255
+    gx += 2 * grayscale_pixel(x - 1, y,     width);
+     36c:	000006c0 	call	6c <grayscale_pixel>
+    gx += grayscale_pixel(x - 1, y + 1, width);
+     370:	8d800044 	addi	r22,r17,1
+    }
+
+    int gx = 0;
+
+    gx += grayscale_pixel(x - 1, y - 1, width);
+    gx += 2 * grayscale_pixel(x - 1, y,     width);
+     374:	10803fcc 	andi	r2,r2,255
+    gx += grayscale_pixel(x - 1, y + 1, width);
+     378:	9809883a 	mov	r4,r19
+    }
+
+    int gx = 0;
+
+    gx += grayscale_pixel(x - 1, y - 1, width);
+    gx += 2 * grayscale_pixel(x - 1, y,     width);
+     37c:	1085883a 	add	r2,r2,r2
+    gx += grayscale_pixel(x - 1, y + 1, width);
+     380:	800d883a 	mov	r6,r16
+     384:	b00b883a 	mov	r5,r22
+    }
+
+    int gx = 0;
+
+    gx += grayscale_pixel(x - 1, y - 1, width);
+    gx += 2 * grayscale_pixel(x - 1, y,     width);
+     388:	1525883a 	add	r18,r2,r20
+    gx += grayscale_pixel(x - 1, y + 1, width);
+
+    gx -= grayscale_pixel(x + 1, y - 1, width);
+     38c:	af000044 	addi	fp,r21,1
+
+    int gx = 0;
+
+    gx += grayscale_pixel(x - 1, y - 1, width);
+    gx += 2 * grayscale_pixel(x - 1, y,     width);
+    gx += grayscale_pixel(x - 1, y + 1, width);
+     390:	000006c0 	call	6c <grayscale_pixel>
+     394:	11c03fcc 	andi	r7,r2,255
+
+    gx -= grayscale_pixel(x + 1, y - 1, width);
+     398:	800d883a 	mov	r6,r16
+     39c:	b80b883a 	mov	r5,r23
+     3a0:	e009883a 	mov	r4,fp
+
+    int gx = 0;
+
+    gx += grayscale_pixel(x - 1, y - 1, width);
+    gx += 2 * grayscale_pixel(x - 1, y,     width);
+    gx += grayscale_pixel(x - 1, y + 1, width);
+     3a4:	91e5883a 	add	r18,r18,r7
+
+    gx -= grayscale_pixel(x + 1, y - 1, width);
+     3a8:	d9c00115 	stw	r7,4(sp)
+     3ac:	000006c0 	call	6c <grayscale_pixel>
+     3b0:	10c03fcc 	andi	r3,r2,255
+    gx -= 2 * grayscale_pixel(x + 1, y,     width);
+     3b4:	880b883a 	mov	r5,r17
+     3b8:	800d883a 	mov	r6,r16
+     3bc:	e009883a 	mov	r4,fp
+
+    gx += grayscale_pixel(x - 1, y - 1, width);
+    gx += 2 * grayscale_pixel(x - 1, y,     width);
+    gx += grayscale_pixel(x - 1, y + 1, width);
+
+    gx -= grayscale_pixel(x + 1, y - 1, width);
+     3c0:	90e7c83a 	sub	r19,r18,r3
+    gx -= 2 * grayscale_pixel(x + 1, y,     width);
+     3c4:	d8c00015 	stw	r3,0(sp)
+     3c8:	000006c0 	call	6c <grayscale_pixel>
+     3cc:	10803fcc 	andi	r2,r2,255
+    gx -= grayscale_pixel(x + 1, y + 1, width);
+     3d0:	800d883a 	mov	r6,r16
+     3d4:	b00b883a 	mov	r5,r22
+     3d8:	e009883a 	mov	r4,fp
+    gx += grayscale_pixel(x - 1, y - 1, width);
+    gx += 2 * grayscale_pixel(x - 1, y,     width);
+    gx += grayscale_pixel(x - 1, y + 1, width);
+
+    gx -= grayscale_pixel(x + 1, y - 1, width);
+    gx -= 2 * grayscale_pixel(x + 1, y,     width);
+     3dc:	10a5883a 	add	r18,r2,r2
+    gx -= grayscale_pixel(x + 1, y + 1, width);
+     3e0:	000006c0 	call	6c <grayscale_pixel>
+
+    int gy = 0;
+
+    gy += grayscale_pixel(x - 1, y - 1, width);
+    gy += 2 * grayscale_pixel(x,     y - 1, width);
+     3e4:	800d883a 	mov	r6,r16
+     3e8:	b80b883a 	mov	r5,r23
+     3ec:	a809883a 	mov	r4,r21
+    gx += 2 * grayscale_pixel(x - 1, y,     width);
+    gx += grayscale_pixel(x - 1, y + 1, width);
+
+    gx -= grayscale_pixel(x + 1, y - 1, width);
+    gx -= 2 * grayscale_pixel(x + 1, y,     width);
+    gx -= grayscale_pixel(x + 1, y + 1, width);
+     3f0:	14403fcc 	andi	r17,r2,255
+
+    int gy = 0;
+
+    gy += grayscale_pixel(x - 1, y - 1, width);
+    gy += 2 * grayscale_pixel(x,     y - 1, width);
+     3f4:	000006c0 	call	6c <grayscale_pixel>
+    gy += grayscale_pixel(x + 1, y - 1, width);
+     3f8:	d8c00017 	ldw	r3,0(sp)
+    gx -= grayscale_pixel(x + 1, y + 1, width);
+
+    int gy = 0;
+
+    gy += grayscale_pixel(x - 1, y - 1, width);
+    gy += 2 * grayscale_pixel(x,     y - 1, width);
+     3fc:	10803fcc 	andi	r2,r2,255
+    gy += grayscale_pixel(x + 1, y - 1, width);
+
+    gy -= grayscale_pixel(x - 1, y + 1, width);
+     400:	d9c00117 	ldw	r7,4(sp)
+    gx -= grayscale_pixel(x + 1, y + 1, width);
+
+    int gy = 0;
+
+    gy += grayscale_pixel(x - 1, y - 1, width);
+    gy += 2 * grayscale_pixel(x,     y - 1, width);
+     404:	1085883a 	add	r2,r2,r2
+     408:	1505883a 	add	r2,r2,r20
+    gy += grayscale_pixel(x + 1, y - 1, width);
+     40c:	18a9883a 	add	r20,r3,r2
+
+    gy -= grayscale_pixel(x - 1, y + 1, width);
+    gy -= 2 * grayscale_pixel(x,     y + 1, width);
+     410:	800d883a 	mov	r6,r16
+     414:	b00b883a 	mov	r5,r22
+     418:	a809883a 	mov	r4,r21
+
+    gy += grayscale_pixel(x - 1, y - 1, width);
+    gy += 2 * grayscale_pixel(x,     y - 1, width);
+    gy += grayscale_pixel(x + 1, y - 1, width);
+
+    gy -= grayscale_pixel(x - 1, y + 1, width);
+     41c:	a1e9c83a 	sub	r20,r20,r7
+    gy -= 2 * grayscale_pixel(x,     y + 1, width);
+     420:	000006c0 	call	6c <grayscale_pixel>
+     424:	10803fcc 	andi	r2,r2,255
+     428:	1085883a 	add	r2,r2,r2
+     42c:	a085c83a 	sub	r2,r20,r2
+    gx += grayscale_pixel(x - 1, y - 1, width);
+    gx += 2 * grayscale_pixel(x - 1, y,     width);
+    gx += grayscale_pixel(x - 1, y + 1, width);
+
+    gx -= grayscale_pixel(x + 1, y - 1, width);
+    gx -= 2 * grayscale_pixel(x + 1, y,     width);
+     430:	9ca5c83a 	sub	r18,r19,r18
+    gy -= 2 * grayscale_pixel(x,     y + 1, width);
+    gy -= grayscale_pixel(x + 1, y + 1, width);
+
+    int edge_strength = abs_int(gx) + abs_int(gy);
+
+    if (edge_strength < threshold) {
+     434:	1447c83a 	sub	r3,r2,r17
+    gx += 2 * grayscale_pixel(x - 1, y,     width);
+    gx += grayscale_pixel(x - 1, y + 1, width);
+
+    gx -= grayscale_pixel(x + 1, y - 1, width);
+    gx -= 2 * grayscale_pixel(x + 1, y,     width);
+    gx -= grayscale_pixel(x + 1, y + 1, width);
+     438:	9465c83a 	sub	r18,r18,r17
+    gy -= 2 * grayscale_pixel(x,     y + 1, width);
+    gy -= grayscale_pixel(x + 1, y + 1, width);
+
+    int edge_strength = abs_int(gx) + abs_int(gy);
+
+    if (edge_strength < threshold) {
+     43c:	1800010e 	bge	r3,zero,444 <processed_pixel+0x2fc>
+     440:	00c7c83a 	sub	r3,zero,r3
+     444:	9005883a 	mov	r2,r18
+     448:	9000010e 	bge	r18,zero,450 <processed_pixel+0x308>
+     44c:	0485c83a 	sub	r2,zero,r18
+     450:	1885883a 	add	r2,r3,r2
+     454:	00c001c4 	movi	r3,7
+     458:	1880020e 	bge	r3,r2,464 <processed_pixel+0x31c>
+        return 0;
+    }
+
+    return pack_pixel(15, 15, 15);
+     45c:	0083ffc4 	movi	r2,4095
+     460:	00000106 	br	468 <processed_pixel+0x320>
+    );
+}
+
+static alt_u16 blurred_pixel(int x, int y, int width, int height) {
+    if (x <= 0 || x >= width - 1 || y <= 0 || y >= height - 1) {
+        return 0;
+     464:	0005883a 	mov	r2,zero
+        return blurred_pixel(x, y, width, height);
+    }
+    else {
+        return edge_pixel(x, y, width, height);
+    }
+}
+     468:	dfc00b17 	ldw	ra,44(sp)
+     46c:	df000a17 	ldw	fp,40(sp)
+     470:	ddc00917 	ldw	r23,36(sp)
+     474:	dd800817 	ldw	r22,32(sp)
+     478:	dd400717 	ldw	r21,28(sp)
+     47c:	dd000617 	ldw	r20,24(sp)
+     480:	dcc00517 	ldw	r19,20(sp)
+     484:	dc800417 	ldw	r18,16(sp)
+     488:	dc400317 	ldw	r17,12(sp)
+     48c:	dc000217 	ldw	r16,8(sp)
+     490:	dec00c04 	addi	sp,sp,48
+     494:	f800283a 	ret
+
+00000498 <main>:
+        alt_putstr("Quad rotation 3: TL=Flipped, TR=Edge, BL=Original, BR=Blurred\n");
+    }
+}
+
+int main() {
+    alt_mutex_dev* mutex = altera_avalon_mutex_open(MUTEX_NAME);
+     498:	01000034 	movhi	r4,0
+    else {
+        alt_putstr("Quad rotation 3: TL=Flipped, TR=Edge, BL=Original, BR=Blurred\n");
+    }
+}
+
+int main() {
+     49c:	deffe504 	addi	sp,sp,-108
+    alt_mutex_dev* mutex = altera_avalon_mutex_open(MUTEX_NAME);
+     4a0:	21068704 	addi	r4,r4,6684
+    else {
+        alt_putstr("Quad rotation 3: TL=Flipped, TR=Edge, BL=Original, BR=Blurred\n");
+    }
+}
+
+int main() {
+     4a4:	dfc01a15 	stw	ra,104(sp)
+     4a8:	df001915 	stw	fp,100(sp)
+     4ac:	ddc01815 	stw	r23,96(sp)
+     4b0:	dd801715 	stw	r22,92(sp)
+     4b4:	dd401615 	stw	r21,88(sp)
+     4b8:	dd001515 	stw	r20,84(sp)
+     4bc:	dcc01415 	stw	r19,80(sp)
+     4c0:	dc801315 	stw	r18,76(sp)
+     4c4:	dc401215 	stw	r17,72(sp)
+     4c8:	dc001115 	stw	r16,68(sp)
+    alt_mutex_dev* mutex = altera_avalon_mutex_open(MUTEX_NAME);
+     4cc:	000164c0 	call	164c <altera_avalon_mutex_open>
+
+    altera_avalon_mutex_lock(mutex, 1);
+     4d0:	01400044 	movi	r5,1
+     4d4:	1009883a 	mov	r4,r2
+        alt_putstr("Quad rotation 3: TL=Flipped, TR=Edge, BL=Original, BR=Blurred\n");
+    }
+}
+
+int main() {
+    alt_mutex_dev* mutex = altera_avalon_mutex_open(MUTEX_NAME);
+     4d8:	1023883a 	mov	r17,r2
+
+    altera_avalon_mutex_lock(mutex, 1);
+     4dc:	000169c0 	call	169c <altera_avalon_mutex_lock>
+    *FLAG_RAW_READY  = 0;
+     4e0:	00a02034 	movhi	r2,32896
+     4e4:	10000005 	stb	zero,0(r2)
+    *FLAG_SORT_READY = 0;
+     4e8:	17000044 	addi	fp,r2,1
+     4ec:	e0000005 	stb	zero,0(fp)
+    *SMALLIMGFLAG = 0;
+     4f0:	15c00604 	addi	r23,r2,24
+     4f4:	b8000005 	stb	zero,0(r23)
+    *DOUBLE_TAP_FLAG = 0;
+     4f8:	158004c4 	addi	r22,r2,19
+     4fc:	b0000005 	stb	zero,0(r22)
+    *X_ACCEL = 0;
+     500:	15400804 	addi	r21,r2,32
+     504:	a800000d 	sth	zero,0(r21)
+    *Y_ACCEL = 0;
+     508:	15000884 	addi	r20,r2,34
+    *Z_ACCEL = 0;
+     50c:	14c00904 	addi	r19,r2,36
+    *FLAG_RAW_READY  = 0;
+    *FLAG_SORT_READY = 0;
+    *SMALLIMGFLAG = 0;
+    *DOUBLE_TAP_FLAG = 0;
+    *X_ACCEL = 0;
+    *Y_ACCEL = 0;
+     510:	a000000d 	sth	zero,0(r20)
+    *Z_ACCEL = 0;
+    altera_avalon_mutex_unlock(mutex);
+     514:	8809883a 	mov	r4,r17
+    *FLAG_SORT_READY = 0;
+    *SMALLIMGFLAG = 0;
+    *DOUBLE_TAP_FLAG = 0;
+    *X_ACCEL = 0;
+    *Y_ACCEL = 0;
+    *Z_ACCEL = 0;
+     518:	9800000d 	sth	zero,0(r19)
+    altera_avalon_mutex_unlock(mutex);
+     51c:	00016e80 	call	16e8 <altera_avalon_mutex_unlock>
+     */
+    int tilt_ready = 0;
+
+    int accel_print_counter = 0;
+
+    alt_putstr("Master started\n");
+     520:	01000034 	movhi	r4,0
+     524:	21068a04 	addi	r4,r4,6696
+     528:	00015500 	call	1550 <alt_putstr>
+    }
+}
+
+static void print_single_mode(int mode) {
+    if (mode == 0) {
+        alt_putstr("Single mode: Original\n");
+     52c:	01000034 	movhi	r4,0
+     530:	21066d04 	addi	r4,r4,6580
+     534:	00015500 	call	1550 <alt_putstr>
+
+    /*
+     * This prevents an immediate rotation from a stale/non-neutral
+     * accelerometer value when entering quad mode.
+     */
+    int tilt_ready = 0;
+     538:	0025883a 	mov	r18,zero
+
+    int accel_print_counter = 0;
+     53c:	d8000415 	stw	zero,16(sp)
+
+    /*
+     * Quad rotation:
+     * 0, 1, 2, 3 are the four possible quadrant arrangements.
+     */
+    int quad_rotation = 0;
+     540:	0021883a 	mov	r16,zero
+     * 0 = original
+     * 1 = flipped
+     * 2 = blurred
+     * 3 = edge detected
+     */
+    int single_image_mode = 0;
+     544:	d8000215 	stw	zero,8(sp)
+
+    int curX;
+    int curY;
+
+    alt_u8 quadMode = 0;
+    alt_u8 prevKeys = 0xFF;
+     548:	00bfffc4 	movi	r2,-1
+    int sortBuffToFill = 0;
+
+    int curX;
+    int curY;
+
+    alt_u8 quadMode = 0;
+     54c:	d8000305 	stb	zero,12(sp)
+    *Y_ACCEL = 0;
+    *Z_ACCEL = 0;
+    altera_avalon_mutex_unlock(mutex);
+
+    int rawBuffToUse = 0;
+    int sortBuffToFill = 0;
+     550:	d8000615 	stw	zero,24(sp)
+    *X_ACCEL = 0;
+    *Y_ACCEL = 0;
+    *Z_ACCEL = 0;
+    altera_avalon_mutex_unlock(mutex);
+
+    int rawBuffToUse = 0;
+     554:	d8000515 	stw	zero,20(sp)
+
+    while (1) {
+        // ------------------------------------------------------------
+        // KEY1 controls single/quad mode
+        // ------------------------------------------------------------
+        alt_u8 keys = IORD(KEYS_BASE, 0);
+     558:	00c10034 	movhi	r3,1024
+     55c:	18d40804 	addi	r3,r3,20512
+     560:	18c00037 	ldwio	r3,0(r3)
+     564:	d8c00715 	stw	r3,28(sp)
+
+        // KEY1 is bit 1.
+        // DE10 keys are active-low, so pressed = 0.
+        if ((prevKeys & 0x02) && !(keys & 0x02)) {
+     568:	1080008c 	andi	r2,r2,2
+     56c:	10001b26 	beq	r2,zero,5dc <main+0x144>
+     570:	1880008c 	andi	r2,r3,2
+     574:	1000191e 	bne	r2,zero,5dc <main+0x144>
+     578:	db400303 	ldbu	r13,12(sp)
+            quadMode = !quadMode;
+
+            altera_avalon_mutex_lock(mutex, 1);
+     57c:	01400044 	movi	r5,1
+     580:	8809883a 	mov	r4,r17
+     584:	6c80005c 	xori	r18,r13,1
+     588:	000169c0 	call	169c <altera_avalon_mutex_lock>
+            *SMALLIMGFLAG = quadMode;
+     58c:	00a02034 	movhi	r2,32896
+     590:	10800604 	addi	r2,r2,24
+     594:	14800005 	stb	r18,0(r2)
+            altera_avalon_mutex_unlock(mutex);
+     598:	8809883a 	mov	r4,r17
+     59c:	00016e80 	call	16e8 <altera_avalon_mutex_unlock>
+
+            if (quadMode) {
+     5a0:	d8800303 	ldbu	r2,12(sp)
+     5a4:	1000061e 	bne	r2,zero,5c0 <main+0x128>
+                 * Require the board to be flat/neutral before allowing
+                 * the first rotation in quad mode.
+                 */
+                tilt_ready = 0;
+
+                alt_putstr("Quad mode enabled\n");
+     5a8:	01000034 	movhi	r4,0
+     5ac:	21068e04 	addi	r4,r4,6712
+     5b0:	00015500 	call	1550 <alt_putstr>
+                print_quad_rotation(quad_rotation);
+     5b4:	8009883a 	mov	r4,r16
+     5b8:	00000c00 	call	c0 <print_quad_rotation>
+     5bc:	00000506 	br	5d4 <main+0x13c>
+            }
+            else {
+                tilt_ready = 0;
+
+                alt_putstr("Single mode enabled\n");
+     5c0:	01000034 	movhi	r4,0
+     5c4:	21069304 	addi	r4,r4,6732
+     5c8:	00015500 	call	1550 <alt_putstr>
+                print_single_mode(single_image_mode);
+     5cc:	d9000217 	ldw	r4,8(sp)
+     5d0:	00001040 	call	104 <print_single_mode>
+        alt_u8 keys = IORD(KEYS_BASE, 0);
+
+        // KEY1 is bit 1.
+        // DE10 keys are active-low, so pressed = 0.
+        if ((prevKeys & 0x02) && !(keys & 0x02)) {
+            quadMode = !quadMode;
+     5d4:	dc800305 	stb	r18,12(sp)
+
+                alt_putstr("Quad mode enabled\n");
+                print_quad_rotation(quad_rotation);
+            }
+            else {
+                tilt_ready = 0;
+     5d8:	0025883a 	mov	r18,zero
+        // ------------------------------------------------------------
+        alt_16 xData;
+        alt_16 yData;
+        alt_16 zData;
+
+        altera_avalon_mutex_lock(mutex, 1);
+     5dc:	01400044 	movi	r5,1
+     5e0:	8809883a 	mov	r4,r17
+     5e4:	000169c0 	call	169c <altera_avalon_mutex_lock>
+        xData = *X_ACCEL;
+     5e8:	00e02034 	movhi	r3,32896
+        yData = *Y_ACCEL;
+     5ec:	03602034 	movhi	r13,32896
+        zData = *Z_ACCEL;
+     5f0:	00a02034 	movhi	r2,32896
+        alt_16 xData;
+        alt_16 yData;
+        alt_16 zData;
+
+        altera_avalon_mutex_lock(mutex, 1);
+        xData = *X_ACCEL;
+     5f4:	18c00804 	addi	r3,r3,32
+        yData = *Y_ACCEL;
+     5f8:	6b400884 	addi	r13,r13,34
+        zData = *Z_ACCEL;
+     5fc:	10800904 	addi	r2,r2,36
+        altera_avalon_mutex_unlock(mutex);
+     600:	8809883a 	mov	r4,r17
+        alt_16 xData;
+        alt_16 yData;
+        alt_16 zData;
+
+        altera_avalon_mutex_lock(mutex, 1);
+        xData = *X_ACCEL;
+     604:	1cc0000b 	ldhu	r19,0(r3)
+        yData = *Y_ACCEL;
+     608:	6d40000b 	ldhu	r21,0(r13)
+        zData = *Z_ACCEL;
+     60c:	1580000b 	ldhu	r22,0(r2)
+        altera_avalon_mutex_unlock(mutex);
+     610:	00016e80 	call	16e8 <altera_avalon_mutex_unlock>
+
+        if (quadMode) {
+     614:	dd000303 	ldbu	r20,12(sp)
+     618:	a0003026 	beq	r20,zero,6dc <main+0x244>
+            accel_print_counter++;
+     61c:	d8c00417 	ldw	r3,16(sp)
+     620:	9cffffcc 	andi	r19,r19,65535
+     624:	9ce0001c 	xori	r19,r19,32768
+     628:	18c00044 	addi	r3,r3,1
+     62c:	d8c00415 	stw	r3,16(sp)
+
+            if (accel_print_counter >= 30) {
+     630:	00800744 	movi	r2,29
+     634:	9ce00004 	addi	r19,r19,-32768
+     638:	10c00d0e 	bge	r2,r3,670 <main+0x1d8>
+                accel_print_counter = 0;
+                printf("MASTER ACCEL: X=%d Y=%d Z=%d rotation=%d ready=%d\n",
+     63c:	b1ffffcc 	andi	r7,r22,65535
+     640:	a9bfffcc 	andi	r6,r21,65535
+     644:	39e0001c 	xori	r7,r7,32768
+     648:	31a0001c 	xori	r6,r6,32768
+     64c:	01000034 	movhi	r4,0
+     650:	dc800115 	stw	r18,4(sp)
+     654:	dc000015 	stw	r16,0(sp)
+     658:	39e00004 	addi	r7,r7,-32768
+     65c:	31a00004 	addi	r6,r6,-32768
+     660:	980b883a 	mov	r5,r19
+     664:	21069904 	addi	r4,r4,6756
+     668:	0000d200 	call	d20 <printf>
+
+        if (quadMode) {
+            accel_print_counter++;
+
+            if (accel_print_counter >= 30) {
+                accel_print_counter = 0;
+     66c:	d8000415 	stw	zero,16(sp)
+
+            /*
+             * First arm the rotation only once the board is near neutral.
+             * This stops it rotating instantly from an old/stale X value.
+             */
+            if (is_neutral_tilt(xData)) {
+     670:	98800ec4 	addi	r2,r19,59
+     674:	00c01d84 	movi	r3,118
+     678:	1880022e 	bgeu	r3,r2,684 <main+0x1ec>
+            /*
+             * Once armed, tilt one way to rotate clockwise,
+             * or the other way to rotate anticlockwise.
+             * After one rotation, it must return neutral again.
+             */
+            if (tilt_ready && xData > TILT_THRESHOLD) {
+     67c:	90001926 	beq	r18,zero,6e4 <main+0x24c>
+     680:	00000106 	br	688 <main+0x1f0>
+            /*
+             * First arm the rotation only once the board is near neutral.
+             * This stops it rotating instantly from an old/stale X value.
+             */
+            if (is_neutral_tilt(xData)) {
+                tilt_ready = 1;
+     684:	04800044 	movi	r18,1
+            /*
+             * Once armed, tilt one way to rotate clockwise,
+             * or the other way to rotate anticlockwise.
+             * After one rotation, it must return neutral again.
+             */
+            if (tilt_ready && xData > TILT_THRESHOLD) {
+     688:	00801e04 	movi	r2,120
+     68c:	14c0070e 	bge	r2,r19,6ac <main+0x214>
+                quad_rotation++;
+     690:	84000044 	addi	r16,r16,1
+
+                if (quad_rotation >= 4) {
+     694:	00800104 	movi	r2,4
+     698:	8080011e 	bne	r16,r2,6a0 <main+0x208>
+                    quad_rotation = 0;
+     69c:	0021883a 	mov	r16,zero
+                }
+
+                tilt_ready = 0;
+
+                alt_putstr("Quad rotated clockwise\n");
+     6a0:	01000034 	movhi	r4,0
+     6a4:	2106a604 	addi	r4,r4,6808
+     6a8:	00000806 	br	6cc <main+0x234>
+                print_quad_rotation(quad_rotation);
+            }
+            else if (tilt_ready && xData < -TILT_THRESHOLD) {
+     6ac:	00bfe204 	movi	r2,-120
+     6b0:	98800c0e 	bge	r19,r2,6e4 <main+0x24c>
+                quad_rotation--;
+     6b4:	843fffc4 	addi	r16,r16,-1
+
+                if (quad_rotation < 0) {
+     6b8:	00bfffc4 	movi	r2,-1
+     6bc:	8080011e 	bne	r16,r2,6c4 <main+0x22c>
+                    quad_rotation = 3;
+     6c0:	040000c4 	movi	r16,3
+                }
+
+                tilt_ready = 0;
+
+                alt_putstr("Quad rotated anticlockwise\n");
+     6c4:	01000034 	movhi	r4,0
+     6c8:	2106ac04 	addi	r4,r4,6832
+     6cc:	00015500 	call	1550 <alt_putstr>
+                print_quad_rotation(quad_rotation);
+     6d0:	8009883a 	mov	r4,r16
+     6d4:	00000c00 	call	c0 <print_quad_rotation>
+     6d8:	00000106 	br	6e0 <main+0x248>
+            }
+        }
+        else {
+            tilt_ready = 0;
+            accel_print_counter = 0;
+     6dc:	d8000415 	stw	zero,16(sp)
+                alt_putstr("Quad rotated anticlockwise\n");
+                print_quad_rotation(quad_rotation);
+            }
+        }
+        else {
+            tilt_ready = 0;
+     6e0:	0025883a 	mov	r18,zero
+        // ------------------------------------------------------------
+        int rawDataReady = 0;
+        alt_u8* raw;
+        int isSmall = 0;
+
+        if (rawBuffToUse == 0) {
+     6e4:	db400517 	ldw	r13,20(sp)
+            while (!rawDataReady) {
+                altera_avalon_mutex_lock(mutex, 1);
+                rawDataReady = *FLAG_RAW_READY & 0b01;
+     6e8:	05602034 	movhi	r21,32896
+        // ------------------------------------------------------------
+        int rawDataReady = 0;
+        alt_u8* raw;
+        int isSmall = 0;
+
+        if (rawBuffToUse == 0) {
+     6ec:	68000d1e 	bne	r13,zero,724 <main+0x28c>
+            while (!rawDataReady) {
+                altera_avalon_mutex_lock(mutex, 1);
+     6f0:	01400044 	movi	r5,1
+     6f4:	8809883a 	mov	r4,r17
+     6f8:	000169c0 	call	169c <altera_avalon_mutex_lock>
+                rawDataReady = *FLAG_RAW_READY & 0b01;
+     6fc:	ad800003 	ldbu	r22,0(r21)
+                isSmall = (*FLAG_RAW_READY & 0b0100) >> 2;
+                altera_avalon_mutex_unlock(mutex);
+     700:	8809883a 	mov	r4,r17
+
+        if (rawBuffToUse == 0) {
+            while (!rawDataReady) {
+                altera_avalon_mutex_lock(mutex, 1);
+                rawDataReady = *FLAG_RAW_READY & 0b01;
+                isSmall = (*FLAG_RAW_READY & 0b0100) >> 2;
+     704:	acc00003 	ldbu	r19,0(r21)
+        int rawDataReady = 0;
+        alt_u8* raw;
+        int isSmall = 0;
+
+        if (rawBuffToUse == 0) {
+            while (!rawDataReady) {
+     708:	b580004c 	andi	r22,r22,1
+                altera_avalon_mutex_lock(mutex, 1);
+                rawDataReady = *FLAG_RAW_READY & 0b01;
+                isSmall = (*FLAG_RAW_READY & 0b0100) >> 2;
+                altera_avalon_mutex_unlock(mutex);
+     70c:	00016e80 	call	16e8 <altera_avalon_mutex_unlock>
+        int rawDataReady = 0;
+        alt_u8* raw;
+        int isSmall = 0;
+
+        if (rawBuffToUse == 0) {
+            while (!rawDataReady) {
+     710:	b03ff726 	beq	r22,zero,6f0 <__alt_data_end+0xfff006f0>
+                altera_avalon_mutex_lock(mutex, 1);
+                rawDataReady = *FLAG_RAW_READY & 0b01;
+                isSmall = (*FLAG_RAW_READY & 0b0100) >> 2;
+     714:	9cc0010c 	andi	r19,r19,4
+     718:	9826d0ba 	srli	r19,r19,2
+                altera_avalon_mutex_unlock(mutex);
+            }
+
+            raw = (alt_u8*)RAW_BUF_BASE;
+     71c:	05a01034 	movhi	r22,32832
+     720:	00000c06 	br	754 <main+0x2bc>
+        }
+        else {
+            while (!rawDataReady) {
+                altera_avalon_mutex_lock(mutex, 1);
+     724:	01400044 	movi	r5,1
+     728:	8809883a 	mov	r4,r17
+     72c:	000169c0 	call	169c <altera_avalon_mutex_lock>
+                rawDataReady = *FLAG_RAW_READY & 0b10;
+     730:	ad800003 	ldbu	r22,0(r21)
+                isSmall = (*FLAG_RAW_READY & 0b1000) >> 3;
+                altera_avalon_mutex_unlock(mutex);
+     734:	8809883a 	mov	r4,r17
+        }
+        else {
+            while (!rawDataReady) {
+                altera_avalon_mutex_lock(mutex, 1);
+                rawDataReady = *FLAG_RAW_READY & 0b10;
+                isSmall = (*FLAG_RAW_READY & 0b1000) >> 3;
+     738:	acc00003 	ldbu	r19,0(r21)
+            }
+
+            raw = (alt_u8*)RAW_BUF_BASE;
+        }
+        else {
+            while (!rawDataReady) {
+     73c:	b580008c 	andi	r22,r22,2
+                altera_avalon_mutex_lock(mutex, 1);
+                rawDataReady = *FLAG_RAW_READY & 0b10;
+                isSmall = (*FLAG_RAW_READY & 0b1000) >> 3;
+                altera_avalon_mutex_unlock(mutex);
+     740:	00016e80 	call	16e8 <altera_avalon_mutex_unlock>
+            }
+
+            raw = (alt_u8*)RAW_BUF_BASE;
+        }
+        else {
+            while (!rawDataReady) {
+     744:	b03ff726 	beq	r22,zero,724 <__alt_data_end+0xfff00724>
+                altera_avalon_mutex_lock(mutex, 1);
+                rawDataReady = *FLAG_RAW_READY & 0b10;
+                isSmall = (*FLAG_RAW_READY & 0b1000) >> 3;
+     748:	9cc0020c 	andi	r19,r19,8
+     74c:	9826d0fa 	srli	r19,r19,3
+                altera_avalon_mutex_unlock(mutex);
+            }
+
+            raw = (alt_u8*)RAW_BUF_BASE_2;
+     750:	05a01434 	movhi	r22,32848
+        // Wait for sort buffer to be free
+        // ------------------------------------------------------------
+        alt_u16* sort;
+        int sortBuffSent = 1;
+
+        if (sortBuffToFill == 0) {
+     754:	d8c00617 	ldw	r3,24(sp)
+     758:	18000c1e 	bne	r3,zero,78c <main+0x2f4>
+            while (sortBuffSent) {
+                altera_avalon_mutex_lock(mutex, 1);
+     75c:	01400044 	movi	r5,1
+     760:	8809883a 	mov	r4,r17
+     764:	000169c0 	call	169c <altera_avalon_mutex_lock>
+                sortBuffSent = *FLAG_SORT_READY & 0b01;
+     768:	03602034 	movhi	r13,32896
+     76c:	6b400044 	addi	r13,r13,1
+     770:	6d400003 	ldbu	r21,0(r13)
+                altera_avalon_mutex_unlock(mutex);
+     774:	8809883a 	mov	r4,r17
+     778:	00016e80 	call	16e8 <altera_avalon_mutex_unlock>
+        // ------------------------------------------------------------
+        alt_u16* sort;
+        int sortBuffSent = 1;
+
+        if (sortBuffToFill == 0) {
+            while (sortBuffSent) {
+     77c:	ad40004c 	andi	r21,r21,1
+     780:	a83ff61e 	bne	r21,zero,75c <__alt_data_end+0xfff0075c>
+                altera_avalon_mutex_lock(mutex, 1);
+                sortBuffSent = *FLAG_SORT_READY & 0b01;
+                altera_avalon_mutex_unlock(mutex);
+            }
+
+            sort = (alt_u16*)SORT_BUF_BASE;
+     784:	05601834 	movhi	r21,32864
+     788:	00000b06 	br	7b8 <main+0x320>
+        }
+        else {
+            while (sortBuffSent) {
+                altera_avalon_mutex_lock(mutex, 1);
+     78c:	01400044 	movi	r5,1
+     790:	8809883a 	mov	r4,r17
+     794:	000169c0 	call	169c <altera_avalon_mutex_lock>
+                sortBuffSent = *FLAG_SORT_READY & 0b10;
+     798:	00a02034 	movhi	r2,32896
+     79c:	10800044 	addi	r2,r2,1
+     7a0:	15400003 	ldbu	r21,0(r2)
+                altera_avalon_mutex_unlock(mutex);
+     7a4:	8809883a 	mov	r4,r17
+     7a8:	00016e80 	call	16e8 <altera_avalon_mutex_unlock>
+            }
+
+            sort = (alt_u16*)SORT_BUF_BASE;
+        }
+        else {
+            while (sortBuffSent) {
+     7ac:	ad40008c 	andi	r21,r21,2
+     7b0:	a83ff61e 	bne	r21,zero,78c <__alt_data_end+0xfff0078c>
+                altera_avalon_mutex_lock(mutex, 1);
+                sortBuffSent = *FLAG_SORT_READY & 0b10;
+                altera_avalon_mutex_unlock(mutex);
+            }
+
+            sort = (alt_u16*)SORT_BUF_BASE_2;
+     7b4:	05601c34 	movhi	r21,32880
+        }
+
+        if (isSmall) {
+     7b8:	9800031e 	bne	r19,zero,7c8 <main+0x330>
+            curX = SMALL_X_PX;
+            curY = SMALL_Y_PX;
+        }
+        else {
+            curX = X_PX;
+            curY = Y_PX;
+     7bc:	07003c04 	movi	fp,240
+        if (isSmall) {
+            curX = SMALL_X_PX;
+            curY = SMALL_Y_PX;
+        }
+        else {
+            curX = X_PX;
+     7c0:	05c05004 	movi	r23,320
+     7c4:	00000206 	br	7d0 <main+0x338>
+            sort = (alt_u16*)SORT_BUF_BASE_2;
+        }
+
+        if (isSmall) {
+            curX = SMALL_X_PX;
+            curY = SMALL_Y_PX;
+     7c8:	07001e04 	movi	fp,120
+
+            sort = (alt_u16*)SORT_BUF_BASE_2;
+        }
+
+        if (isSmall) {
+            curX = SMALL_X_PX;
+     7cc:	05c02804 	movi	r23,160
+     7d0:	bf11383a 	mul	r8,r23,fp
+            alt_u8 b0 = *in++;
+            alt_u8 b1 = *in++;
+            alt_u8 b2 = *in++;
+
+            RED_BUF[2 * i]       = b0 & 0x0F;
+            GREEN_BUF[2 * i]     = (b0 & 0xF0) >> 4;
+     7d4:	02e024b4 	movhi	r11,32914
+     7d8:	b1c00044 	addi	r7,r22,1
+     7dc:	b1800084 	addi	r6,r22,2
+        // ------------------------------------------------------------
+        // Unpack RGB packed data into separate 4-bit colour buffers
+        // 3 bytes = 2 pixels
+        // ------------------------------------------------------------
+        alt_u8 *in = raw;
+        int iterations = (curX * curY / 2);
+     7e0:	0005883a 	mov	r2,zero
+        for (int i = 0; i < iterations; i++) {
+            alt_u8 b0 = *in++;
+            alt_u8 b1 = *in++;
+            alt_u8 b2 = *in++;
+
+            RED_BUF[2 * i]       = b0 & 0x0F;
+     7e4:	03202434 	movhi	r12,32912
+            GREEN_BUF[2 * i]     = (b0 & 0xF0) >> 4;
+            BLUE_BUF[2 * i]      = b1 & 0x0F;
+     7e8:	02a02534 	movhi	r10,32916
+
+            RED_BUF[2 * i + 1]   = (b1 & 0xF0) >> 4;
+            BLUE_BUF[2 * i + 1]  = (b2 & 0xF0) >> 4;
+            GREEN_BUF[2 * i + 1] = b2 & 0x0F;
+     7ec:	5a400044 	addi	r9,r11,1
+        // ------------------------------------------------------------
+        alt_u8 *in = raw;
+        int iterations = (curX * curY / 2);
+
+        for (int i = 0; i < iterations; i++) {
+            alt_u8 b0 = *in++;
+     7f0:	b1000003 	ldbu	r4,0(r22)
+            alt_u8 b1 = *in++;
+     7f4:	38c00003 	ldbu	r3,0(r7)
+            alt_u8 b2 = *in++;
+
+            RED_BUF[2 * i]       = b0 & 0x0F;
+     7f8:	131b883a 	add	r13,r2,r12
+     7fc:	238003cc 	andi	r14,r4,15
+            GREEN_BUF[2 * i]     = (b0 & 0xF0) >> 4;
+     800:	21003fcc 	andi	r4,r4,255
+     804:	2008d13a 	srli	r4,r4,4
+        int iterations = (curX * curY / 2);
+
+        for (int i = 0; i < iterations; i++) {
+            alt_u8 b0 = *in++;
+            alt_u8 b1 = *in++;
+            alt_u8 b2 = *in++;
+     808:	31400003 	ldbu	r5,0(r6)
+
+            RED_BUF[2 * i]       = b0 & 0x0F;
+     80c:	6b800005 	stb	r14,0(r13)
+            GREEN_BUF[2 * i]     = (b0 & 0xF0) >> 4;
+     810:	12db883a 	add	r13,r2,r11
+     814:	69000005 	stb	r4,0(r13)
+            BLUE_BUF[2 * i]      = b1 & 0x0F;
+     818:	1289883a 	add	r4,r2,r10
+     81c:	1b4003cc 	andi	r13,r3,15
+
+            RED_BUF[2 * i + 1]   = (b1 & 0xF0) >> 4;
+     820:	18c03fcc 	andi	r3,r3,255
+            alt_u8 b1 = *in++;
+            alt_u8 b2 = *in++;
+
+            RED_BUF[2 * i]       = b0 & 0x0F;
+            GREEN_BUF[2 * i]     = (b0 & 0xF0) >> 4;
+            BLUE_BUF[2 * i]      = b1 & 0x0F;
+     824:	23400005 	stb	r13,0(r4)
+
+            RED_BUF[2 * i + 1]   = (b1 & 0xF0) >> 4;
+     828:	1806d13a 	srli	r3,r3,4
+     82c:	03602434 	movhi	r13,32912
+     830:	6b400044 	addi	r13,r13,1
+     834:	1349883a 	add	r4,r2,r13
+     838:	20c00005 	stb	r3,0(r4)
+            BLUE_BUF[2 * i + 1]  = (b2 & 0xF0) >> 4;
+     83c:	00e02534 	movhi	r3,32916
+     840:	18c00044 	addi	r3,r3,1
+     844:	10c9883a 	add	r4,r2,r3
+     848:	28c03fcc 	andi	r3,r5,255
+     84c:	1806d13a 	srli	r3,r3,4
+            GREEN_BUF[2 * i + 1] = b2 & 0x0F;
+     850:	294003cc 	andi	r5,r5,15
+     854:	b58000c4 	addi	r22,r22,3
+            RED_BUF[2 * i]       = b0 & 0x0F;
+            GREEN_BUF[2 * i]     = (b0 & 0xF0) >> 4;
+            BLUE_BUF[2 * i]      = b1 & 0x0F;
+
+            RED_BUF[2 * i + 1]   = (b1 & 0xF0) >> 4;
+            BLUE_BUF[2 * i + 1]  = (b2 & 0xF0) >> 4;
+     858:	20c00005 	stb	r3,0(r4)
+            GREEN_BUF[2 * i + 1] = b2 & 0x0F;
+     85c:	1247883a 	add	r3,r2,r9
+     860:	19400005 	stb	r5,0(r3)
+     864:	10800084 	addi	r2,r2,2
+     868:	39c000c4 	addi	r7,r7,3
+     86c:	318000c4 	addi	r6,r6,3
+        // 3 bytes = 2 pixels
+        // ------------------------------------------------------------
+        alt_u8 *in = raw;
+        int iterations = (curX * curY / 2);
+
+        for (int i = 0; i < iterations; i++) {
+     870:	40bfdf1e 	bne	r8,r2,7f0 <__alt_data_end+0xfff007f0>
+        }
+
+        // ------------------------------------------------------------
+        // Handle double tap for single image processing mode
+        // ------------------------------------------------------------
+        altera_avalon_mutex_lock(mutex, 1);
+     874:	01400044 	movi	r5,1
+     878:	8809883a 	mov	r4,r17
+     87c:	000169c0 	call	169c <altera_avalon_mutex_lock>
+
+        if (*DOUBLE_TAP_FLAG) {
+     880:	03602034 	movhi	r13,32896
+     884:	6b4004c4 	addi	r13,r13,19
+     888:	68800003 	ldbu	r2,0(r13)
+     88c:	10803fcc 	andi	r2,r2,255
+     890:	10000e26 	beq	r2,zero,8cc <main+0x434>
+            *DOUBLE_TAP_FLAG = 0;
+     894:	68000005 	stb	zero,0(r13)
+
+            if (!quadMode) {
+     898:	a000091e 	bne	r20,zero,8c0 <main+0x428>
+                single_image_mode++;
+     89c:	d8c00217 	ldw	r3,8(sp)
+
+                if (single_image_mode >= 4) {
+     8a0:	008000c4 	movi	r2,3
+
+        if (*DOUBLE_TAP_FLAG) {
+            *DOUBLE_TAP_FLAG = 0;
+
+            if (!quadMode) {
+                single_image_mode++;
+     8a4:	18c00044 	addi	r3,r3,1
+     8a8:	d8c00215 	stw	r3,8(sp)
+
+                if (single_image_mode >= 4) {
+     8ac:	10c0010e 	bge	r2,r3,8b4 <main+0x41c>
+                    single_image_mode = 0;
+     8b0:	d8000215 	stw	zero,8(sp)
+                }
+
+                print_single_mode(single_image_mode);
+     8b4:	d9000217 	ldw	r4,8(sp)
+     8b8:	00001040 	call	104 <print_single_mode>
+     8bc:	00000306 	br	8cc <main+0x434>
+            }
+            else {
+                alt_putstr("Double tap ignored in quad mode\n");
+     8c0:	01000034 	movhi	r4,0
+     8c4:	2106b304 	addi	r4,r4,6860
+     8c8:	00015500 	call	1550 <alt_putstr>
+            }
+        }
+
+        altera_avalon_mutex_unlock(mutex);
+     8cc:	8809883a 	mov	r4,r17
+     8d0:	00016e80 	call	16e8 <altera_avalon_mutex_unlock>
+        // ------------------------------------------------------------
+        // Image processing and output buffer generation
+        // ------------------------------------------------------------
+        alt_u16 *out = sort;
+
+        if (isSmall) {
+     8d4:	98005326 	beq	r19,zero,a24 <main+0x58c>
+     8d8:	04c00084 	movi	r19,2
+ * 1 = flipped
+ * 2 = blurred
+ * 3 = edge detected
+ */
+static int get_quad_image_mode(int quadrant, int quad_rotation) {
+    if (quad_rotation == 0) {
+     8dc:	80000626 	beq	r16,zero,8f8 <main+0x460>
+        if (quadrant == 0) return 0;
+        if (quadrant == 1) return 1;
+        if (quadrant == 2) return 2;
+        return 3;
+    }
+    else if (quad_rotation == 1) {
+     8e0:	03400044 	movi	r13,1
+     8e4:	83400826 	beq	r16,r13,908 <main+0x470>
+        if (quadrant == 0) return 2;
+        if (quadrant == 1) return 0;
+        if (quadrant == 2) return 3;
+        return 1;
+    }
+    else if (quad_rotation == 2) {
+     8e8:	84c08b1e 	bne	r16,r19,b18 <main+0x680>
+        if (quadrant == 0) return 3;
+     8ec:	028000c4 	movi	r10,3
+        if (quadrant == 0) return 2;
+        if (quadrant == 1) return 0;
+        if (quadrant == 2) return 3;
+        return 1;
+    }
+    else if (quad_rotation == 2) {
+     8f0:	8017883a 	mov	r11,r16
+     8f4:	00008a06 	br	b20 <main+0x688>
+ * 2 = blurred
+ * 3 = edge detected
+ */
+static int get_quad_image_mode(int quadrant, int quad_rotation) {
+    if (quad_rotation == 0) {
+        if (quadrant == 0) return 0;
+     8f8:	0015883a 	mov	r10,zero
+        if (quadrant == 1) return 1;
+     8fc:	02c00044 	movi	r11,1
+        if (quadrant == 2) return 2;
+        return 3;
+     900:	058000c4 	movi	r22,3
+     904:	00000406 	br	918 <main+0x480>
+    }
+    else if (quad_rotation == 1) {
+        if (quadrant == 0) return 2;
+     908:	9815883a 	mov	r10,r19
+        if (quadrant == 1) return 0;
+     90c:	0017883a 	mov	r11,zero
+        if (quadrant == 2) return 3;
+     910:	04c000c4 	movi	r19,3
+        return 1;
+     914:	802d883a 	mov	r22,r16
+     918:	a811883a 	mov	r8,r21
+            int tl_mode = get_quad_image_mode(0, quad_rotation);
+            int tr_mode = get_quad_image_mode(1, quad_rotation);
+            int bl_mode = get_quad_image_mode(2, quad_rotation);
+            int br_mode = get_quad_image_mode(3, quad_rotation);
+
+            for (int y = 0; y < SMALL_Y_PX; y++) {
+     91c:	03001e04 	movi	r12,120
+     920:	002b883a 	mov	r21,zero
+     924:	00c00074 	movhi	r3,1
+     928:	18cb0004 	addi	r3,r3,11264
+     92c:	40d3883a 	add	r9,r8,r3
+static int get_quad_image_mode(int quadrant, int quad_rotation) {
+    if (quad_rotation == 0) {
+        if (quadrant == 0) return 0;
+        if (quadrant == 1) return 1;
+        if (quadrant == 2) return 2;
+        return 3;
+     930:	0029883a 	mov	r20,zero
+     934:	4007883a 	mov	r3,r8
+            int bl_mode = get_quad_image_mode(2, quad_rotation);
+            int br_mode = get_quad_image_mode(3, quad_rotation);
+
+            for (int y = 0; y < SMALL_Y_PX; y++) {
+                for (int x = 0; x < SMALL_X_PX; x++) {
+                    alt_u16 tl_pixel = processed_pixel(tl_mode, x, y, curX, curY);
+     938:	5009883a 	mov	r4,r10
+     93c:	a00b883a 	mov	r5,r20
+     940:	b80f883a 	mov	r7,r23
+     944:	a80d883a 	mov	r6,r21
+     948:	df000015 	stw	fp,0(sp)
+     94c:	d8c01015 	stw	r3,64(sp)
+     950:	da000f15 	stw	r8,60(sp)
+     954:	da400d15 	stw	r9,52(sp)
+     958:	da800b15 	stw	r10,44(sp)
+     95c:	db000e15 	stw	r12,56(sp)
+     960:	dac00c15 	stw	r11,48(sp)
+     964:	00001480 	call	148 <processed_pixel>
+                    alt_u16 tr_pixel = processed_pixel(tr_mode, x, y, curX, curY);
+     968:	dac00c17 	ldw	r11,48(sp)
+            int bl_mode = get_quad_image_mode(2, quad_rotation);
+            int br_mode = get_quad_image_mode(3, quad_rotation);
+
+            for (int y = 0; y < SMALL_Y_PX; y++) {
+                for (int x = 0; x < SMALL_X_PX; x++) {
+                    alt_u16 tl_pixel = processed_pixel(tl_mode, x, y, curX, curY);
+     96c:	101f883a 	mov	r15,r2
+                    alt_u16 tr_pixel = processed_pixel(tr_mode, x, y, curX, curY);
+     970:	a00b883a 	mov	r5,r20
+     974:	5809883a 	mov	r4,r11
+     978:	b80f883a 	mov	r7,r23
+     97c:	a80d883a 	mov	r6,r21
+     980:	df000015 	stw	fp,0(sp)
+     984:	dbc00a15 	stw	r15,40(sp)
+     988:	00001480 	call	148 <processed_pixel>
+     98c:	101d883a 	mov	r14,r2
+                    alt_u16 bl_pixel = processed_pixel(bl_mode, x, y, curX, curY);
+     990:	a00b883a 	mov	r5,r20
+     994:	b80f883a 	mov	r7,r23
+     998:	a80d883a 	mov	r6,r21
+     99c:	9809883a 	mov	r4,r19
+     9a0:	df000015 	stw	fp,0(sp)
+     9a4:	db800915 	stw	r14,36(sp)
+     9a8:	00001480 	call	148 <processed_pixel>
+     9ac:	101b883a 	mov	r13,r2
+                    alt_u16 br_pixel = processed_pixel(br_mode, x, y, curX, curY);
+     9b0:	a00b883a 	mov	r5,r20
+     9b4:	df000015 	stw	fp,0(sp)
+     9b8:	b80f883a 	mov	r7,r23
+     9bc:	a80d883a 	mov	r6,r21
+     9c0:	b009883a 	mov	r4,r22
+     9c4:	db400815 	stw	r13,32(sp)
+     9c8:	00001480 	call	148 <processed_pixel>
+
+                    // Top-left
+                    out[y * X_PX + x] = tl_pixel;
+     9cc:	d8c01017 	ldw	r3,64(sp)
+     9d0:	dbc00a17 	ldw	r15,40(sp)
+
+                    // Top-right
+                    out[y * X_PX + x + SMALL_X_PX] = tr_pixel;
+     9d4:	db800917 	ldw	r14,36(sp)
+
+                    // Bottom-left
+                    out[(y + SMALL_Y_PX) * X_PX + x] = bl_pixel;
+     9d8:	da400d17 	ldw	r9,52(sp)
+     9dc:	db400817 	ldw	r13,32(sp)
+                    alt_u16 tr_pixel = processed_pixel(tr_mode, x, y, curX, curY);
+                    alt_u16 bl_pixel = processed_pixel(bl_mode, x, y, curX, curY);
+                    alt_u16 br_pixel = processed_pixel(br_mode, x, y, curX, curY);
+
+                    // Top-left
+                    out[y * X_PX + x] = tl_pixel;
+     9e0:	1bc0000d 	sth	r15,0(r3)
+
+                    // Top-right
+                    out[y * X_PX + x + SMALL_X_PX] = tr_pixel;
+     9e4:	1b80500d 	sth	r14,320(r3)
+
+                    // Bottom-left
+                    out[(y + SMALL_Y_PX) * X_PX + x] = bl_pixel;
+
+                    // Bottom-right
+                    out[(y + SMALL_Y_PX) * X_PX + x + SMALL_X_PX] = br_pixel;
+     9e8:	4880500d 	sth	r2,320(r9)
+
+                    // Top-right
+                    out[y * X_PX + x + SMALL_X_PX] = tr_pixel;
+
+                    // Bottom-left
+                    out[(y + SMALL_Y_PX) * X_PX + x] = bl_pixel;
+     9ec:	4b40000d 	sth	r13,0(r9)
+            int tr_mode = get_quad_image_mode(1, quad_rotation);
+            int bl_mode = get_quad_image_mode(2, quad_rotation);
+            int br_mode = get_quad_image_mode(3, quad_rotation);
+
+            for (int y = 0; y < SMALL_Y_PX; y++) {
+                for (int x = 0; x < SMALL_X_PX; x++) {
+     9f0:	a5000044 	addi	r20,r20,1
+     9f4:	00802804 	movi	r2,160
+     9f8:	18c00084 	addi	r3,r3,2
+     9fc:	4a400084 	addi	r9,r9,2
+     a00:	da000f17 	ldw	r8,60(sp)
+     a04:	da800b17 	ldw	r10,44(sp)
+     a08:	dac00c17 	ldw	r11,48(sp)
+     a0c:	db000e17 	ldw	r12,56(sp)
+     a10:	a0bfc91e 	bne	r20,r2,938 <__alt_data_end+0xfff00938>
+            int tl_mode = get_quad_image_mode(0, quad_rotation);
+            int tr_mode = get_quad_image_mode(1, quad_rotation);
+            int bl_mode = get_quad_image_mode(2, quad_rotation);
+            int br_mode = get_quad_image_mode(3, quad_rotation);
+
+            for (int y = 0; y < SMALL_Y_PX; y++) {
+     a14:	ad400044 	addi	r21,r21,1
+     a18:	4200a004 	addi	r8,r8,640
+     a1c:	ab3fc11e 	bne	r21,r12,924 <__alt_data_end+0xfff00924>
+     a20:	00001606 	br	a7c <main+0x5e4>
+     a24:	0029883a 	mov	r20,zero
+             *
+             * Double tap cycles:
+             * original -> flipped -> blurred -> edge -> original
+             */
+            for (int y = 0; y < Y_PX; y++) {
+                for (int x = 0; x < X_PX; x++) {
+     a28:	00c05004 	movi	r3,320
+             * Single mode output.
+             *
+             * Double tap cycles:
+             * original -> flipped -> blurred -> edge -> original
+             */
+            for (int y = 0; y < Y_PX; y++) {
+     a2c:	02003c04 	movi	r8,240
+     a30:	a4c0a024 	muli	r19,r20,640
+            int tl_mode = get_quad_image_mode(0, quad_rotation);
+            int tr_mode = get_quad_image_mode(1, quad_rotation);
+            int bl_mode = get_quad_image_mode(2, quad_rotation);
+            int br_mode = get_quad_image_mode(3, quad_rotation);
+
+            for (int y = 0; y < SMALL_Y_PX; y++) {
+     a34:	002d883a 	mov	r22,zero
+     a38:	ace7883a 	add	r19,r21,r19
+             * Double tap cycles:
+             * original -> flipped -> blurred -> edge -> original
+             */
+            for (int y = 0; y < Y_PX; y++) {
+                for (int x = 0; x < X_PX; x++) {
+                    *out++ = processed_pixel(single_image_mode, x, y, curX, curY);
+     a3c:	d9000217 	ldw	r4,8(sp)
+     a40:	b00b883a 	mov	r5,r22
+     a44:	df000015 	stw	fp,0(sp)
+     a48:	b80f883a 	mov	r7,r23
+     a4c:	a00d883a 	mov	r6,r20
+     a50:	d8c01015 	stw	r3,64(sp)
+     a54:	da000f15 	stw	r8,60(sp)
+     a58:	00001480 	call	148 <processed_pixel>
+             *
+             * Double tap cycles:
+             * original -> flipped -> blurred -> edge -> original
+             */
+            for (int y = 0; y < Y_PX; y++) {
+                for (int x = 0; x < X_PX; x++) {
+     a5c:	d8c01017 	ldw	r3,64(sp)
+                    *out++ = processed_pixel(single_image_mode, x, y, curX, curY);
+     a60:	9880000d 	sth	r2,0(r19)
+             *
+             * Double tap cycles:
+             * original -> flipped -> blurred -> edge -> original
+             */
+            for (int y = 0; y < Y_PX; y++) {
+                for (int x = 0; x < X_PX; x++) {
+     a64:	b5800044 	addi	r22,r22,1
+     a68:	9cc00084 	addi	r19,r19,2
+     a6c:	da000f17 	ldw	r8,60(sp)
+     a70:	b0fff21e 	bne	r22,r3,a3c <__alt_data_end+0xfff00a3c>
+             * Single mode output.
+             *
+             * Double tap cycles:
+             * original -> flipped -> blurred -> edge -> original
+             */
+            for (int y = 0; y < Y_PX; y++) {
+     a74:	a5000044 	addi	r20,r20,1
+     a78:	a23fed1e 	bne	r20,r8,a30 <__alt_data_end+0xfff00a30>
+                    *out++ = processed_pixel(single_image_mode, x, y, curX, curY);
+                }
+            }
+        }
+
+        alt_putstr("Frame processed\n");
+     a7c:	01000034 	movhi	r4,0
+     a80:	2106bc04 	addi	r4,r4,6896
+     a84:	00015500 	call	1550 <alt_putstr>
+
+        // ------------------------------------------------------------
+        // Update shared buffer flags
+        // ------------------------------------------------------------
+        altera_avalon_mutex_lock(mutex, 1);
+     a88:	8809883a 	mov	r4,r17
+     a8c:	01400044 	movi	r5,1
+     a90:	000169c0 	call	169c <altera_avalon_mutex_lock>
+     a94:	00a02034 	movhi	r2,32896
+
+        if (rawBuffToUse == 0) {
+     a98:	db400517 	ldw	r13,20(sp)
+            *FLAG_RAW_READY = *FLAG_RAW_READY & ~0b01;
+     a9c:	11000003 	ldbu	r4,0(r2)
+        // ------------------------------------------------------------
+        // Update shared buffer flags
+        // ------------------------------------------------------------
+        altera_avalon_mutex_lock(mutex, 1);
+
+        if (rawBuffToUse == 0) {
+     aa0:	6800021e 	bne	r13,zero,aac <main+0x614>
+            *FLAG_RAW_READY = *FLAG_RAW_READY & ~0b01;
+     aa4:	00ffff84 	movi	r3,-2
+     aa8:	00000106 	br	ab0 <main+0x618>
+        }
+        else {
+            *FLAG_RAW_READY = *FLAG_RAW_READY & ~0b10;
+     aac:	00ffff44 	movi	r3,-3
+     ab0:	20c6703a 	and	r3,r4,r3
+     ab4:	10c00005 	stb	r3,0(r2)
+        }
+
+        if (sortBuffToFill == 0) {
+     ab8:	d8c00617 	ldw	r3,24(sp)
+     abc:	1800061e 	bne	r3,zero,ad8 <main+0x640>
+            *FLAG_SORT_READY = *FLAG_SORT_READY | 0b01;
+     ac0:	03602034 	movhi	r13,32896
+     ac4:	6b400044 	addi	r13,r13,1
+     ac8:	68800003 	ldbu	r2,0(r13)
+     acc:	10800054 	ori	r2,r2,1
+     ad0:	68800005 	stb	r2,0(r13)
+     ad4:	00000506 	br	aec <main+0x654>
+        }
+        else {
+            *FLAG_SORT_READY = *FLAG_SORT_READY | 0b10;
+     ad8:	00e02034 	movhi	r3,32896
+     adc:	18c00044 	addi	r3,r3,1
+     ae0:	18800003 	ldbu	r2,0(r3)
+     ae4:	10800094 	ori	r2,r2,2
+     ae8:	18800005 	stb	r2,0(r3)
+        }
+
+        altera_avalon_mutex_unlock(mutex);
+     aec:	8809883a 	mov	r4,r17
+     af0:	00016e80 	call	16e8 <altera_avalon_mutex_unlock>
+     af4:	db400517 	ldw	r13,20(sp)
+     af8:	d8c00617 	ldw	r3,24(sp)
+     afc:	6b40005c 	xori	r13,r13,1
+     b00:	db400515 	stw	r13,20(sp)
+                alt_putstr("Single mode enabled\n");
+                print_single_mode(single_image_mode);
+            }
+        }
+
+        prevKeys = keys;
+     b04:	db400717 	ldw	r13,28(sp)
+     b08:	18c0005c 	xori	r3,r3,1
+     b0c:	d8c00615 	stw	r3,24(sp)
+     b10:	6805883a 	mov	r2,r13
+
+        altera_avalon_mutex_unlock(mutex);
+
+        rawBuffToUse = !rawBuffToUse;
+        sortBuffToFill = !sortBuffToFill;
+    }
+     b14:	003e9006 	br	558 <__alt_data_end+0xfff00558>
+        if (quadrant == 1) return 2;
+        if (quadrant == 2) return 1;
+        return 0;
+    }
+    else {
+        if (quadrant == 0) return 1;
+     b18:	02800044 	movi	r10,1
+        if (quadrant == 1) return 3;
+     b1c:	02c000c4 	movi	r11,3
+        if (quadrant == 2) return 0;
+        return 2;
+     b20:	85800098 	cmpnei	r22,r16,2
+        return 0;
+    }
+    else {
+        if (quadrant == 0) return 1;
+        if (quadrant == 1) return 3;
+        if (quadrant == 2) return 0;
+     b24:	84c000a0 	cmpeqi	r19,r16,2
+        return 2;
+     b28:	b02c907a 	slli	r22,r22,1
+     b2c:	003f7a06 	br	918 <__alt_data_end+0xfff00918>
+
+00000b30 <__divsi3>:
+     b30:	20001b16 	blt	r4,zero,ba0 <__divsi3+0x70>
+     b34:	000f883a 	mov	r7,zero
+     b38:	28001616 	blt	r5,zero,b94 <__divsi3+0x64>
+     b3c:	200d883a 	mov	r6,r4
+     b40:	29001a2e 	bgeu	r5,r4,bac <__divsi3+0x7c>
+     b44:	00800804 	movi	r2,32
+     b48:	00c00044 	movi	r3,1
+     b4c:	00000106 	br	b54 <__divsi3+0x24>
+     b50:	10000d26 	beq	r2,zero,b88 <__divsi3+0x58>
+     b54:	294b883a 	add	r5,r5,r5
+     b58:	10bfffc4 	addi	r2,r2,-1
+     b5c:	18c7883a 	add	r3,r3,r3
+     b60:	293ffb36 	bltu	r5,r4,b50 <__alt_data_end+0xfff00b50>
+     b64:	0005883a 	mov	r2,zero
+     b68:	18000726 	beq	r3,zero,b88 <__divsi3+0x58>
+     b6c:	0005883a 	mov	r2,zero
+     b70:	31400236 	bltu	r6,r5,b7c <__divsi3+0x4c>
+     b74:	314dc83a 	sub	r6,r6,r5
+     b78:	10c4b03a 	or	r2,r2,r3
+     b7c:	1806d07a 	srli	r3,r3,1
+     b80:	280ad07a 	srli	r5,r5,1
+     b84:	183ffa1e 	bne	r3,zero,b70 <__alt_data_end+0xfff00b70>
+     b88:	38000126 	beq	r7,zero,b90 <__divsi3+0x60>
+     b8c:	0085c83a 	sub	r2,zero,r2
+     b90:	f800283a 	ret
+     b94:	014bc83a 	sub	r5,zero,r5
+     b98:	39c0005c 	xori	r7,r7,1
+     b9c:	003fe706 	br	b3c <__alt_data_end+0xfff00b3c>
+     ba0:	0109c83a 	sub	r4,zero,r4
+     ba4:	01c00044 	movi	r7,1
+     ba8:	003fe306 	br	b38 <__alt_data_end+0xfff00b38>
+     bac:	00c00044 	movi	r3,1
+     bb0:	003fee06 	br	b6c <__alt_data_end+0xfff00b6c>
+
+00000bb4 <__modsi3>:
+     bb4:	20001716 	blt	r4,zero,c14 <__modsi3+0x60>
+     bb8:	000f883a 	mov	r7,zero
+     bbc:	2005883a 	mov	r2,r4
+     bc0:	28001216 	blt	r5,zero,c0c <__modsi3+0x58>
+     bc4:	2900162e 	bgeu	r5,r4,c20 <__modsi3+0x6c>
+     bc8:	01800804 	movi	r6,32
+     bcc:	00c00044 	movi	r3,1
+     bd0:	00000106 	br	bd8 <__modsi3+0x24>
+     bd4:	30000a26 	beq	r6,zero,c00 <__modsi3+0x4c>
+     bd8:	294b883a 	add	r5,r5,r5
+     bdc:	31bfffc4 	addi	r6,r6,-1
+     be0:	18c7883a 	add	r3,r3,r3
+     be4:	293ffb36 	bltu	r5,r4,bd4 <__alt_data_end+0xfff00bd4>
+     be8:	18000526 	beq	r3,zero,c00 <__modsi3+0x4c>
+     bec:	1806d07a 	srli	r3,r3,1
+     bf0:	11400136 	bltu	r2,r5,bf8 <__modsi3+0x44>
+     bf4:	1145c83a 	sub	r2,r2,r5
+     bf8:	280ad07a 	srli	r5,r5,1
+     bfc:	183ffb1e 	bne	r3,zero,bec <__alt_data_end+0xfff00bec>
+     c00:	38000126 	beq	r7,zero,c08 <__modsi3+0x54>
+     c04:	0085c83a 	sub	r2,zero,r2
+     c08:	f800283a 	ret
+     c0c:	014bc83a 	sub	r5,zero,r5
+     c10:	003fec06 	br	bc4 <__alt_data_end+0xfff00bc4>
+     c14:	0109c83a 	sub	r4,zero,r4
+     c18:	01c00044 	movi	r7,1
+     c1c:	003fe706 	br	bbc <__alt_data_end+0xfff00bbc>
+     c20:	00c00044 	movi	r3,1
+     c24:	003ff106 	br	bec <__alt_data_end+0xfff00bec>
+
+00000c28 <__udivsi3>:
+     c28:	200d883a 	mov	r6,r4
+     c2c:	2900152e 	bgeu	r5,r4,c84 <__udivsi3+0x5c>
+     c30:	28001416 	blt	r5,zero,c84 <__udivsi3+0x5c>
+     c34:	00800804 	movi	r2,32
+     c38:	00c00044 	movi	r3,1
+     c3c:	00000206 	br	c48 <__udivsi3+0x20>
+     c40:	10000e26 	beq	r2,zero,c7c <__udivsi3+0x54>
+     c44:	28000516 	blt	r5,zero,c5c <__udivsi3+0x34>
+     c48:	294b883a 	add	r5,r5,r5
+     c4c:	10bfffc4 	addi	r2,r2,-1
+     c50:	18c7883a 	add	r3,r3,r3
+     c54:	293ffa36 	bltu	r5,r4,c40 <__alt_data_end+0xfff00c40>
+     c58:	18000826 	beq	r3,zero,c7c <__udivsi3+0x54>
+     c5c:	0005883a 	mov	r2,zero
+     c60:	31400236 	bltu	r6,r5,c6c <__udivsi3+0x44>
+     c64:	314dc83a 	sub	r6,r6,r5
+     c68:	10c4b03a 	or	r2,r2,r3
+     c6c:	1806d07a 	srli	r3,r3,1
+     c70:	280ad07a 	srli	r5,r5,1
+     c74:	183ffa1e 	bne	r3,zero,c60 <__alt_data_end+0xfff00c60>
+     c78:	f800283a 	ret
+     c7c:	0005883a 	mov	r2,zero
+     c80:	f800283a 	ret
+     c84:	00c00044 	movi	r3,1
+     c88:	003ff406 	br	c5c <__alt_data_end+0xfff00c5c>
+
+00000c8c <__umodsi3>:
+     c8c:	2005883a 	mov	r2,r4
+     c90:	2900122e 	bgeu	r5,r4,cdc <__umodsi3+0x50>
+     c94:	28001116 	blt	r5,zero,cdc <__umodsi3+0x50>
+     c98:	01800804 	movi	r6,32
+     c9c:	00c00044 	movi	r3,1
+     ca0:	00000206 	br	cac <__umodsi3+0x20>
+     ca4:	30000c26 	beq	r6,zero,cd8 <__umodsi3+0x4c>
+     ca8:	28000516 	blt	r5,zero,cc0 <__umodsi3+0x34>
+     cac:	294b883a 	add	r5,r5,r5
+     cb0:	31bfffc4 	addi	r6,r6,-1
+     cb4:	18c7883a 	add	r3,r3,r3
+     cb8:	293ffa36 	bltu	r5,r4,ca4 <__alt_data_end+0xfff00ca4>
+     cbc:	18000626 	beq	r3,zero,cd8 <__umodsi3+0x4c>
+     cc0:	1806d07a 	srli	r3,r3,1
+     cc4:	11400136 	bltu	r2,r5,ccc <__umodsi3+0x40>
+     cc8:	1145c83a 	sub	r2,r2,r5
+     ccc:	280ad07a 	srli	r5,r5,1
+     cd0:	183ffb1e 	bne	r3,zero,cc0 <__alt_data_end+0xfff00cc0>
+     cd4:	f800283a 	ret
+     cd8:	f800283a 	ret
+     cdc:	00c00044 	movi	r3,1
+     ce0:	003ff706 	br	cc0 <__alt_data_end+0xfff00cc0>
+
+00000ce4 <_printf_r>:
+     ce4:	defffd04 	addi	sp,sp,-12
+     ce8:	dfc00015 	stw	ra,0(sp)
+     cec:	d9800115 	stw	r6,4(sp)
+     cf0:	d9c00215 	stw	r7,8(sp)
+     cf4:	20c00217 	ldw	r3,8(r4)
+     cf8:	01800034 	movhi	r6,0
+     cfc:	3184c604 	addi	r6,r6,4888
+     d00:	19800115 	stw	r6,4(r3)
+     d04:	280d883a 	mov	r6,r5
+     d08:	21400217 	ldw	r5,8(r4)
+     d0c:	d9c00104 	addi	r7,sp,4
+     d10:	0000dd80 	call	dd8 <___vfprintf_internal_r>
+     d14:	dfc00017 	ldw	ra,0(sp)
+     d18:	dec00304 	addi	sp,sp,12
+     d1c:	f800283a 	ret
+
+00000d20 <printf>:
+     d20:	defffc04 	addi	sp,sp,-16
+     d24:	dfc00015 	stw	ra,0(sp)
+     d28:	d9400115 	stw	r5,4(sp)
+     d2c:	d9800215 	stw	r6,8(sp)
+     d30:	d9c00315 	stw	r7,12(sp)
+     d34:	00800034 	movhi	r2,0
+     d38:	1086fe04 	addi	r2,r2,7160
+     d3c:	10800017 	ldw	r2,0(r2)
+     d40:	01400034 	movhi	r5,0
+     d44:	2944c604 	addi	r5,r5,4888
+     d48:	10c00217 	ldw	r3,8(r2)
+     d4c:	d9800104 	addi	r6,sp,4
+     d50:	19400115 	stw	r5,4(r3)
+     d54:	200b883a 	mov	r5,r4
+     d58:	11000217 	ldw	r4,8(r2)
+     d5c:	00012fc0 	call	12fc <__vfprintf_internal>
+     d60:	dfc00017 	ldw	ra,0(sp)
+     d64:	dec00404 	addi	sp,sp,16
+     d68:	f800283a 	ret
+
+00000d6c <print_repeat>:
+     d6c:	defffb04 	addi	sp,sp,-20
+     d70:	dc800315 	stw	r18,12(sp)
+     d74:	dc400215 	stw	r17,8(sp)
+     d78:	dc000115 	stw	r16,4(sp)
+     d7c:	dfc00415 	stw	ra,16(sp)
+     d80:	2025883a 	mov	r18,r4
+     d84:	2823883a 	mov	r17,r5
+     d88:	d9800005 	stb	r6,0(sp)
+     d8c:	3821883a 	mov	r16,r7
+     d90:	04000a0e 	bge	zero,r16,dbc <print_repeat+0x50>
+     d94:	88800117 	ldw	r2,4(r17)
+     d98:	01c00044 	movi	r7,1
+     d9c:	d80d883a 	mov	r6,sp
+     da0:	880b883a 	mov	r5,r17
+     da4:	9009883a 	mov	r4,r18
+     da8:	103ee83a 	callr	r2
+     dac:	843fffc4 	addi	r16,r16,-1
+     db0:	103ff726 	beq	r2,zero,d90 <__alt_data_end+0xfff00d90>
+     db4:	00bfffc4 	movi	r2,-1
+     db8:	00000106 	br	dc0 <print_repeat+0x54>
+     dbc:	0005883a 	mov	r2,zero
+     dc0:	dfc00417 	ldw	ra,16(sp)
+     dc4:	dc800317 	ldw	r18,12(sp)
+     dc8:	dc400217 	ldw	r17,8(sp)
+     dcc:	dc000117 	ldw	r16,4(sp)
+     dd0:	dec00504 	addi	sp,sp,20
+     dd4:	f800283a 	ret
+
+00000dd8 <___vfprintf_internal_r>:
+     dd8:	deffe504 	addi	sp,sp,-108
+     ddc:	d8c00804 	addi	r3,sp,32
+     de0:	df001915 	stw	fp,100(sp)
+     de4:	ddc01815 	stw	r23,96(sp)
+     de8:	dd801715 	stw	r22,92(sp)
+     dec:	dd401615 	stw	r21,88(sp)
+     df0:	dd001515 	stw	r20,84(sp)
+     df4:	dcc01415 	stw	r19,80(sp)
+     df8:	dc801315 	stw	r18,76(sp)
+     dfc:	dc401215 	stw	r17,72(sp)
+     e00:	dc001115 	stw	r16,68(sp)
+     e04:	dfc01a15 	stw	ra,104(sp)
+     e08:	2027883a 	mov	r19,r4
+     e0c:	2839883a 	mov	fp,r5
+     e10:	382d883a 	mov	r22,r7
+     e14:	d9800f15 	stw	r6,60(sp)
+     e18:	0021883a 	mov	r16,zero
+     e1c:	d8000e15 	stw	zero,56(sp)
+     e20:	002f883a 	mov	r23,zero
+     e24:	002b883a 	mov	r21,zero
+     e28:	0025883a 	mov	r18,zero
+     e2c:	0023883a 	mov	r17,zero
+     e30:	d8000c15 	stw	zero,48(sp)
+     e34:	d8000b15 	stw	zero,44(sp)
+     e38:	0029883a 	mov	r20,zero
+     e3c:	d8c00915 	stw	r3,36(sp)
+     e40:	d8c00f17 	ldw	r3,60(sp)
+     e44:	19000003 	ldbu	r4,0(r3)
+     e48:	20803fcc 	andi	r2,r4,255
+     e4c:	1080201c 	xori	r2,r2,128
+     e50:	10bfe004 	addi	r2,r2,-128
+     e54:	10011c26 	beq	r2,zero,12c8 <___vfprintf_internal_r+0x4f0>
+     e58:	00c00044 	movi	r3,1
+     e5c:	a0c01426 	beq	r20,r3,eb0 <___vfprintf_internal_r+0xd8>
+     e60:	1d000216 	blt	r3,r20,e6c <___vfprintf_internal_r+0x94>
+     e64:	a0000626 	beq	r20,zero,e80 <___vfprintf_internal_r+0xa8>
+     e68:	00011306 	br	12b8 <___vfprintf_internal_r+0x4e0>
+     e6c:	01400084 	movi	r5,2
+     e70:	a1401d26 	beq	r20,r5,ee8 <___vfprintf_internal_r+0x110>
+     e74:	014000c4 	movi	r5,3
+     e78:	a1402926 	beq	r20,r5,f20 <___vfprintf_internal_r+0x148>
+     e7c:	00010e06 	br	12b8 <___vfprintf_internal_r+0x4e0>
+     e80:	01400944 	movi	r5,37
+     e84:	1140fb26 	beq	r2,r5,1274 <___vfprintf_internal_r+0x49c>
+     e88:	e0800117 	ldw	r2,4(fp)
+     e8c:	d9000005 	stb	r4,0(sp)
+     e90:	01c00044 	movi	r7,1
+     e94:	d80d883a 	mov	r6,sp
+     e98:	e00b883a 	mov	r5,fp
+     e9c:	9809883a 	mov	r4,r19
+     ea0:	103ee83a 	callr	r2
+     ea4:	1000d61e 	bne	r2,zero,1200 <___vfprintf_internal_r+0x428>
+     ea8:	84000044 	addi	r16,r16,1
+     eac:	00010206 	br	12b8 <___vfprintf_internal_r+0x4e0>
+     eb0:	01400c04 	movi	r5,48
+     eb4:	1140f826 	beq	r2,r5,1298 <___vfprintf_internal_r+0x4c0>
+     eb8:	01400944 	movi	r5,37
+     ebc:	11400a1e 	bne	r2,r5,ee8 <___vfprintf_internal_r+0x110>
+     ec0:	d8800005 	stb	r2,0(sp)
+     ec4:	e0800117 	ldw	r2,4(fp)
+     ec8:	a00f883a 	mov	r7,r20
+     ecc:	d80d883a 	mov	r6,sp
+     ed0:	e00b883a 	mov	r5,fp
+     ed4:	9809883a 	mov	r4,r19
+     ed8:	103ee83a 	callr	r2
+     edc:	1000c81e 	bne	r2,zero,1200 <___vfprintf_internal_r+0x428>
+     ee0:	84000044 	addi	r16,r16,1
+     ee4:	0000f306 	br	12b4 <___vfprintf_internal_r+0x4dc>
+     ee8:	217ff404 	addi	r5,r4,-48
+     eec:	29403fcc 	andi	r5,r5,255
+     ef0:	00c00244 	movi	r3,9
+     ef4:	19400736 	bltu	r3,r5,f14 <___vfprintf_internal_r+0x13c>
+     ef8:	00bfffc4 	movi	r2,-1
+     efc:	88800226 	beq	r17,r2,f08 <___vfprintf_internal_r+0x130>
+     f00:	8c4002a4 	muli	r17,r17,10
+     f04:	00000106 	br	f0c <___vfprintf_internal_r+0x134>
+     f08:	0023883a 	mov	r17,zero
+     f0c:	2c63883a 	add	r17,r5,r17
+     f10:	0000e206 	br	129c <___vfprintf_internal_r+0x4c4>
+     f14:	01400b84 	movi	r5,46
+     f18:	1140e426 	beq	r2,r5,12ac <___vfprintf_internal_r+0x4d4>
+     f1c:	05000084 	movi	r20,2
+     f20:	213ff404 	addi	r4,r4,-48
+     f24:	21003fcc 	andi	r4,r4,255
+     f28:	00c00244 	movi	r3,9
+     f2c:	19000736 	bltu	r3,r4,f4c <___vfprintf_internal_r+0x174>
+     f30:	00bfffc4 	movi	r2,-1
+     f34:	90800226 	beq	r18,r2,f40 <___vfprintf_internal_r+0x168>
+     f38:	948002a4 	muli	r18,r18,10
+     f3c:	00000106 	br	f44 <___vfprintf_internal_r+0x16c>
+     f40:	0025883a 	mov	r18,zero
+     f44:	24a5883a 	add	r18,r4,r18
+     f48:	0000db06 	br	12b8 <___vfprintf_internal_r+0x4e0>
+     f4c:	00c01b04 	movi	r3,108
+     f50:	10c0d426 	beq	r2,r3,12a4 <___vfprintf_internal_r+0x4cc>
+     f54:	013fffc4 	movi	r4,-1
+     f58:	91000226 	beq	r18,r4,f64 <___vfprintf_internal_r+0x18c>
+     f5c:	d8000b15 	stw	zero,44(sp)
+     f60:	00000106 	br	f68 <___vfprintf_internal_r+0x190>
+     f64:	04800044 	movi	r18,1
+     f68:	01001a44 	movi	r4,105
+     f6c:	11001626 	beq	r2,r4,fc8 <___vfprintf_internal_r+0x1f0>
+     f70:	20800916 	blt	r4,r2,f98 <___vfprintf_internal_r+0x1c0>
+     f74:	010018c4 	movi	r4,99
+     f78:	11008a26 	beq	r2,r4,11a4 <___vfprintf_internal_r+0x3cc>
+     f7c:	01001904 	movi	r4,100
+     f80:	11001126 	beq	r2,r4,fc8 <___vfprintf_internal_r+0x1f0>
+     f84:	01001604 	movi	r4,88
+     f88:	1100ca1e 	bne	r2,r4,12b4 <___vfprintf_internal_r+0x4dc>
+     f8c:	00c00044 	movi	r3,1
+     f90:	d8c00e15 	stw	r3,56(sp)
+     f94:	00001406 	br	fe8 <___vfprintf_internal_r+0x210>
+     f98:	01001cc4 	movi	r4,115
+     f9c:	11009a26 	beq	r2,r4,1208 <___vfprintf_internal_r+0x430>
+     fa0:	20800416 	blt	r4,r2,fb4 <___vfprintf_internal_r+0x1dc>
+     fa4:	01001bc4 	movi	r4,111
+     fa8:	1100c21e 	bne	r2,r4,12b4 <___vfprintf_internal_r+0x4dc>
+     fac:	05400204 	movi	r21,8
+     fb0:	00000e06 	br	fec <___vfprintf_internal_r+0x214>
+     fb4:	01001d44 	movi	r4,117
+     fb8:	11000c26 	beq	r2,r4,fec <___vfprintf_internal_r+0x214>
+     fbc:	01001e04 	movi	r4,120
+     fc0:	11000926 	beq	r2,r4,fe8 <___vfprintf_internal_r+0x210>
+     fc4:	0000bb06 	br	12b4 <___vfprintf_internal_r+0x4dc>
+     fc8:	b5000104 	addi	r20,r22,4
+     fcc:	b8000726 	beq	r23,zero,fec <___vfprintf_internal_r+0x214>
+     fd0:	dd000d15 	stw	r20,52(sp)
+     fd4:	b5800017 	ldw	r22,0(r22)
+     fd8:	b000080e 	bge	r22,zero,ffc <___vfprintf_internal_r+0x224>
+     fdc:	05adc83a 	sub	r22,zero,r22
+     fe0:	02800044 	movi	r10,1
+     fe4:	00000606 	br	1000 <___vfprintf_internal_r+0x228>
+     fe8:	05400404 	movi	r21,16
+     fec:	b0c00104 	addi	r3,r22,4
+     ff0:	d8c00d15 	stw	r3,52(sp)
+     ff4:	b5800017 	ldw	r22,0(r22)
+     ff8:	002f883a 	mov	r23,zero
+     ffc:	0015883a 	mov	r10,zero
+    1000:	d829883a 	mov	r20,sp
+    1004:	b0001426 	beq	r22,zero,1058 <___vfprintf_internal_r+0x280>
+    1008:	b009883a 	mov	r4,r22
+    100c:	a80b883a 	mov	r5,r21
+    1010:	da801015 	stw	r10,64(sp)
+    1014:	0000c280 	call	c28 <__udivsi3>
+    1018:	1549383a 	mul	r4,r2,r21
+    101c:	00c00244 	movi	r3,9
+    1020:	da801017 	ldw	r10,64(sp)
+    1024:	b12dc83a 	sub	r22,r22,r4
+    1028:	1d800216 	blt	r3,r22,1034 <___vfprintf_internal_r+0x25c>
+    102c:	b5800c04 	addi	r22,r22,48
+    1030:	00000506 	br	1048 <___vfprintf_internal_r+0x270>
+    1034:	d8c00e17 	ldw	r3,56(sp)
+    1038:	18000226 	beq	r3,zero,1044 <___vfprintf_internal_r+0x26c>
+    103c:	b5800dc4 	addi	r22,r22,55
+    1040:	00000106 	br	1048 <___vfprintf_internal_r+0x270>
+    1044:	b58015c4 	addi	r22,r22,87
+    1048:	a5800005 	stb	r22,0(r20)
+    104c:	a5000044 	addi	r20,r20,1
+    1050:	102d883a 	mov	r22,r2
+    1054:	003feb06 	br	1004 <__alt_data_end+0xfff01004>
+    1058:	a6c7c83a 	sub	r3,r20,sp
+    105c:	d8c00a15 	stw	r3,40(sp)
+    1060:	90c5c83a 	sub	r2,r18,r3
+    1064:	00800a0e 	bge	zero,r2,1090 <___vfprintf_internal_r+0x2b8>
+    1068:	a085883a 	add	r2,r20,r2
+    106c:	01400c04 	movi	r5,48
+    1070:	d8c00917 	ldw	r3,36(sp)
+    1074:	a009883a 	mov	r4,r20
+    1078:	a0c0032e 	bgeu	r20,r3,1088 <___vfprintf_internal_r+0x2b0>
+    107c:	a5000044 	addi	r20,r20,1
+    1080:	21400005 	stb	r5,0(r4)
+    1084:	a0bffa1e 	bne	r20,r2,1070 <__alt_data_end+0xfff01070>
+    1088:	a6c7c83a 	sub	r3,r20,sp
+    108c:	d8c00a15 	stw	r3,40(sp)
+    1090:	d8c00a17 	ldw	r3,40(sp)
+    1094:	50d3883a 	add	r9,r10,r3
+    1098:	d8c00b17 	ldw	r3,44(sp)
+    109c:	8a6dc83a 	sub	r22,r17,r9
+    10a0:	18001726 	beq	r3,zero,1100 <___vfprintf_internal_r+0x328>
+    10a4:	50000a26 	beq	r10,zero,10d0 <___vfprintf_internal_r+0x2f8>
+    10a8:	00800b44 	movi	r2,45
+    10ac:	d8800805 	stb	r2,32(sp)
+    10b0:	e0800117 	ldw	r2,4(fp)
+    10b4:	01c00044 	movi	r7,1
+    10b8:	d9800804 	addi	r6,sp,32
+    10bc:	e00b883a 	mov	r5,fp
+    10c0:	9809883a 	mov	r4,r19
+    10c4:	103ee83a 	callr	r2
+    10c8:	10004d1e 	bne	r2,zero,1200 <___vfprintf_internal_r+0x428>
+    10cc:	84000044 	addi	r16,r16,1
+    10d0:	0580070e 	bge	zero,r22,10f0 <___vfprintf_internal_r+0x318>
+    10d4:	b00f883a 	mov	r7,r22
+    10d8:	01800c04 	movi	r6,48
+    10dc:	e00b883a 	mov	r5,fp
+    10e0:	9809883a 	mov	r4,r19
+    10e4:	0000d6c0 	call	d6c <print_repeat>
+    10e8:	1000451e 	bne	r2,zero,1200 <___vfprintf_internal_r+0x428>
+    10ec:	85a1883a 	add	r16,r16,r22
+    10f0:	d8c00a17 	ldw	r3,40(sp)
+    10f4:	a013883a 	mov	r9,r20
+    10f8:	1d2dc83a 	sub	r22,r3,r20
+    10fc:	00002206 	br	1188 <___vfprintf_internal_r+0x3b0>
+    1100:	0580090e 	bge	zero,r22,1128 <___vfprintf_internal_r+0x350>
+    1104:	b00f883a 	mov	r7,r22
+    1108:	01800804 	movi	r6,32
+    110c:	e00b883a 	mov	r5,fp
+    1110:	9809883a 	mov	r4,r19
+    1114:	da801015 	stw	r10,64(sp)
+    1118:	0000d6c0 	call	d6c <print_repeat>
+    111c:	da801017 	ldw	r10,64(sp)
+    1120:	1000371e 	bne	r2,zero,1200 <___vfprintf_internal_r+0x428>
+    1124:	85a1883a 	add	r16,r16,r22
+    1128:	503ff126 	beq	r10,zero,10f0 <__alt_data_end+0xfff010f0>
+    112c:	00800b44 	movi	r2,45
+    1130:	d8800805 	stb	r2,32(sp)
+    1134:	e0800117 	ldw	r2,4(fp)
+    1138:	01c00044 	movi	r7,1
+    113c:	d9800804 	addi	r6,sp,32
+    1140:	e00b883a 	mov	r5,fp
+    1144:	9809883a 	mov	r4,r19
+    1148:	103ee83a 	callr	r2
+    114c:	10002c1e 	bne	r2,zero,1200 <___vfprintf_internal_r+0x428>
+    1150:	84000044 	addi	r16,r16,1
+    1154:	003fe606 	br	10f0 <__alt_data_end+0xfff010f0>
+    1158:	4a7fffc4 	addi	r9,r9,-1
+    115c:	48800003 	ldbu	r2,0(r9)
+    1160:	01c00044 	movi	r7,1
+    1164:	d9800804 	addi	r6,sp,32
+    1168:	d8800805 	stb	r2,32(sp)
+    116c:	e0800117 	ldw	r2,4(fp)
+    1170:	e00b883a 	mov	r5,fp
+    1174:	da401015 	stw	r9,64(sp)
+    1178:	9809883a 	mov	r4,r19
+    117c:	103ee83a 	callr	r2
+    1180:	da401017 	ldw	r9,64(sp)
+    1184:	10001e1e 	bne	r2,zero,1200 <___vfprintf_internal_r+0x428>
+    1188:	8245c83a 	sub	r2,r16,r9
+    118c:	4d89883a 	add	r4,r9,r22
+    1190:	a085883a 	add	r2,r20,r2
+    1194:	013ff016 	blt	zero,r4,1158 <__alt_data_end+0xfff01158>
+    1198:	1021883a 	mov	r16,r2
+    119c:	dd800d17 	ldw	r22,52(sp)
+    11a0:	00004406 	br	12b4 <___vfprintf_internal_r+0x4dc>
+    11a4:	00800044 	movi	r2,1
+    11a8:	1440080e 	bge	r2,r17,11cc <___vfprintf_internal_r+0x3f4>
+    11ac:	8d3fffc4 	addi	r20,r17,-1
+    11b0:	a00f883a 	mov	r7,r20
+    11b4:	01800804 	movi	r6,32
+    11b8:	e00b883a 	mov	r5,fp
+    11bc:	9809883a 	mov	r4,r19
+    11c0:	0000d6c0 	call	d6c <print_repeat>
+    11c4:	10000e1e 	bne	r2,zero,1200 <___vfprintf_internal_r+0x428>
+    11c8:	8521883a 	add	r16,r16,r20
+    11cc:	b0800017 	ldw	r2,0(r22)
+    11d0:	01c00044 	movi	r7,1
+    11d4:	d80d883a 	mov	r6,sp
+    11d8:	d8800005 	stb	r2,0(sp)
+    11dc:	e0800117 	ldw	r2,4(fp)
+    11e0:	e00b883a 	mov	r5,fp
+    11e4:	9809883a 	mov	r4,r19
+    11e8:	b5000104 	addi	r20,r22,4
+    11ec:	103ee83a 	callr	r2
+    11f0:	1000031e 	bne	r2,zero,1200 <___vfprintf_internal_r+0x428>
+    11f4:	84000044 	addi	r16,r16,1
+    11f8:	a02d883a 	mov	r22,r20
+    11fc:	00002d06 	br	12b4 <___vfprintf_internal_r+0x4dc>
+    1200:	00bfffc4 	movi	r2,-1
+    1204:	00003106 	br	12cc <___vfprintf_internal_r+0x4f4>
+    1208:	b5000017 	ldw	r20,0(r22)
+    120c:	b0c00104 	addi	r3,r22,4
+    1210:	d8c00a15 	stw	r3,40(sp)
+    1214:	a009883a 	mov	r4,r20
+    1218:	00013d00 	call	13d0 <strlen>
+    121c:	8893c83a 	sub	r9,r17,r2
+    1220:	102d883a 	mov	r22,r2
+    1224:	0240090e 	bge	zero,r9,124c <___vfprintf_internal_r+0x474>
+    1228:	480f883a 	mov	r7,r9
+    122c:	01800804 	movi	r6,32
+    1230:	e00b883a 	mov	r5,fp
+    1234:	9809883a 	mov	r4,r19
+    1238:	da401015 	stw	r9,64(sp)
+    123c:	0000d6c0 	call	d6c <print_repeat>
+    1240:	da401017 	ldw	r9,64(sp)
+    1244:	103fee1e 	bne	r2,zero,1200 <__alt_data_end+0xfff01200>
+    1248:	8261883a 	add	r16,r16,r9
+    124c:	e0800117 	ldw	r2,4(fp)
+    1250:	b00f883a 	mov	r7,r22
+    1254:	a00d883a 	mov	r6,r20
+    1258:	e00b883a 	mov	r5,fp
+    125c:	9809883a 	mov	r4,r19
+    1260:	103ee83a 	callr	r2
+    1264:	103fe61e 	bne	r2,zero,1200 <__alt_data_end+0xfff01200>
+    1268:	85a1883a 	add	r16,r16,r22
+    126c:	dd800a17 	ldw	r22,40(sp)
+    1270:	00001006 	br	12b4 <___vfprintf_internal_r+0x4dc>
+    1274:	05c00044 	movi	r23,1
+    1278:	04bfffc4 	movi	r18,-1
+    127c:	d8000e15 	stw	zero,56(sp)
+    1280:	05400284 	movi	r21,10
+    1284:	9023883a 	mov	r17,r18
+    1288:	d8000c15 	stw	zero,48(sp)
+    128c:	d8000b15 	stw	zero,44(sp)
+    1290:	b829883a 	mov	r20,r23
+    1294:	00000806 	br	12b8 <___vfprintf_internal_r+0x4e0>
+    1298:	dd000b15 	stw	r20,44(sp)
+    129c:	05000084 	movi	r20,2
+    12a0:	00000506 	br	12b8 <___vfprintf_internal_r+0x4e0>
+    12a4:	00c00044 	movi	r3,1
+    12a8:	d8c00c15 	stw	r3,48(sp)
+    12ac:	050000c4 	movi	r20,3
+    12b0:	00000106 	br	12b8 <___vfprintf_internal_r+0x4e0>
+    12b4:	0029883a 	mov	r20,zero
+    12b8:	d8c00f17 	ldw	r3,60(sp)
+    12bc:	18c00044 	addi	r3,r3,1
+    12c0:	d8c00f15 	stw	r3,60(sp)
+    12c4:	003ede06 	br	e40 <__alt_data_end+0xfff00e40>
+    12c8:	8005883a 	mov	r2,r16
+    12cc:	dfc01a17 	ldw	ra,104(sp)
+    12d0:	df001917 	ldw	fp,100(sp)
+    12d4:	ddc01817 	ldw	r23,96(sp)
+    12d8:	dd801717 	ldw	r22,92(sp)
+    12dc:	dd401617 	ldw	r21,88(sp)
+    12e0:	dd001517 	ldw	r20,84(sp)
+    12e4:	dcc01417 	ldw	r19,80(sp)
+    12e8:	dc801317 	ldw	r18,76(sp)
+    12ec:	dc401217 	ldw	r17,72(sp)
+    12f0:	dc001117 	ldw	r16,68(sp)
+    12f4:	dec01b04 	addi	sp,sp,108
+    12f8:	f800283a 	ret
+
+000012fc <__vfprintf_internal>:
+    12fc:	00800034 	movhi	r2,0
+    1300:	1086fe04 	addi	r2,r2,7160
+    1304:	300f883a 	mov	r7,r6
+    1308:	280d883a 	mov	r6,r5
+    130c:	200b883a 	mov	r5,r4
+    1310:	11000017 	ldw	r4,0(r2)
+    1314:	0000dd81 	jmpi	dd8 <___vfprintf_internal_r>
+
+00001318 <__sfvwrite_small_dev>:
+    1318:	2880000b 	ldhu	r2,0(r5)
+    131c:	1080020c 	andi	r2,r2,8
+    1320:	10002126 	beq	r2,zero,13a8 <__sfvwrite_small_dev+0x90>
+    1324:	2880008f 	ldh	r2,2(r5)
+    1328:	defffa04 	addi	sp,sp,-24
+    132c:	dc000015 	stw	r16,0(sp)
+    1330:	dfc00515 	stw	ra,20(sp)
+    1334:	dd000415 	stw	r20,16(sp)
+    1338:	dcc00315 	stw	r19,12(sp)
+    133c:	dc800215 	stw	r18,8(sp)
+    1340:	dc400115 	stw	r17,4(sp)
+    1344:	2821883a 	mov	r16,r5
+    1348:	10001216 	blt	r2,zero,1394 <__sfvwrite_small_dev+0x7c>
+    134c:	2027883a 	mov	r19,r4
+    1350:	3025883a 	mov	r18,r6
+    1354:	3823883a 	mov	r17,r7
+    1358:	05010004 	movi	r20,1024
+    135c:	04400b0e 	bge	zero,r17,138c <__sfvwrite_small_dev+0x74>
+    1360:	880f883a 	mov	r7,r17
+    1364:	a440010e 	bge	r20,r17,136c <__sfvwrite_small_dev+0x54>
+    1368:	01c10004 	movi	r7,1024
+    136c:	8140008f 	ldh	r5,2(r16)
+    1370:	900d883a 	mov	r6,r18
+    1374:	9809883a 	mov	r4,r19
+    1378:	00013ec0 	call	13ec <_write_r>
+    137c:	0080050e 	bge	zero,r2,1394 <__sfvwrite_small_dev+0x7c>
+    1380:	88a3c83a 	sub	r17,r17,r2
+    1384:	90a5883a 	add	r18,r18,r2
+    1388:	003ff406 	br	135c <__alt_data_end+0xfff0135c>
+    138c:	0005883a 	mov	r2,zero
+    1390:	00000706 	br	13b0 <__sfvwrite_small_dev+0x98>
+    1394:	8080000b 	ldhu	r2,0(r16)
+    1398:	10801014 	ori	r2,r2,64
+    139c:	8080000d 	sth	r2,0(r16)
+    13a0:	00bfffc4 	movi	r2,-1
+    13a4:	00000206 	br	13b0 <__sfvwrite_small_dev+0x98>
+    13a8:	00bfffc4 	movi	r2,-1
+    13ac:	f800283a 	ret
+    13b0:	dfc00517 	ldw	ra,20(sp)
+    13b4:	dd000417 	ldw	r20,16(sp)
+    13b8:	dcc00317 	ldw	r19,12(sp)
+    13bc:	dc800217 	ldw	r18,8(sp)
+    13c0:	dc400117 	ldw	r17,4(sp)
+    13c4:	dc000017 	ldw	r16,0(sp)
+    13c8:	dec00604 	addi	sp,sp,24
+    13cc:	f800283a 	ret
+
+000013d0 <strlen>:
+    13d0:	2005883a 	mov	r2,r4
+    13d4:	10c00007 	ldb	r3,0(r2)
+    13d8:	18000226 	beq	r3,zero,13e4 <strlen+0x14>
+    13dc:	10800044 	addi	r2,r2,1
+    13e0:	003ffc06 	br	13d4 <__alt_data_end+0xfff013d4>
+    13e4:	1105c83a 	sub	r2,r2,r4
+    13e8:	f800283a 	ret
+
+000013ec <_write_r>:
+    13ec:	defffd04 	addi	sp,sp,-12
+    13f0:	dc000015 	stw	r16,0(sp)
+    13f4:	04000034 	movhi	r16,0
+    13f8:	dc400115 	stw	r17,4(sp)
+    13fc:	84074504 	addi	r16,r16,7444
+    1400:	2023883a 	mov	r17,r4
+    1404:	2809883a 	mov	r4,r5
+    1408:	300b883a 	mov	r5,r6
+    140c:	380d883a 	mov	r6,r7
+    1410:	dfc00215 	stw	ra,8(sp)
+    1414:	80000015 	stw	zero,0(r16)
+    1418:	00015880 	call	1588 <write>
+    141c:	00ffffc4 	movi	r3,-1
+    1420:	10c0031e 	bne	r2,r3,1430 <_write_r+0x44>
+    1424:	80c00017 	ldw	r3,0(r16)
+    1428:	18000126 	beq	r3,zero,1430 <_write_r+0x44>
+    142c:	88c00015 	stw	r3,0(r17)
+    1430:	dfc00217 	ldw	ra,8(sp)
+    1434:	dc400117 	ldw	r17,4(sp)
+    1438:	dc000017 	ldw	r16,0(sp)
+    143c:	dec00304 	addi	sp,sp,12
+    1440:	f800283a 	ret
+
+00001444 <alt_load>:
+ * there is no bootloader, so this application is responsible for loading to
+ * RAM any sections that are required.
+ */  
+
+void alt_load (void)
+{
+    1444:	deffff04 	addi	sp,sp,-4
+    1448:	01000034 	movhi	r4,0
+    144c:	01400034 	movhi	r5,0
+    1450:	dfc00015 	stw	ra,0(sp)
+    1454:	2106c104 	addi	r4,r4,6916
+    1458:	29470304 	addi	r5,r5,7180
+
+static void ALT_INLINE alt_load_section (alt_u32* from, 
+                                         alt_u32* to, 
+                                         alt_u32* end)
+{
+  if (to != from)
+    145c:	2140061e 	bne	r4,r5,1478 <alt_load+0x34>
+    1460:	01000034 	movhi	r4,0
+    1464:	01400034 	movhi	r5,0
+    1468:	21000804 	addi	r4,r4,32
+    146c:	29400804 	addi	r5,r5,32
+    1470:	2140121e 	bne	r4,r5,14bc <alt_load+0x78>
+    1474:	00000b06 	br	14a4 <alt_load+0x60>
+    1478:	00c00034 	movhi	r3,0
+    147c:	18c70304 	addi	r3,r3,7180
+    1480:	1907c83a 	sub	r3,r3,r4
+    1484:	0005883a 	mov	r2,zero
+  {
+    while( to != end )
+    1488:	10fff526 	beq	r2,r3,1460 <__alt_data_end+0xfff01460>
+    {
+      *to++ = *from++;
+    148c:	114f883a 	add	r7,r2,r5
+    1490:	39c00017 	ldw	r7,0(r7)
+    1494:	110d883a 	add	r6,r2,r4
+    1498:	10800104 	addi	r2,r2,4
+    149c:	31c00015 	stw	r7,0(r6)
+    14a0:	003ff906 	br	1488 <__alt_data_end+0xfff01488>
+    14a4:	01000034 	movhi	r4,0
+    14a8:	01400034 	movhi	r5,0
+    14ac:	21062d04 	addi	r4,r4,6324
+    14b0:	29462d04 	addi	r5,r5,6324
+
+static void ALT_INLINE alt_load_section (alt_u32* from, 
+                                         alt_u32* to, 
+                                         alt_u32* end)
+{
+  if (to != from)
+    14b4:	2140101e 	bne	r4,r5,14f8 <alt_load+0xb4>
+    14b8:	00000b06 	br	14e8 <alt_load+0xa4>
+    14bc:	00c00034 	movhi	r3,0
+    14c0:	18c00804 	addi	r3,r3,32
+    14c4:	1907c83a 	sub	r3,r3,r4
+    14c8:	0005883a 	mov	r2,zero
+  {
+    while( to != end )
+    14cc:	10fff526 	beq	r2,r3,14a4 <__alt_data_end+0xfff014a4>
+    {
+      *to++ = *from++;
+    14d0:	114f883a 	add	r7,r2,r5
+    14d4:	39c00017 	ldw	r7,0(r7)
+    14d8:	110d883a 	add	r6,r2,r4
+    14dc:	10800104 	addi	r2,r2,4
+    14e0:	31c00015 	stw	r7,0(r6)
+    14e4:	003ff906 	br	14cc <__alt_data_end+0xfff014cc>
+  
+  /*
+   * Now ensure that the caches are in synch.
+   */
+  
+  alt_dcache_flush_all();
+    14e8:	00017400 	call	1740 <alt_dcache_flush_all>
+  alt_icache_flush_all();
+}
+    14ec:	dfc00017 	ldw	ra,0(sp)
+    14f0:	dec00104 	addi	sp,sp,4
+  /*
+   * Now ensure that the caches are in synch.
+   */
+  
+  alt_dcache_flush_all();
+  alt_icache_flush_all();
+    14f4:	00018381 	jmpi	1838 <alt_icache_flush_all>
+    14f8:	00c00034 	movhi	r3,0
+    14fc:	18c6c104 	addi	r3,r3,6916
+    1500:	1907c83a 	sub	r3,r3,r4
+
+static void ALT_INLINE alt_load_section (alt_u32* from, 
+                                         alt_u32* to, 
+                                         alt_u32* end)
+{
+  if (to != from)
+    1504:	0005883a 	mov	r2,zero
+  {
+    while( to != end )
+    1508:	18bff726 	beq	r3,r2,14e8 <__alt_data_end+0xfff014e8>
+    {
+      *to++ = *from++;
+    150c:	114f883a 	add	r7,r2,r5
+    1510:	39c00017 	ldw	r7,0(r7)
+    1514:	110d883a 	add	r6,r2,r4
+    1518:	10800104 	addi	r2,r2,4
+    151c:	31c00015 	stw	r7,0(r6)
+    1520:	003ff906 	br	1508 <__alt_data_end+0xfff01508>
+
+00001524 <alt_main>:
+ * devices/filesystems/components in the system; and call the entry point for
+ * the users application, i.e. main().
+ */
+
+void alt_main (void)
+{
+    1524:	deffff04 	addi	sp,sp,-4
+#endif
+
+  /* ALT LOG - please see HAL/sys/alt_log_printf.h for details */
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Entering alt_main, calling alt_irq_init.\r\n");
+  /* Initialize the interrupt controller. */
+  alt_irq_init (NULL);
+    1528:	0009883a 	mov	r4,zero
+ * devices/filesystems/components in the system; and call the entry point for
+ * the users application, i.e. main().
+ */
+
+void alt_main (void)
+{
+    152c:	dfc00015 	stw	ra,0(sp)
+#endif
+
+  /* ALT LOG - please see HAL/sys/alt_log_printf.h for details */
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Entering alt_main, calling alt_irq_init.\r\n");
+  /* Initialize the interrupt controller. */
+  alt_irq_init (NULL);
+    1530:	00015e80 	call	15e8 <alt_irq_init>
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Done OS Init, calling alt_sem_create.\r\n");
+  ALT_SEM_CREATE (&alt_fd_list_lock, 1);
+
+  /* Initialize the device drivers/software components. */
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Calling alt_sys_init.\r\n");
+  alt_sys_init();
+    1534:	00016080 	call	1608 <alt_sys_init>
+   */
+
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Calling main.\r\n");
+
+#ifdef ALT_NO_EXIT
+  main (alt_argc, alt_argv, alt_envp);
+    1538:	d1a04917 	ldw	r6,-32476(gp)
+    153c:	d1604a17 	ldw	r5,-32472(gp)
+    1540:	d1204b17 	ldw	r4,-32468(gp)
+  close(STDOUT_FILENO);
+  exit (result);
+#endif
+
+  ALT_LOG_PRINT_BOOT("[alt_main.c] After main - we should not be here?.\r\n");
+}
+    1544:	dfc00017 	ldw	ra,0(sp)
+    1548:	dec00104 	addi	sp,sp,4
+   */
+
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Calling main.\r\n");
+
+#ifdef ALT_NO_EXIT
+  main (alt_argc, alt_argv, alt_envp);
+    154c:	00004981 	jmpi	498 <main>
+
+00001550 <alt_putstr>:
+ * Uses the ALT_DRIVER_WRITE() macro to call directly to driver if available.
+ * Otherwise, uses newlib provided fputs() routine.
+ */
+int 
+alt_putstr(const char* str)
+{
+    1550:	defffe04 	addi	sp,sp,-8
+    1554:	dc000015 	stw	r16,0(sp)
+    1558:	dfc00115 	stw	ra,4(sp)
+    155c:	2021883a 	mov	r16,r4
+#ifdef ALT_SEMIHOSTING
+    return write(STDOUT_FILENO,str,strlen(str));
+#else
+#ifdef ALT_USE_DIRECT_DRIVERS
+    ALT_DRIVER_WRITE_EXTERNS(ALT_STDOUT_DEV);
+    return ALT_DRIVER_WRITE(ALT_STDOUT_DEV, str, strlen(str), 0);
+    1560:	00013d00 	call	13d0 <strlen>
+    1564:	01000034 	movhi	r4,0
+    1568:	000f883a 	mov	r7,zero
+    156c:	100d883a 	mov	r6,r2
+    1570:	800b883a 	mov	r5,r16
+    1574:	2106ff04 	addi	r4,r4,7164
+#else
+    return fputs(str, stdout);
+#endif
+#endif
+}
+    1578:	dfc00117 	ldw	ra,4(sp)
+    157c:	dc000017 	ldw	r16,0(sp)
+    1580:	dec00204 	addi	sp,sp,8
+#ifdef ALT_SEMIHOSTING
+    return write(STDOUT_FILENO,str,strlen(str));
+#else
+#ifdef ALT_USE_DIRECT_DRIVERS
+    ALT_DRIVER_WRITE_EXTERNS(ALT_STDOUT_DEV);
+    return ALT_DRIVER_WRITE(ALT_STDOUT_DEV, str, strlen(str), 0);
+    1584:	00016181 	jmpi	1618 <altera_avalon_jtag_uart_write>
+
+00001588 <write>:
+#if !defined(ALT_STDOUT_PRESENT) && !defined(ALT_STDERR_PRESENT)
+    /* Generate a link time warning, should this function ever be called. */
+    ALT_STUB_WARNING(write);
+#endif
+
+    switch (file) {
+    1588:	00800044 	movi	r2,1
+    158c:	20800226 	beq	r4,r2,1598 <write+0x10>
+    1590:	00800084 	movi	r2,2
+    1594:	2080041e 	bne	r4,r2,15a8 <write+0x20>
+    case 1: /* stdout file descriptor */
+        return ALT_DRIVER_WRITE(ALT_STDOUT_DEV, ptr, len, 0);
+#endif /* ALT_STDOUT_PRESENT */
+#ifdef ALT_STDERR_PRESENT
+    case 2: /* stderr file descriptor */
+        return ALT_DRIVER_WRITE(ALT_STDERR_DEV, ptr, len, 0);
+    1598:	01000034 	movhi	r4,0
+    159c:	000f883a 	mov	r7,zero
+    15a0:	2106ff04 	addi	r4,r4,7164
+    15a4:	00016181 	jmpi	1618 <altera_avalon_jtag_uart_write>
+
+extern int errno;
+
+static ALT_INLINE int* alt_get_errno(void)
+{
+  return ((alt_errno) ? alt_errno() : &errno);
+    15a8:	d0a00517 	ldw	r2,-32748(gp)
+    15ac:	10000926 	beq	r2,zero,15d4 <write+0x4c>
+ * Provide minimal version that just writes to the stdout/stderr devices
+ * when provided.
+ */
+
+int ALT_WRITE (int file, const void *ptr, size_t len)
+{
+    15b0:	deffff04 	addi	sp,sp,-4
+    15b4:	dfc00015 	stw	ra,0(sp)
+    15b8:	103ee83a 	callr	r2
+#ifdef ALT_STDERR_PRESENT
+    case 2: /* stderr file descriptor */
+        return ALT_DRIVER_WRITE(ALT_STDERR_DEV, ptr, len, 0);
+#endif /* ALT_STDERR_PRESENT */
+    default:
+        ALT_ERRNO = EBADFD;
+    15bc:	00c01444 	movi	r3,81
+    15c0:	10c00015 	stw	r3,0(r2)
+        return -1;
+    }
+}
+    15c4:	00bfffc4 	movi	r2,-1
+    15c8:	dfc00017 	ldw	ra,0(sp)
+    15cc:	dec00104 	addi	sp,sp,4
+    15d0:	f800283a 	ret
+    15d4:	d0a04804 	addi	r2,gp,-32480
+#ifdef ALT_STDERR_PRESENT
+    case 2: /* stderr file descriptor */
+        return ALT_DRIVER_WRITE(ALT_STDERR_DEV, ptr, len, 0);
+#endif /* ALT_STDERR_PRESENT */
+    default:
+        ALT_ERRNO = EBADFD;
+    15d8:	00c01444 	movi	r3,81
+    15dc:	10c00015 	stw	r3,0(r2)
+        return -1;
+    }
+}
+    15e0:	00bfffc4 	movi	r2,-1
+    15e4:	f800283a 	ret
+
+000015e8 <alt_irq_init>:
+ * The "base" parameter is ignored and only
+ * present for backwards-compatibility.
+ */
+
+void alt_irq_init ( const void* base )
+{
+    15e8:	deffff04 	addi	sp,sp,-4
+    15ec:	dfc00015 	stw	ra,0(sp)
+    ALTERA_NIOS2_GEN2_IRQ_INIT ( MASTERNIOS, masterNIOS);
+    15f0:	00018440 	call	1844 <altera_nios2_gen2_irq_init>
+ * alt_irq_cpu_enable_interrupts() enables the CPU to start taking interrupts.
+ */
+static ALT_INLINE void ALT_ALWAYS_INLINE 
+       alt_irq_cpu_enable_interrupts (void)
+{
+    NIOS2_WRITE_STATUS(NIOS2_STATUS_PIE_MSK
+    15f4:	00800044 	movi	r2,1
+    15f8:	1001703a 	wrctl	status,r2
+    alt_irq_cpu_enable_interrupts();
+}
+    15fc:	dfc00017 	ldw	ra,0(sp)
+    1600:	dec00104 	addi	sp,sp,4
+    1604:	f800283a 	ret
+
+00001608 <alt_sys_init>:
+  int ret_code;
+  extern alt_llist alt_mutex_list;
+  ret_code = ALT_SEM_CREATE (&dev->lock, 1);
+  if (!ret_code)
+  {
+    ret_code = alt_dev_llist_insert((alt_dev_llist*) dev, &alt_mutex_list);
+    1608:	01000034 	movhi	r4,0
+    160c:	d1600304 	addi	r5,gp,-32756
+    1610:	2106f904 	addi	r4,r4,7140
+    1614:	00017581 	jmpi	1758 <alt_dev_llist_insert>
+
+00001618 <altera_avalon_jtag_uart_write>:
+ */
+
+int altera_avalon_jtag_uart_write(altera_avalon_jtag_uart_state* sp, 
+  const char * ptr, int count, int flags)
+{
+  unsigned int base = sp->base;
+    1618:	21000017 	ldw	r4,0(r4)
+ * one FIFOs worth of data.  But you said you didn't want to use interrupts :-)
+ */
+
+int altera_avalon_jtag_uart_write(altera_avalon_jtag_uart_state* sp, 
+  const char * ptr, int count, int flags)
+{
+    161c:	3005883a 	mov	r2,r6
+  unsigned int base = sp->base;
+
+  const char * end = ptr + count;
+    1620:	298d883a 	add	r6,r5,r6
+
+  while (ptr < end)
+    if ((IORD_ALTERA_AVALON_JTAG_UART_CONTROL(base) & ALTERA_AVALON_JTAG_UART_CONTROL_WSPACE_MSK) != 0)
+    1624:	21c00104 	addi	r7,r4,4
+{
+  unsigned int base = sp->base;
+
+  const char * end = ptr + count;
+
+  while (ptr < end)
+    1628:	2980072e 	bgeu	r5,r6,1648 <altera_avalon_jtag_uart_write+0x30>
+    if ((IORD_ALTERA_AVALON_JTAG_UART_CONTROL(base) & ALTERA_AVALON_JTAG_UART_CONTROL_WSPACE_MSK) != 0)
+    162c:	38c00037 	ldwio	r3,0(r7)
+    1630:	18ffffec 	andhi	r3,r3,65535
+    1634:	183ffc26 	beq	r3,zero,1628 <__alt_data_end+0xfff01628>
+      IOWR_ALTERA_AVALON_JTAG_UART_DATA(base, *ptr++);
+    1638:	28c00007 	ldb	r3,0(r5)
+    163c:	20c00035 	stwio	r3,0(r4)
+    1640:	29400044 	addi	r5,r5,1
+    1644:	003ff806 	br	1628 <__alt_data_end+0xfff01628>
+
+  return count;
+}
+    1648:	f800283a 	ret
+
+0000164c <altera_avalon_mutex_open>:
+ * Search the list of registered mutexes for one with the supplied name.
+ *
+ * The return value will be NULL on failure, and non-NULL otherwise.
+ */
+alt_mutex_dev* altera_avalon_mutex_open (const char* name)
+{
+    164c:	defffe04 	addi	sp,sp,-8
+  alt_mutex_dev* dev;
+
+  dev = (alt_mutex_dev*) alt_find_dev (name, &alt_mutex_list);
+    1650:	d1600304 	addi	r5,gp,-32756
+ * Search the list of registered mutexes for one with the supplied name.
+ *
+ * The return value will be NULL on failure, and non-NULL otherwise.
+ */
+alt_mutex_dev* altera_avalon_mutex_open (const char* name)
+{
+    1654:	dc000015 	stw	r16,0(sp)
+    1658:	dfc00115 	stw	ra,4(sp)
+  alt_mutex_dev* dev;
+
+  dev = (alt_mutex_dev*) alt_find_dev (name, &alt_mutex_list);
+    165c:	00017c40 	call	17c4 <alt_find_dev>
+    1660:	1021883a 	mov	r16,r2
+
+  if (NULL == dev)
+    1664:	1000071e 	bne	r2,zero,1684 <altera_avalon_mutex_open+0x38>
+    1668:	d0a00517 	ldw	r2,-32748(gp)
+    166c:	10000226 	beq	r2,zero,1678 <altera_avalon_mutex_open+0x2c>
+    1670:	103ee83a 	callr	r2
+    1674:	00000106 	br	167c <altera_avalon_mutex_open+0x30>
+    1678:	d0a04804 	addi	r2,gp,-32480
+  {
+    ALT_ERRNO = ENODEV;
+    167c:	00c004c4 	movi	r3,19
+    1680:	10c00015 	stw	r3,0(r2)
+  }
+
+  return dev;
+}
+    1684:	8005883a 	mov	r2,r16
+    1688:	dfc00117 	ldw	ra,4(sp)
+    168c:	dc000017 	ldw	r16,0(sp)
+    1690:	dec00204 	addi	sp,sp,8
+    1694:	f800283a 	ret
+
+00001698 <altera_avalon_mutex_close>:
+ * altera_avalon_mutex_close - Does nothing at the moment, but included for 
+ * completeness
+ *
+ */
+void altera_avalon_mutex_close (alt_mutex_dev* dev)
+{
+    1698:	f800283a 	ret
+
+0000169c <altera_avalon_mutex_lock>:
+static int alt_mutex_trylock( alt_mutex_dev* dev, alt_u32 value )
+{
+  alt_u32 id, data, check;
+  int ret_code = -1;
+
+  NIOS2_READ_CPUID(id);
+    169c:	0005317a 	rdctl	r2,cpuid
+
+  /* the data we want the mutex to hold */
+  data = (id << ALTERA_AVALON_MUTEX_MUTEX_OWNER_OFST) | value;
+    16a0:	1004943a 	slli	r2,r2,16
+
+  /* attempt to write to the mutex */
+  IOWR_ALTERA_AVALON_MUTEX_MUTEX(dev->mutex_base, data);
+    16a4:	20c00317 	ldw	r3,12(r4)
+  int ret_code = -1;
+
+  NIOS2_READ_CPUID(id);
+
+  /* the data we want the mutex to hold */
+  data = (id << ALTERA_AVALON_MUTEX_MUTEX_OWNER_OFST) | value;
+    16a8:	1144b03a 	or	r2,r2,r5
+
+  /* attempt to write to the mutex */
+  IOWR_ALTERA_AVALON_MUTEX_MUTEX(dev->mutex_base, data);
+    16ac:	18800035 	stwio	r2,0(r3)
+  
+  check = IORD_ALTERA_AVALON_MUTEX_MUTEX(dev->mutex_base);
+    16b0:	20c00317 	ldw	r3,12(r4)
+    16b4:	18c00037 	ldwio	r3,0(r3)
+
+  if ( check == data)
+    16b8:	10fff81e 	bne	r2,r3,169c <__alt_data_end+0xfff0169c>
+   */
+
+  ALT_SEM_PEND (dev->lock, 0);
+
+  while ( alt_mutex_trylock( dev, value ) != 0);
+}
+    16bc:	f800283a 	ret
+
+000016c0 <altera_avalon_mutex_trylock>:
+static int alt_mutex_trylock( alt_mutex_dev* dev, alt_u32 value )
+{
+  alt_u32 id, data, check;
+  int ret_code = -1;
+
+  NIOS2_READ_CPUID(id);
+    16c0:	0005317a 	rdctl	r2,cpuid
+
+  /* the data we want the mutex to hold */
+  data = (id << ALTERA_AVALON_MUTEX_MUTEX_OWNER_OFST) | value;
+    16c4:	1004943a 	slli	r2,r2,16
+    16c8:	114ab03a 	or	r5,r2,r5
+
+  /* attempt to write to the mutex */
+  IOWR_ALTERA_AVALON_MUTEX_MUTEX(dev->mutex_base, data);
+    16cc:	20800317 	ldw	r2,12(r4)
+    16d0:	11400035 	stwio	r5,0(r2)
+  
+  check = IORD_ALTERA_AVALON_MUTEX_MUTEX(dev->mutex_base);
+    16d4:	20800317 	ldw	r2,12(r4)
+    16d8:	10800037 	ldwio	r2,0(r2)
+  if (ret_code)
+  {
+    ALT_SEM_POST (dev->lock);
+  }
+
+  return ret_code;
+    16dc:	1144c03a 	cmpne	r2,r2,r5
+}
+    16e0:	0085c83a 	sub	r2,zero,r2
+    16e4:	f800283a 	ret
+
+000016e8 <altera_avalon_mutex_unlock>:
+ *
+ */
+void altera_avalon_mutex_unlock( alt_mutex_dev* dev )
+{
+  alt_u32 id;
+  NIOS2_READ_CPUID(id);
+    16e8:	0005317a 	rdctl	r2,cpuid
+
+  /*
+  * This Mutex has been claimed and released since Reset so clear the Reset bit
+  * This MUST happen before we release the MUTEX
+  */
+  IOWR_ALTERA_AVALON_MUTEX_RESET(dev->mutex_base, 
+    16ec:	20c00317 	ldw	r3,12(r4)
+    16f0:	01400044 	movi	r5,1
+    16f4:	19400135 	stwio	r5,4(r3)
+                                  ALTERA_AVALON_MUTEX_RESET_RESET_MSK);
+  IOWR_ALTERA_AVALON_MUTEX_MUTEX(dev->mutex_base, 
+    16f8:	1004943a 	slli	r2,r2,16
+    16fc:	20c00317 	ldw	r3,12(r4)
+    1700:	18800035 	stwio	r2,0(r3)
+    1704:	f800283a 	ret
+
+00001708 <altera_avalon_mutex_is_mine>:
+int altera_avalon_mutex_is_mine( alt_mutex_dev* dev )
+{
+  alt_u32 id, data, owner, value;
+  int ret_code = 0;
+
+  NIOS2_READ_CPUID(id);
+    1708:	000b317a 	rdctl	r5,cpuid
+
+  /* retrieve the contents of the mutex */
+  data = IORD_ALTERA_AVALON_MUTEX_MUTEX(dev->mutex_base);
+    170c:	20800317 	ldw	r2,12(r4)
+    1710:	10800037 	ldwio	r2,0(r2)
+  owner = (data & ALTERA_AVALON_MUTEX_MUTEX_OWNER_MSK) >> 
+              ALTERA_AVALON_MUTEX_MUTEX_OWNER_OFST;
+
+  if (owner == id) 
+    1714:	1006d43a 	srli	r3,r2,16
+    1718:	28c0031e 	bne	r5,r3,1728 <altera_avalon_mutex_is_mine+0x20>
+ *  returns non zero if the mutex is owned by this CPU
+ */
+int altera_avalon_mutex_is_mine( alt_mutex_dev* dev )
+{
+  alt_u32 id, data, owner, value;
+  int ret_code = 0;
+    171c:	10bfffcc 	andi	r2,r2,65535
+    1720:	1004c03a 	cmpne	r2,r2,zero
+    1724:	f800283a 	ret
+    1728:	0005883a 	mov	r2,zero
+      ret_code = 1;
+    }
+  }
+
+  return ret_code;
+}
+    172c:	f800283a 	ret
+
+00001730 <altera_avalon_mutex_first_lock>:
+int altera_avalon_mutex_first_lock( alt_mutex_dev* dev )
+{
+  alt_u32 data;
+  int ret_code = 0;
+
+  data = IORD_ALTERA_AVALON_MUTEX_RESET(dev->mutex_base);
+    1730:	20800317 	ldw	r2,12(r4)
+    1734:	10800137 	ldwio	r2,4(r2)
+  {
+    ret_code = 1;
+  }
+
+  return ret_code;
+}
+    1738:	1080004c 	andi	r2,r2,1
+    173c:	f800283a 	ret
+
+00001740 <alt_dcache_flush_all>:
+void alt_dcache_flush_all (void)
+{
+#if NIOS2_DCACHE_SIZE > 0
+  char* i;
+  
+  for (i = (char*) 0; i < (char*) NIOS2_DCACHE_SIZE; i+= NIOS2_DCACHE_LINE_SIZE)
+    1740:	0005883a 	mov	r2,zero
+    1744:	00c20004 	movi	r3,2048
+  { 
+    __asm__ volatile ("flushd (%0)" :: "r" (i));
+    1748:	1000003b 	flushd	0(r2)
+void alt_dcache_flush_all (void)
+{
+#if NIOS2_DCACHE_SIZE > 0
+  char* i;
+  
+  for (i = (char*) 0; i < (char*) NIOS2_DCACHE_SIZE; i+= NIOS2_DCACHE_LINE_SIZE)
+    174c:	10800804 	addi	r2,r2,32
+    1750:	10fffd1e 	bne	r2,r3,1748 <__alt_data_end+0xfff01748>
+  { 
+    __asm__ volatile ("flushd (%0)" :: "r" (i));
+  }
+#endif /* NIOS2_DCACHE_SIZE > 0 */
+}
+    1754:	f800283a 	ret
+
+00001758 <alt_dev_llist_insert>:
+{
+  /*
+   * check that the device exists, and that it has a valid name.
+   */
+
+  if (!dev || !dev->name)
+    1758:	20000226 	beq	r4,zero,1764 <alt_dev_llist_insert+0xc>
+    175c:	20800217 	ldw	r2,8(r4)
+    1760:	1000101e 	bne	r2,zero,17a4 <alt_dev_llist_insert+0x4c>
+    1764:	d0a00517 	ldw	r2,-32748(gp)
+    1768:	10000926 	beq	r2,zero,1790 <alt_dev_llist_insert+0x38>
+/*
+ *
+ */
+
+int alt_dev_llist_insert (alt_dev_llist* dev, alt_llist* list)
+{
+    176c:	deffff04 	addi	sp,sp,-4
+    1770:	dfc00015 	stw	ra,0(sp)
+    1774:	103ee83a 	callr	r2
+   * check that the device exists, and that it has a valid name.
+   */
+
+  if (!dev || !dev->name)
+  {
+    ALT_ERRNO = EINVAL;
+    1778:	00c00584 	movi	r3,22
+    177c:	10c00015 	stw	r3,0(r2)
+    return -EINVAL;
+    1780:	00bffa84 	movi	r2,-22
+   */
+  
+  alt_llist_insert(list, &dev->llist);
+
+  return 0;  
+}
+    1784:	dfc00017 	ldw	ra,0(sp)
+    1788:	dec00104 	addi	sp,sp,4
+    178c:	f800283a 	ret
+    1790:	d0a04804 	addi	r2,gp,-32480
+   * check that the device exists, and that it has a valid name.
+   */
+
+  if (!dev || !dev->name)
+  {
+    ALT_ERRNO = EINVAL;
+    1794:	00c00584 	movi	r3,22
+    1798:	10c00015 	stw	r3,0(r2)
+    return -EINVAL;
+    179c:	00bffa84 	movi	r2,-22
+   */
+  
+  alt_llist_insert(list, &dev->llist);
+
+  return 0;  
+}
+    17a0:	f800283a 	ret
+
+static ALT_INLINE void ALT_ALWAYS_INLINE alt_llist_insert(alt_llist* list, 
+                alt_llist* entry)
+{
+  entry->previous = list;
+  entry->next     = list->next;
+    17a4:	28800017 	ldw	r2,0(r5)
+ */
+
+static ALT_INLINE void ALT_ALWAYS_INLINE alt_llist_insert(alt_llist* list, 
+                alt_llist* entry)
+{
+  entry->previous = list;
+    17a8:	21400115 	stw	r5,4(r4)
+  entry->next     = list->next;
+    17ac:	20800015 	stw	r2,0(r4)
+
+  list->next->previous = entry;
+    17b0:	28800017 	ldw	r2,0(r5)
+    17b4:	11000115 	stw	r4,4(r2)
+  list->next           = entry;
+    17b8:	29000015 	stw	r4,0(r5)
+   * register the device.
+   */
+  
+  alt_llist_insert(list, &dev->llist);
+
+  return 0;  
+    17bc:	0005883a 	mov	r2,zero
+    17c0:	f800283a 	ret
+
+000017c4 <alt_find_dev>:
+ * "name" must be an exact match for the devices registered name for a match to
+ * be found.
+ */
+ 
+alt_dev* alt_find_dev(const char* name, alt_llist* llist)
+{
+    17c4:	defffb04 	addi	sp,sp,-20
+    17c8:	dcc00315 	stw	r19,12(sp)
+    17cc:	dc800215 	stw	r18,8(sp)
+    17d0:	dc400115 	stw	r17,4(sp)
+    17d4:	dc000015 	stw	r16,0(sp)
+    17d8:	dfc00415 	stw	ra,16(sp)
+    17dc:	2027883a 	mov	r19,r4
+    17e0:	2823883a 	mov	r17,r5
+  alt_dev* next = (alt_dev*) llist->next;
+    17e4:	2c000017 	ldw	r16,0(r5)
+  alt_32 len;
+
+  len  = strlen(name) + 1;
+    17e8:	00013d00 	call	13d0 <strlen>
+    17ec:	14800044 	addi	r18,r2,1
+  /*
+   * Check each list entry in turn, until a match is found, or we reach the
+   * end of the list (i.e. next winds up pointing back to the list head).
+   */ 
+
+  while (next != (alt_dev*) llist)
+    17f0:	84400726 	beq	r16,r17,1810 <alt_find_dev+0x4c>
+    /* 
+     * memcmp() is used here rather than strcmp() in order to reduce the size
+     * of the executable.
+     */
+
+    if (!memcmp (next->name, name, len))
+    17f4:	81000217 	ldw	r4,8(r16)
+    17f8:	900d883a 	mov	r6,r18
+    17fc:	980b883a 	mov	r5,r19
+    1800:	00018840 	call	1884 <memcmp>
+    1804:	10000426 	beq	r2,zero,1818 <alt_find_dev+0x54>
+    {
+      /* match found */
+
+      return next;
+    }
+    next = (alt_dev*) next->llist.next;
+    1808:	84000017 	ldw	r16,0(r16)
+    180c:	003ff806 	br	17f0 <__alt_data_end+0xfff017f0>
+  }
+  
+  /* No match found */
+  
+  return NULL;
+    1810:	0005883a 	mov	r2,zero
+    1814:	00000106 	br	181c <alt_find_dev+0x58>
+    1818:	8005883a 	mov	r2,r16
+}
+    181c:	dfc00417 	ldw	ra,16(sp)
+    1820:	dcc00317 	ldw	r19,12(sp)
+    1824:	dc800217 	ldw	r18,8(sp)
+    1828:	dc400117 	ldw	r17,4(sp)
+    182c:	dc000017 	ldw	r16,0(sp)
+    1830:	dec00504 	addi	sp,sp,20
+    1834:	f800283a 	ret
+
+00001838 <alt_icache_flush_all>:
+ */
+
+void alt_icache_flush_all (void)
+{
+#if NIOS2_ICACHE_SIZE > 0
+  alt_icache_flush (0, NIOS2_ICACHE_SIZE);
+    1838:	01440004 	movi	r5,4096
+    183c:	0009883a 	mov	r4,zero
+    1840:	000184c1 	jmpi	184c <alt_icache_flush>
+
+00001844 <altera_nios2_gen2_irq_init>:
+ * To initialize the internal interrupt controller, just clear the IENABLE
+ * register so that all possible IRQs are disabled.
+ */
+void altera_nios2_gen2_irq_init(void) 
+{
+    NIOS2_WRITE_IENABLE(0);
+    1844:	000170fa 	wrctl	ienable,zero
+    1848:	f800283a 	ret
+
+0000184c <alt_icache_flush>:
+  if (len > NIOS2_ICACHE_SIZE)
+  {
+    len = NIOS2_ICACHE_SIZE;
+  }
+
+  end = ((char*) start) + len;
+    184c:	00840004 	movi	r2,4096
+    1850:	1140012e 	bgeu	r2,r5,1858 <alt_icache_flush+0xc>
+    1854:	100b883a 	mov	r5,r2
+    1858:	214b883a 	add	r5,r4,r5
+
+  for (i = start; i < end; i+= NIOS2_ICACHE_LINE_SIZE)
+    185c:	2005883a 	mov	r2,r4
+    1860:	1140032e 	bgeu	r2,r5,1870 <alt_icache_flush+0x24>
+  { 
+    __asm__ volatile ("flushi %0" :: "r" (i)); 
+    1864:	1000603a 	flushi	r2
+    len = NIOS2_ICACHE_SIZE;
+  }
+
+  end = ((char*) start) + len;
+
+  for (i = start; i < end; i+= NIOS2_ICACHE_LINE_SIZE)
+    1868:	10800804 	addi	r2,r2,32
+    186c:	003ffc06 	br	1860 <__alt_data_end+0xfff01860>
+   * For an unaligned flush request, we've got one more line left.
+   * Note that this is dependent on NIOS2_ICACHE_LINE_SIZE to be a 
+   * multiple of 2 (which it always is).
+   */
+
+  if (((alt_u32) start) & (NIOS2_ICACHE_LINE_SIZE - 1))
+    1870:	210007cc 	andi	r4,r4,31
+    1874:	20000126 	beq	r4,zero,187c <alt_icache_flush+0x30>
+  {
+    __asm__ volatile ("flushi %0" :: "r" (i));
+    1878:	1000603a 	flushi	r2
+  /* 
+   * Having flushed the cache, flush any stale instructions in the 
+   * pipeline 
+   */
+
+  __asm__ volatile ("flushp");
+    187c:	0000203a 	flushp
+    1880:	f800283a 	ret
+
+00001884 <memcmp>:
+    1884:	218d883a 	add	r6,r4,r6
+    1888:	21800826 	beq	r4,r6,18ac <memcmp+0x28>
+    188c:	20800003 	ldbu	r2,0(r4)
+    1890:	28c00003 	ldbu	r3,0(r5)
+    1894:	10c00226 	beq	r2,r3,18a0 <memcmp+0x1c>
+    1898:	10c5c83a 	sub	r2,r2,r3
+    189c:	f800283a 	ret
+    18a0:	21000044 	addi	r4,r4,1
+    18a4:	29400044 	addi	r5,r5,1
+    18a8:	003ff706 	br	1888 <__alt_data_end+0xfff01888>
+    18ac:	0005883a 	mov	r2,zero
+    18b0:	f800283a 	ret

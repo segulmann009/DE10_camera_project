@@ -1,0 +1,579 @@
+Archive member included to satisfy reference by file (symbol)
+
+c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0\libgcc.a(lib2-divmod.o)
+                              obj/default/hello_world_small.o (__modsi3)
+../dataCODE_bsp/\libhal_bsp.a(alt_load.o)
+                              ../dataCODE_bsp//obj/HAL/src/crt0.o (alt_load)
+../dataCODE_bsp/\libhal_bsp.a(alt_main.o)
+                              ../dataCODE_bsp//obj/HAL/src/crt0.o (alt_main)
+../dataCODE_bsp/\libhal_bsp.a(alt_sys_init.o)
+                              ../dataCODE_bsp/\libhal_bsp.a(alt_main.o) (alt_irq_init)
+../dataCODE_bsp/\libhal_bsp.a(altera_avalon_mutex.o)
+                              obj/default/hello_world_small.o (altera_avalon_mutex_open)
+../dataCODE_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+                              ../dataCODE_bsp/\libhal_bsp.a(alt_load.o) (alt_dcache_flush_all)
+../dataCODE_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+                              ../dataCODE_bsp/\libhal_bsp.a(alt_sys_init.o) (alt_dev_llist_insert)
+../dataCODE_bsp/\libhal_bsp.a(alt_errno.o)
+                              ../dataCODE_bsp/\libhal_bsp.a(altera_avalon_mutex.o) (alt_errno)
+../dataCODE_bsp/\libhal_bsp.a(alt_find_dev.o)
+                              ../dataCODE_bsp/\libhal_bsp.a(altera_avalon_mutex.o) (alt_find_dev)
+../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+                              ../dataCODE_bsp/\libhal_bsp.a(alt_load.o) (alt_icache_flush_all)
+../dataCODE_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+                              ../dataCODE_bsp/\libhal_bsp.a(alt_sys_init.o) (altera_nios2_gen2_irq_init)
+../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush.o)
+                              ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush_all.o) (alt_icache_flush)
+c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-int_errno.o)
+                              ../dataCODE_bsp/\libhal_bsp.a(altera_avalon_mutex.o) (errno)
+c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-memcmp.o)
+                              ../dataCODE_bsp/\libhal_bsp.a(alt_find_dev.o) (memcmp)
+c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-strlen.o)
+                              ../dataCODE_bsp/\libhal_bsp.a(alt_find_dev.o) (strlen)
+
+Allocating common symbols
+Common symbol       size              file
+
+errno               0x4               c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-int_errno.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+sdramCONTROLLER_BEFORE_RESET 0x0000000000000000 0x0000000000100000
+reset            0x0000000000100000 0x0000000000000020
+sdramCONTROLLER  0x0000000000100020 0x00000000000fffe0
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD ../dataCODE_bsp//obj/HAL/src/crt0.o
+LOAD obj/default/hello_world_small.o
+LOAD c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libstdc++.a
+LOAD c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libm.a
+LOAD c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0\libgcc.a
+START GROUP
+LOAD c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a
+LOAD c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0\libgcc.a
+LOAD ../dataCODE_bsp/\libhal_bsp.a
+LOAD c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libm.a
+END GROUP
+LOAD c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0\libgcc.a
+                0x0000000000000000                __alt_mem_sdramCONTROLLER = 0x0
+
+.entry          0x0000000000100000       0x20
+ *(.entry)
+ .entry         0x0000000000100000       0x20 ../dataCODE_bsp//obj/HAL/src/crt0.o
+                0x0000000000100000                __reset
+                0x000000000010001c                _exit
+
+.exceptions     0x0000000000100020        0x0
+                0x0000000000100020                PROVIDE (__ram_exceptions_start, ABSOLUTE (.))
+                0x0000000000100020                . = ALIGN (0x20)
+ *(.irq)
+ *(.exceptions.entry.label)
+ *(.exceptions.entry.user)
+ *(.exceptions.entry.ecc_fatal)
+ *(.exceptions.entry)
+ *(.exceptions.irqtest.user)
+ *(.exceptions.irqtest)
+ *(.exceptions.irqhandler.user)
+ *(.exceptions.irqhandler)
+ *(.exceptions.irqreturn.user)
+ *(.exceptions.irqreturn)
+ *(.exceptions.notirq.label)
+ *(.exceptions.notirq.user)
+ *(.exceptions.notirq)
+ *(.exceptions.soft.user)
+ *(.exceptions.soft)
+ *(.exceptions.unknown.user)
+ *(.exceptions.unknown)
+ *(.exceptions.exit.label)
+ *(.exceptions.exit.user)
+ *(.exceptions.exit)
+ *(.exceptions)
+                0x0000000000100020                PROVIDE (__ram_exceptions_end, ABSOLUTE (.))
+                0x0000000000100020                PROVIDE (__flash_exceptions_start, LOADADDR (.exceptions))
+
+.text           0x0000000000100020      0x840
+                [!provide]                        PROVIDE (stext, ABSOLUTE (.))
+ *(.interp)
+ *(.hash)
+ *(.dynsym)
+ *(.dynstr)
+ *(.gnu.version)
+ *(.gnu.version_d)
+ *(.gnu.version_r)
+ *(.rel.init)
+ *(.rela.init)
+ *(.rel.text .rel.text.* .rel.gnu.linkonce.t.*)
+ *(.rela.text .rela.text.* .rela.gnu.linkonce.t.*)
+ *(.rel.fini)
+ *(.rela.fini)
+ *(.rel.rodata .rel.rodata.* .rel.gnu.linkonce.r.*)
+ *(.rela.rodata .rela.rodata.* .rela.gnu.linkonce.r.*)
+ *(.rel.data .rel.data.* .rel.gnu.linkonce.d.*)
+ *(.rela.data .rela.data.* .rela.gnu.linkonce.d.*)
+ *(.rel.tdata .rel.tdata.* .rel.gnu.linkonce.td.*)
+ *(.rela.tdata .rela.tdata.* .rela.gnu.linkonce.td.*)
+ *(.rel.tbss .rel.tbss.* .rel.gnu.linkonce.tb.*)
+ *(.rela.tbss .rela.tbss.* .rela.gnu.linkonce.tb.*)
+ *(.rel.ctors)
+ *(.rela.ctors)
+ *(.rel.dtors)
+ *(.rela.dtors)
+ *(.rel.got)
+ *(.rela.got)
+ *(.rel.sdata .rel.sdata.* .rel.gnu.linkonce.s.*)
+ *(.rela.sdata .rela.sdata.* .rela.gnu.linkonce.s.*)
+ *(.rel.sbss .rel.sbss.* .rel.gnu.linkonce.sb.*)
+ *(.rela.sbss .rela.sbss.* .rela.gnu.linkonce.sb.*)
+ *(.rel.sdata2 .rel.sdata2.* .rel.gnu.linkonce.s2.*)
+ *(.rela.sdata2 .rela.sdata2.* .rela.gnu.linkonce.s2.*)
+ *(.rel.sbss2 .rel.sbss2.* .rel.gnu.linkonce.sb2.*)
+ *(.rela.sbss2 .rela.sbss2.* .rela.gnu.linkonce.sb2.*)
+ *(.rel.bss .rel.bss.* .rel.gnu.linkonce.b.*)
+ *(.rela.bss .rela.bss.* .rela.gnu.linkonce.b.*)
+ *(.rel.plt)
+ *(.rela.plt)
+ *(.rel.dyn)
+ *(.init)
+ *(.plt)
+ *(.text .stub .text.* .gnu.linkonce.t.*)
+ .text          0x0000000000100020       0x4c ../dataCODE_bsp//obj/HAL/src/crt0.o
+                0x0000000000100020                _start
+ .text          0x000000000010006c       0xb8 obj/default/hello_world_small.o
+                0x000000000010006c                write_num_to_hex
+ .text.startup  0x0000000000100124      0x1c8 obj/default/hello_world_small.o
+                0x0000000000100124                main
+ .text          0x00000000001002ec      0x1b4 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0\libgcc.a(lib2-divmod.o)
+                0x00000000001002ec                __divsi3
+                0x0000000000100370                __modsi3
+                0x00000000001003e4                __udivsi3
+                0x0000000000100448                __umodsi3
+ .text          0x00000000001004a0       0xe0 ../dataCODE_bsp/\libhal_bsp.a(alt_load.o)
+                0x00000000001004a0                alt_load
+ .text          0x0000000000100580       0x2c ../dataCODE_bsp/\libhal_bsp.a(alt_main.o)
+                0x0000000000100580                alt_main
+ .text          0x00000000001005ac       0x30 ../dataCODE_bsp/\libhal_bsp.a(alt_sys_init.o)
+                0x00000000001005ac                alt_irq_init
+                0x00000000001005cc                alt_sys_init
+ .text          0x00000000001005dc       0xf4 ../dataCODE_bsp/\libhal_bsp.a(altera_avalon_mutex.o)
+                0x00000000001005dc                altera_avalon_mutex_open
+                0x0000000000100628                altera_avalon_mutex_close
+                0x000000000010062c                altera_avalon_mutex_lock
+                0x0000000000100650                altera_avalon_mutex_trylock
+                0x0000000000100678                altera_avalon_mutex_unlock
+                0x0000000000100698                altera_avalon_mutex_is_mine
+                0x00000000001006c0                altera_avalon_mutex_first_lock
+ .text          0x00000000001006d0       0x18 ../dataCODE_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+                0x00000000001006d0                alt_dcache_flush_all
+ .text          0x00000000001006e8       0x6c ../dataCODE_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+                0x00000000001006e8                alt_dev_llist_insert
+ .text          0x0000000000100754        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_errno.o)
+ .text          0x0000000000100754       0x74 ../dataCODE_bsp/\libhal_bsp.a(alt_find_dev.o)
+                0x0000000000100754                alt_find_dev
+ .text          0x00000000001007c8        0xc ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+                0x00000000001007c8                alt_icache_flush_all
+ .text          0x00000000001007d4        0x8 ../dataCODE_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+                0x00000000001007d4                altera_nios2_gen2_irq_init
+ .text          0x00000000001007dc       0x38 ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush.o)
+                0x00000000001007dc                alt_icache_flush
+ .text          0x0000000000100814        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-int_errno.o)
+ .text          0x0000000000100814        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-memcmp.o)
+ .text.memcmp   0x0000000000100814       0x30 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-memcmp.o)
+                0x0000000000100814                memcmp
+ .text          0x0000000000100844        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-strlen.o)
+ .text.strlen   0x0000000000100844       0x1c c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-strlen.o)
+                0x0000000000100844                strlen
+ *(.gnu.warning.*)
+ *(.fini)
+                [!provide]                        PROVIDE (__etext, ABSOLUTE (.))
+                [!provide]                        PROVIDE (_etext, ABSOLUTE (.))
+                [!provide]                        PROVIDE (etext, ABSOLUTE (.))
+ *(.eh_frame_hdr)
+                0x0000000000100860                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__preinit_array_start, ABSOLUTE (.))
+ *(.preinit_array)
+                [!provide]                        PROVIDE (__preinit_array_end, ABSOLUTE (.))
+                [!provide]                        PROVIDE (__init_array_start, ABSOLUTE (.))
+ *(.init_array)
+                [!provide]                        PROVIDE (__init_array_end, ABSOLUTE (.))
+                [!provide]                        PROVIDE (__fini_array_start, ABSOLUTE (.))
+ *(.fini_array)
+                [!provide]                        PROVIDE (__fini_array_end, ABSOLUTE (.))
+ *(.eh_frame)
+ *(.gcc_except_table .gcc_except_table.*)
+ *(.dynamic)
+                [!provide]                        PROVIDE (__CTOR_LIST__, ABSOLUTE (.))
+ *(.ctors)
+ *(SORT(.ctors.*))
+                [!provide]                        PROVIDE (__CTOR_END__, ABSOLUTE (.))
+                [!provide]                        PROVIDE (__DTOR_LIST__, ABSOLUTE (.))
+ *(.dtors)
+ *(SORT(.dtors.*))
+                [!provide]                        PROVIDE (__DTOR_END__, ABSOLUTE (.))
+ *(.jcr)
+                0x0000000000100860                . = ALIGN (0x4)
+
+.rodata         0x0000000000100860       0x18
+                0x0000000000100860                PROVIDE (__ram_rodata_start, ABSOLUTE (.))
+                0x0000000000100860                . = ALIGN (0x4)
+ *(.rodata .rodata.* .gnu.linkonce.r.*)
+ .rodata.str1.4
+                0x0000000000100860        0xc obj/default/hello_world_small.o
+                                          0xb (size before relaxing)
+ .rodata        0x000000000010086c        0xa obj/default/hello_world_small.o
+ .rodata.str1.4
+                0x0000000000100876        0xb ../dataCODE_bsp/\libhal_bsp.a(alt_sys_init.o)
+ *(.rodata1)
+                0x0000000000100884                . = ALIGN (0x4)
+ *fill*         0x0000000000100876        0x2 
+                0x0000000000100878                PROVIDE (__ram_rodata_end, ABSOLUTE (.))
+                0x0000000000100860                PROVIDE (__flash_rodata_start, LOADADDR (.rodata))
+
+.rwdata         0x0000000000100878       0x28 load address 0x00000000001008a0
+                0x0000000000100878                PROVIDE (__ram_rwdata_start, ABSOLUTE (.))
+                0x0000000000100878                . = ALIGN (0x4)
+ *(.got.plt)
+ *(.got)
+ *(.data1)
+ *(.data .data.* .gnu.linkonce.d.*)
+ .data          0x0000000000100878        0x0 ../dataCODE_bsp//obj/HAL/src/crt0.o
+ .data          0x0000000000100878        0x0 obj/default/hello_world_small.o
+ .data          0x0000000000100878        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0\libgcc.a(lib2-divmod.o)
+ .data          0x0000000000100878        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_load.o)
+ .data          0x0000000000100878        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_main.o)
+ .data          0x0000000000100878       0x10 ../dataCODE_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .data          0x0000000000100888        0x0 ../dataCODE_bsp/\libhal_bsp.a(altera_avalon_mutex.o)
+ .data          0x0000000000100888        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .data          0x0000000000100888        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .data          0x0000000000100888        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_errno.o)
+ .data          0x0000000000100888        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .data          0x0000000000100888        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .data          0x0000000000100888        0x0 ../dataCODE_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .data          0x0000000000100888        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush.o)
+ .data          0x0000000000100888        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-int_errno.o)
+ .data          0x0000000000100888        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-memcmp.o)
+ .data          0x0000000000100888        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-strlen.o)
+                0x0000000000108888                _gp = ABSOLUTE ((. + 0x8000))
+                [!provide]                        PROVIDE (gp, _gp)
+ *(.rwdata .rwdata.*)
+ *(.sdata .sdata.* .gnu.linkonce.s.*)
+ .sdata         0x0000000000100888        0x8 obj/default/hello_world_small.o
+                0x0000000000100888                currHex53
+                0x000000000010088c                currHex20
+ .sdata         0x0000000000100890        0x4 ../dataCODE_bsp/\libhal_bsp.a(alt_sys_init.o)
+                0x0000000000100890                dataJTAG
+ .sdata         0x0000000000100894        0x8 ../dataCODE_bsp/\libhal_bsp.a(altera_avalon_mutex.o)
+                0x0000000000100894                alt_mutex_list
+ .sdata         0x000000000010089c        0x4 ../dataCODE_bsp/\libhal_bsp.a(alt_errno.o)
+                0x000000000010089c                alt_errno
+ *(.sdata2 .sdata2.* .gnu.linkonce.s2.*)
+                0x00000000001008a0                . = ALIGN (0x4)
+                0x00000000001008a0                _edata = ABSOLUTE (.)
+                [!provide]                        PROVIDE (edata, ABSOLUTE (.))
+                0x00000000001008a0                PROVIDE (__ram_rwdata_end, ABSOLUTE (.))
+                0x00000000001008a0                PROVIDE (__flash_rwdata_start, LOADADDR (.rwdata))
+
+.bss            0x00000000001008c8       0x10
+                0x00000000001008c8                __bss_start = ABSOLUTE (.)
+                [!provide]                        PROVIDE (__sbss_start, ABSOLUTE (.))
+                [!provide]                        PROVIDE (___sbss_start, ABSOLUTE (.))
+ *(.dynsbss)
+ *(.sbss .sbss.* .gnu.linkonce.sb.*)
+ .sbss          0x00000000001008c8        0xc ../dataCODE_bsp/\libhal_bsp.a(alt_main.o)
+                0x00000000001008c8                alt_envp
+                0x00000000001008cc                alt_argv
+                0x00000000001008d0                alt_argc
+ .sbss          0x00000000001008d4        0x4 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-int_errno.o)
+                0x00000000001008d4                errno
+ *(.sbss2 .sbss2.* .gnu.linkonce.sb2.*)
+ *(.scommon)
+                [!provide]                        PROVIDE (__sbss_end, ABSOLUTE (.))
+                [!provide]                        PROVIDE (___sbss_end, ABSOLUTE (.))
+ *(.dynbss)
+ *(.bss .bss.* .gnu.linkonce.b.*)
+ .bss           0x00000000001008d8        0x0 ../dataCODE_bsp//obj/HAL/src/crt0.o
+ .bss           0x00000000001008d8        0x0 obj/default/hello_world_small.o
+ .bss           0x00000000001008d8        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0\libgcc.a(lib2-divmod.o)
+ .bss           0x00000000001008d8        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_load.o)
+ .bss           0x00000000001008d8        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_main.o)
+ .bss           0x00000000001008d8        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .bss           0x00000000001008d8        0x0 ../dataCODE_bsp/\libhal_bsp.a(altera_avalon_mutex.o)
+ .bss           0x00000000001008d8        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .bss           0x00000000001008d8        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .bss           0x00000000001008d8        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_errno.o)
+ .bss           0x00000000001008d8        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .bss           0x00000000001008d8        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .bss           0x00000000001008d8        0x0 ../dataCODE_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .bss           0x00000000001008d8        0x0 ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush.o)
+ .bss           0x00000000001008d8        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-int_errno.o)
+ .bss           0x00000000001008d8        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-memcmp.o)
+ .bss           0x00000000001008d8        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-strlen.o)
+ *(COMMON)
+                0x00000000001008d8                . = ALIGN (0x4)
+                0x00000000001008d8                __bss_end = ABSOLUTE (.)
+
+.sdramCONTROLLER
+                0x00000000001008d8        0x0
+                [!provide]                        PROVIDE (_alt_partition_sdramCONTROLLER_start, ABSOLUTE (.))
+ *(.sdramCONTROLLER .sdramCONTROLLER. sdramCONTROLLER.*)
+                0x00000000001008d8                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (_alt_partition_sdramCONTROLLER_end, ABSOLUTE (.))
+                0x00000000001008d8                _end = ABSOLUTE (.)
+                0x00000000001008d8                end = ABSOLUTE (.)
+                0x00000000001008d8                __alt_stack_base = ABSOLUTE (.)
+                [!provide]                        PROVIDE (_alt_partition_sdramCONTROLLER_load_addr, LOADADDR (.sdramCONTROLLER))
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x0000000000000000       0x23
+ *(.comment)
+ .comment       0x0000000000000000       0x23 obj/default/hello_world_small.o
+                                         0x24 (size before relaxing)
+ .comment       0x0000000000000023       0x24 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0\libgcc.a(lib2-divmod.o)
+ .comment       0x0000000000000023       0x24 ../dataCODE_bsp/\libhal_bsp.a(alt_load.o)
+ .comment       0x0000000000000023       0x24 ../dataCODE_bsp/\libhal_bsp.a(alt_main.o)
+ .comment       0x0000000000000023       0x24 ../dataCODE_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .comment       0x0000000000000023       0x24 ../dataCODE_bsp/\libhal_bsp.a(altera_avalon_mutex.o)
+ .comment       0x0000000000000023       0x24 ../dataCODE_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .comment       0x0000000000000023       0x24 ../dataCODE_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .comment       0x0000000000000023       0x24 ../dataCODE_bsp/\libhal_bsp.a(alt_errno.o)
+ .comment       0x0000000000000023       0x24 ../dataCODE_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .comment       0x0000000000000023       0x24 ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .comment       0x0000000000000023       0x24 ../dataCODE_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .comment       0x0000000000000023       0x24 ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush.o)
+ .comment       0x0000000000000023       0x24 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-int_errno.o)
+ .comment       0x0000000000000023       0x24 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-memcmp.o)
+ .comment       0x0000000000000023       0x24 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-strlen.o)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x0000000000000000      0x220
+ *(.debug_aranges)
+ .debug_aranges
+                0x0000000000000000       0x28 ../dataCODE_bsp//obj/HAL/src/crt0.o
+ .debug_aranges
+                0x0000000000000028       0x28 obj/default/hello_world_small.o
+ .debug_aranges
+                0x0000000000000050       0x20 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0\libgcc.a(lib2-divmod.o)
+ .debug_aranges
+                0x0000000000000070       0x20 ../dataCODE_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_aranges
+                0x0000000000000090       0x20 ../dataCODE_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_aranges
+                0x00000000000000b0       0x20 ../dataCODE_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_aranges
+                0x00000000000000d0       0x20 ../dataCODE_bsp/\libhal_bsp.a(altera_avalon_mutex.o)
+ .debug_aranges
+                0x00000000000000f0       0x20 ../dataCODE_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_aranges
+                0x0000000000000110       0x20 ../dataCODE_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_aranges
+                0x0000000000000130       0x18 ../dataCODE_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_aranges
+                0x0000000000000148       0x20 ../dataCODE_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_aranges
+                0x0000000000000168       0x20 ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_aranges
+                0x0000000000000188       0x20 ../dataCODE_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .debug_aranges
+                0x00000000000001a8       0x20 ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush.o)
+ .debug_aranges
+                0x00000000000001c8       0x18 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-int_errno.o)
+ .debug_aranges
+                0x00000000000001e0       0x20 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-memcmp.o)
+ .debug_aranges
+                0x0000000000000200       0x20 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-strlen.o)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x0000000000000000     0x1c2d
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x0000000000000000       0x71 ../dataCODE_bsp//obj/HAL/src/crt0.o
+ .debug_info    0x0000000000000071      0x41c obj/default/hello_world_small.o
+ .debug_info    0x000000000000048d      0x2c6 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0\libgcc.a(lib2-divmod.o)
+ .debug_info    0x0000000000000753      0x1c9 ../dataCODE_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_info    0x000000000000091c      0x169 ../dataCODE_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_info    0x0000000000000a85      0x2d0 ../dataCODE_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_info    0x0000000000000d55      0x43d ../dataCODE_bsp/\libhal_bsp.a(altera_avalon_mutex.o)
+ .debug_info    0x0000000000001192       0xa6 ../dataCODE_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_info    0x0000000000001238      0x1b3 ../dataCODE_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_info    0x00000000000013eb       0xa6 ../dataCODE_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_info    0x0000000000001491      0x32d ../dataCODE_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_info    0x00000000000017be       0xb8 ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_info    0x0000000000001876       0x92 ../dataCODE_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .debug_info    0x0000000000001908       0xde ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush.o)
+ .debug_info    0x00000000000019e6       0x8a c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-int_errno.o)
+ .debug_info    0x0000000000001a70       0xf4 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-memcmp.o)
+ .debug_info    0x0000000000001b64       0xc9 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-strlen.o)
+
+.debug_abbrev   0x0000000000000000      0xd8c
+ *(.debug_abbrev)
+ .debug_abbrev  0x0000000000000000       0x12 ../dataCODE_bsp//obj/HAL/src/crt0.o
+ .debug_abbrev  0x0000000000000012      0x169 obj/default/hello_world_small.o
+ .debug_abbrev  0x000000000000017b      0x10e c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0\libgcc.a(lib2-divmod.o)
+ .debug_abbrev  0x0000000000000289       0xd8 ../dataCODE_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_abbrev  0x0000000000000361       0xee ../dataCODE_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_abbrev  0x000000000000044f      0x1a9 ../dataCODE_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_abbrev  0x00000000000005f8      0x21e ../dataCODE_bsp/\libhal_bsp.a(altera_avalon_mutex.o)
+ .debug_abbrev  0x0000000000000816       0x5a ../dataCODE_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_abbrev  0x0000000000000870      0x11c ../dataCODE_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_abbrev  0x000000000000098c       0x5a ../dataCODE_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_abbrev  0x00000000000009e6      0x125 ../dataCODE_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_abbrev  0x0000000000000b0b       0x6f ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_abbrev  0x0000000000000b7a       0x42 ../dataCODE_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .debug_abbrev  0x0000000000000bbc       0x9b ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush.o)
+ .debug_abbrev  0x0000000000000c57       0x37 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-int_errno.o)
+ .debug_abbrev  0x0000000000000c8e       0x7f c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-memcmp.o)
+ .debug_abbrev  0x0000000000000d0d       0x7f c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-strlen.o)
+
+.debug_line     0x0000000000000000      0xdbe
+ *(.debug_line)
+ .debug_line    0x0000000000000000       0x72 ../dataCODE_bsp//obj/HAL/src/crt0.o
+ .debug_line    0x0000000000000072      0x165 obj/default/hello_world_small.o
+ .debug_line    0x00000000000001d7      0x102 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0\libgcc.a(lib2-divmod.o)
+ .debug_line    0x00000000000002d9       0xa4 ../dataCODE_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_line    0x000000000000037d       0xbd ../dataCODE_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_line    0x000000000000043a      0x15d ../dataCODE_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_line    0x0000000000000597      0x150 ../dataCODE_bsp/\libhal_bsp.a(altera_avalon_mutex.o)
+ .debug_line    0x00000000000006e7       0x5a ../dataCODE_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_line    0x0000000000000741       0xd8 ../dataCODE_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_line    0x0000000000000819       0x51 ../dataCODE_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_line    0x000000000000086a      0x107 ../dataCODE_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_line    0x0000000000000971       0x6e ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_line    0x00000000000009df       0x50 ../dataCODE_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .debug_line    0x0000000000000a2f       0x7d ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush.o)
+ .debug_line    0x0000000000000aac       0x5c c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-int_errno.o)
+ .debug_line    0x0000000000000b08      0x15d c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-memcmp.o)
+ .debug_line    0x0000000000000c65      0x159 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-strlen.o)
+
+.debug_frame    0x0000000000000000      0x304
+ *(.debug_frame)
+ .debug_frame   0x0000000000000000       0x64 obj/default/hello_world_small.o
+ .debug_frame   0x0000000000000064       0x50 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0\libgcc.a(lib2-divmod.o)
+ .debug_frame   0x00000000000000b4       0x30 ../dataCODE_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_frame   0x00000000000000e4       0x2c ../dataCODE_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_frame   0x0000000000000110       0x3c ../dataCODE_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_frame   0x000000000000014c       0x90 ../dataCODE_bsp/\libhal_bsp.a(altera_avalon_mutex.o)
+ .debug_frame   0x00000000000001dc       0x20 ../dataCODE_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_frame   0x00000000000001fc       0x2c ../dataCODE_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_frame   0x0000000000000228       0x3c ../dataCODE_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_frame   0x0000000000000264       0x20 ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_frame   0x0000000000000284       0x20 ../dataCODE_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .debug_frame   0x00000000000002a4       0x20 ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush.o)
+ .debug_frame   0x00000000000002c4       0x20 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-memcmp.o)
+ .debug_frame   0x00000000000002e4       0x20 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-strlen.o)
+
+.debug_str      0x0000000000000000      0xa8d
+ *(.debug_str)
+ .debug_str     0x0000000000000000      0x244 obj/default/hello_world_small.o
+                                        0x28e (size before relaxing)
+ .debug_str     0x0000000000000244      0x16d c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0\libgcc.a(lib2-divmod.o)
+                                        0x1b8 (size before relaxing)
+ .debug_str     0x00000000000003b1      0x150 ../dataCODE_bsp/\libhal_bsp.a(alt_load.o)
+                                        0x23c (size before relaxing)
+ .debug_str     0x0000000000000501       0x5e ../dataCODE_bsp/\libhal_bsp.a(alt_main.o)
+                                        0x1b5 (size before relaxing)
+ .debug_str     0x000000000000055f       0xeb ../dataCODE_bsp/\libhal_bsp.a(alt_sys_init.o)
+                                        0x2ba (size before relaxing)
+ .debug_str     0x000000000000064a       0xd7 ../dataCODE_bsp/\libhal_bsp.a(altera_avalon_mutex.o)
+                                        0x2de (size before relaxing)
+ .debug_str     0x0000000000000721       0x1f ../dataCODE_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+                                        0x155 (size before relaxing)
+ .debug_str     0x0000000000000740       0x36 ../dataCODE_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+                                        0x1cc (size before relaxing)
+ .debug_str     0x0000000000000776       0x14 ../dataCODE_bsp/\libhal_bsp.a(alt_errno.o)
+                                        0x145 (size before relaxing)
+ .debug_str     0x000000000000078a       0x79 ../dataCODE_bsp/\libhal_bsp.a(alt_find_dev.o)
+                                        0x1fa (size before relaxing)
+ .debug_str     0x0000000000000803       0x30 ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+                                        0x166 (size before relaxing)
+ .debug_str     0x0000000000000833       0x20 ../dataCODE_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+                                        0x15c (size before relaxing)
+ .debug_str     0x0000000000000853       0x1b ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush.o)
+                                        0x15b (size before relaxing)
+ .debug_str     0x000000000000086e      0x11a c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-int_errno.o)
+                                        0x1be (size before relaxing)
+ .debug_str     0x0000000000000988       0xcb c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-memcmp.o)
+                                        0x1c5 (size before relaxing)
+ .debug_str     0x0000000000000a53       0x3a c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-strlen.o)
+                                        0x1cb (size before relaxing)
+
+.debug_loc      0x0000000000000000      0xad0
+ *(.debug_loc)
+ .debug_loc     0x0000000000000000      0x211 obj/default/hello_world_small.o
+ .debug_loc     0x0000000000000211      0x4ce c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0\libgcc.a(lib2-divmod.o)
+ .debug_loc     0x00000000000006df       0x21 ../dataCODE_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_loc     0x0000000000000700      0x1b1 ../dataCODE_bsp/\libhal_bsp.a(altera_avalon_mutex.o)
+ .debug_loc     0x00000000000008b1       0x1f ../dataCODE_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_loc     0x00000000000008d0       0x7e ../dataCODE_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_loc     0x000000000000094e       0x7e ../dataCODE_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_loc     0x00000000000009cc       0x52 ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush.o)
+ .debug_loc     0x0000000000000a1e       0x94 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-memcmp.o)
+ .debug_loc     0x0000000000000ab2       0x1e c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-strlen.o)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_alt_sim_info
+                0x0000000000000000       0x30
+ *(.debug_alt_sim_info)
+ .debug_alt_sim_info
+                0x0000000000000000       0x30 ../dataCODE_bsp//obj/HAL/src/crt0.o
+                0x0000000000200000                __alt_data_end = 0x200000
+                0x0000000000200000                PROVIDE (__alt_stack_pointer, __alt_data_end)
+                [!provide]                        PROVIDE (__alt_stack_limit, __alt_stack_base)
+                [!provide]                        PROVIDE (__alt_heap_start, end)
+                [!provide]                        PROVIDE (__alt_heap_limit, 0x200000)
+OUTPUT(dataCODE.elf elf32-littlenios2)
+
+.debug_ranges   0x0000000000000000      0x188
+ .debug_ranges  0x0000000000000000       0x20 ../dataCODE_bsp//obj/HAL/src/crt0.o
+ .debug_ranges  0x0000000000000020       0x58 obj/default/hello_world_small.o
+ .debug_ranges  0x0000000000000078       0x60 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0\libgcc.a(lib2-divmod.o)
+ .debug_ranges  0x00000000000000d8       0x48 ../dataCODE_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_ranges  0x0000000000000120       0x18 ../dataCODE_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_ranges  0x0000000000000138       0x20 ../dataCODE_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_ranges  0x0000000000000158       0x10 ../dataCODE_bsp/\libhal_bsp.a(alt_icache_flush.o)
+ .debug_ranges  0x0000000000000168       0x10 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-memcmp.o)
+ .debug_ranges  0x0000000000000178       0x10 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib\libsmallc.a(lib_a-strlen.o)

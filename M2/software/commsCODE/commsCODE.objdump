@@ -1,0 +1,3328 @@
+
+commsCODE.elf:     file format elf32-littlenios2
+commsCODE.elf
+architecture: nios2:r1, flags 0x00000112:
+EXEC_P, HAS_SYMS, D_PAGED
+start address 0x00200188
+
+Program Header:
+    LOAD off    0x00001000 vaddr 0x00200000 paddr 0x00200000 align 2**12
+         filesz 0x00000020 memsz 0x00000020 flags r-x
+    LOAD off    0x00001020 vaddr 0x00200020 paddr 0x00200020 align 2**12
+         filesz 0x00001694 memsz 0x00001694 flags r-x
+    LOAD off    0x000026b4 vaddr 0x002016b4 paddr 0x002017e4 align 2**12
+         filesz 0x00000130 memsz 0x00000130 flags rw-
+    LOAD off    0x00002914 vaddr 0x00201914 paddr 0x00201914 align 2**12
+         filesz 0x00000000 memsz 0x00000128 flags rw-
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .entry        00000020  00200000  00200000  00001000  2**5
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .exceptions   00000168  00200020  00200020  00001020  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  2 .text         000014dc  00200188  00200188  00001188  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  3 .rodata       00000050  00201664  00201664  00002664  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  4 .rwdata       00000130  002016b4  002017e4  000026b4  2**2
+                  CONTENTS, ALLOC, LOAD, DATA, SMALL_DATA
+  5 .bss          00000128  00201914  00201914  00002914  2**2
+                  ALLOC, SMALL_DATA
+  6 .sdramCONTROLLER 00000000  00201a3c  00201a3c  000027e4  2**0
+                  CONTENTS
+  7 .comment      00000023  00000000  00000000  000027e4  2**0
+                  CONTENTS, READONLY
+  8 .debug_aranges 00000458  00000000  00000000  00002808  2**3
+                  CONTENTS, READONLY, DEBUGGING
+  9 .debug_info   000053ce  00000000  00000000  00002c60  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_abbrev 0000207e  00000000  00000000  0000802e  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_line   0000217e  00000000  00000000  0000a0ac  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_frame  00000614  00000000  00000000  0000c22c  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 13 .debug_str    000018b6  00000000  00000000  0000c840  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 14 .debug_loc    00001cd2  00000000  00000000  0000e0f6  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 15 .debug_alt_sim_info 00000030  00000000  00000000  0000fdc8  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 16 .debug_ranges 00000330  00000000  00000000  0000fdf8  2**3
+                  CONTENTS, READONLY, DEBUGGING
+ 17 .thread_model 00000003  00000000  00000000  0001180a  2**0
+                  CONTENTS, READONLY
+ 18 .cpu          00000009  00000000  00000000  0001180d  2**0
+                  CONTENTS, READONLY
+ 19 .qsys         00000001  00000000  00000000  00011816  2**0
+                  CONTENTS, READONLY
+ 20 .simulation_enabled 00000001  00000000  00000000  00011817  2**0
+                  CONTENTS, READONLY
+ 21 .stderr_dev   00000009  00000000  00000000  00011818  2**0
+                  CONTENTS, READONLY
+ 22 .stdin_dev    00000009  00000000  00000000  00011821  2**0
+                  CONTENTS, READONLY
+ 23 .stdout_dev   00000009  00000000  00000000  0001182a  2**0
+                  CONTENTS, READONLY
+ 24 .sopc_system_name 00000019  00000000  00000000  00011833  2**0
+                  CONTENTS, READONLY
+ 25 .quartus_project_dir 00000026  00000000  00000000  0001184c  2**0
+                  CONTENTS, READONLY
+ 26 .jdi          00010d9f  00000000  00000000  00011872  2**0
+                  CONTENTS, READONLY
+ 27 .sopcinfo     000bf023  00000000  00000000  00022611  2**0
+                  CONTENTS, READONLY
+SYMBOL TABLE:
+00200000 l    d  .entry	00000000 .entry
+00200020 l    d  .exceptions	00000000 .exceptions
+00200188 l    d  .text	00000000 .text
+00201664 l    d  .rodata	00000000 .rodata
+002016b4 l    d  .rwdata	00000000 .rwdata
+00201914 l    d  .bss	00000000 .bss
+00201a3c l    d  .sdramCONTROLLER	00000000 .sdramCONTROLLER
+00000000 l    d  .comment	00000000 .comment
+00000000 l    d  .debug_aranges	00000000 .debug_aranges
+00000000 l    d  .debug_info	00000000 .debug_info
+00000000 l    d  .debug_abbrev	00000000 .debug_abbrev
+00000000 l    d  .debug_line	00000000 .debug_line
+00000000 l    d  .debug_frame	00000000 .debug_frame
+00000000 l    d  .debug_str	00000000 .debug_str
+00000000 l    d  .debug_loc	00000000 .debug_loc
+00000000 l    d  .debug_alt_sim_info	00000000 .debug_alt_sim_info
+00000000 l    d  .debug_ranges	00000000 .debug_ranges
+00000000 l    df *ABS*	00000000 ../commsCODE_bsp//obj/HAL/src/crt0.o
+002001d0 l       .text	00000000 alt_after_alt_main
+00000000 l    df *ABS*	00000000 alt_irq_handler.c
+00000000 l    df *ABS*	00000000 alt_instruction_exception_entry.c
+00000000 l    df *ABS*	00000000 hello_world_small.c
+002001d4 l     F .text	0000005c read_accel_axis
+00200230 l     F .text	00000018 accel_isr
+00000000 l    df *ABS*	00000000 printf.c
+00000000 l    df *ABS*	00000000 vfprintf.c
+00200718 l     F .text	0000006c print_repeat
+00000000 l    df *ABS*	00000000 fvwrite_small_dev.c
+00000000 l    df *ABS*	00000000 impure.c
+002016d4 l     O .rwdata	000000e0 impure_data
+00000000 l    df *ABS*	00000000 strlen.c
+00000000 l    df *ABS*	00000000 writer.c
+00000000 l    df *ABS*	00000000 int_errno.c
+00000000 l    df *ABS*	00000000 lib2-divmod.c
+00000000 l    df *ABS*	00000000 alt_iic.c
+00000000 l    df *ABS*	00000000 alt_iic_isr_register.c
+00000000 l    df *ABS*	00000000 alt_irq_vars.c
+00000000 l    df *ABS*	00000000 alt_load.c
+00000000 l    df *ABS*	00000000 alt_main.c
+00000000 l    df *ABS*	00000000 alt_putstr.c
+00000000 l    df *ABS*	00000000 alt_write.c
+00000000 l    df *ABS*	00000000 alt_sys_init.c
+002017b4 l     O .rwdata	00000010 mutex
+00000000 l    df *ABS*	00000000 altera_avalon_jtag_uart_write.c
+00000000 l    df *ABS*	00000000 altera_avalon_mutex.c
+00000000 l    df *ABS*	00000000 altera_avalon_spi.c
+00000000 l    df *ABS*	00000000 alt_dcache_flush_all.c
+00000000 l    df *ABS*	00000000 alt_dev_llist_insert.c
+00000000 l    df *ABS*	00000000 alt_errno.c
+00000000 l    df *ABS*	00000000 alt_find_dev.c
+00000000 l    df *ABS*	00000000 alt_icache_flush_all.c
+00000000 l    df *ABS*	00000000 altera_nios2_gen2_irq.c
+00000000 l    df *ABS*	00000000 alt_icache_flush.c
+00000000 l    df *ABS*	00000000 memcmp.c
+00201938 g     O .bss	00000004 alt_instruction_exception_handler
+00201178 g     F .text	0000002c alt_main
+0020193c g     O .bss	00000100 alt_irq
+002017e4 g       *ABS*	00000000 __flash_rwdata_start
+002006cc g     F .text	0000004c printf
+0020191c g     O .bss	00000001 gyro_data_out
+00201314 g     F .text	00000028 altera_avalon_mutex_trylock
+002011a4 g     F .text	00000038 alt_putstr
+002015f4 g     F .text	00000008 altera_nios2_gen2_irq_init
+00200000 g     F .entry	0000001c __reset
+0020135c g     F .text	00000028 altera_avalon_mutex_is_mine
+00200020 g       *ABS*	00000000 __flash_exceptions_start
+00201924 g     O .bss	00000004 errno
+00201930 g     O .bss	00000004 alt_argv
+002097c4 g       *ABS*	00000000 _gp
+00201500 g     F .text	00000074 alt_find_dev
+00201580 g     F .text	00000074 alt_exception_cause_generated_bad_addr
+00200690 g     F .text	0000003c _printf_r
+00200ee8 g     F .text	00000064 .hidden __udivsi3
+00000000 g       *ABS*	00000000 __alt_mem_sdramCONTROLLER
+002015fc g     F .text	00000038 alt_icache_flush
+00201916 g     O .bss	00000002 loopNum
+002017c5 g     O .rwdata	00000001 readY
+00201384 g     F .text	00000010 altera_avalon_mutex_first_lock
+002017c8 g     O .rwdata	00000004 _global_impure_ptr
+00201a3c g       *ABS*	00000000 __bss_end
+00201030 g     F .text	00000068 alt_iic_isr_register
+00201018 g     F .text	00000018 alt_ic_irq_enabled
+00201928 g     O .bss	00000004 alt_irq_active
+002000fc g     F .exceptions	00000060 alt_irq_handler
+002012a0 g     F .text	0000004c altera_avalon_mutex_open
+0020147c g     F .text	00000018 alt_dcache_flush_all
+002017e4 g       *ABS*	00000000 __ram_rwdata_end
+002011dc g     F .text	00000060 write
+002017d8 g     O .rwdata	00000008 alt_mutex_list
+002016b4 g       *ABS*	00000000 __ram_rodata_end
+002017d4 g     O .rwdata	00000004 commsJTAG
+00200f4c g     F .text	00000058 .hidden __umodsi3
+002017c4 g     O .rwdata	00000001 readZ
+00201920 g     O .bss	00000004 mutex
+00201a3c g       *ABS*	00000000 end
+0020015c g     F .exceptions	0000002c alt_instruction_exception_entry
+002f7000 g       *ABS*	00000000 __alt_stack_pointer
+0020126c g     F .text	00000034 altera_avalon_jtag_uart_write
+00200784 g     F .text	00000524 ___vfprintf_internal_r
+00200188 g     F .text	0000004c _start
+00201394 g     F .text	000000e8 alt_avalon_spi_command
+0020125c g     F .text	00000010 alt_sys_init
+0020133c g     F .text	00000020 altera_avalon_mutex_unlock
+002016b4 g       *ABS*	00000000 __ram_rwdata_start
+00201664 g       *ABS*	00000000 __ram_rodata_start
+002016b4 g     O .rwdata	00000020 gyro_config
+00201634 g     F .text	00000030 memcmp
+00201a3c g       *ABS*	00000000 __alt_stack_base
+00201918 g     O .bss	00000001 doubleTapFlag
+00201494 g     F .text	0000006c alt_dev_llist_insert
+00200cc4 g     F .text	000000b8 __sfvwrite_small_dev
+00201914 g       *ABS*	00000000 __bss_start
+002003c8 g     F .text	000002c8 main
+0020192c g     O .bss	00000004 alt_envp
+002012f0 g     F .text	00000024 altera_avalon_mutex_lock
+002017e0 g     O .rwdata	00000004 alt_errno
+00200248 g     F .text	00000180 poll
+00200df0 g     F .text	00000084 .hidden __divsi3
+00201664 g       *ABS*	00000000 __flash_rodata_start
+0020123c g     F .text	00000020 alt_irq_init
+00200d98 g     F .text	00000058 _write_r
+00201914 g     O .bss	00000001 accelPrintDivider
+002017cc g     O .rwdata	00000004 _impure_ptr
+00201934 g     O .bss	00000004 alt_argc
+00200020 g       .exceptions	00000000 alt_irq_entry
+00200020 g       *ABS*	00000000 __ram_exceptions_start
+00200fa4 g     F .text	00000004 alt_ic_isr_register
+002017e4 g       *ABS*	00000000 _edata
+00201a3c g       *ABS*	00000000 _end
+00200188 g       *ABS*	00000000 __ram_exceptions_end
+00200fe0 g     F .text	00000038 alt_ic_irq_disable
+00200e74 g     F .text	00000074 .hidden __modsi3
+002f7000 g       *ABS*	00000000 __alt_data_end
+00200020 g     F .exceptions	00000000 alt_exception
+0020001c g       .entry	00000000 _exit
+00200d7c g     F .text	0000001c strlen
+00201574 g     F .text	0000000c alt_icache_flush_all
+002017d0 g     O .rwdata	00000004 alt_priority_mask
+00200fa8 g     F .text	00000038 alt_ic_irq_enable
+00200ca8 g     F .text	0000001c __vfprintf_internal
+002012ec g     F .text	00000004 altera_avalon_mutex_close
+002017c6 g     O .rwdata	00000001 readX
+00201098 g     F .text	000000e0 alt_load
+
+
+
+Disassembly of section .entry:
+
+00200000 <__reset>:
+#if NIOS2_ICACHE_SIZE > 0 && defined(ALT_ALLOW_CODE_AT_RESET) && (!defined(ALT_SIM_OPTIMIZE) || defined(NIOS2_ECC_PRESENT))
+    /* Assume the instruction cache size is always a power of two. */
+#if NIOS2_ICACHE_SIZE > 0x8000
+    movhi r2, %hi(NIOS2_ICACHE_SIZE)
+#else
+    movui r2, NIOS2_ICACHE_SIZE
+  200000:	00840014 	movui	r2,4096
+#endif
+
+0:
+    initi r2
+  200004:	1001483a 	initi	r2
+    addi r2, r2, -NIOS2_ICACHE_LINE_SIZE
+  200008:	10bff804 	addi	r2,r2,-32
+    bgt r2, zero, 0b
+  20000c:	00bffd16 	blt	zero,r2,200004 <__alt_data_end+0xfff09004>
+ * Jump to the _start entry point in the .text section if reset code
+ * is allowed or if optimizing for RTL simulation.
+ */
+#if defined(ALT_ALLOW_CODE_AT_RESET) || defined(ALT_SIM_OPTIMIZE)
+    /* Jump to the _start entry point in the .text section. */
+    movhi r1, %hi(_start)
+  200010:	00400834 	movhi	at,32
+    ori r1, r1, %lo(_start)
+  200014:	08406214 	ori	at,at,392
+    jmp r1
+  200018:	0800683a 	jmp	at
+
+0020001c <_exit>:
+  20001c:	00000000 	call	0 <__alt_mem_sdramCONTROLLER>
+
+Disassembly of section .exceptions:
+
+00200020 <alt_exception>:
+
+#else /* ALT_EXCEPTION_STACK disabled */
+        /* 
+         * Reserve space on normal stack for registers about to be pushed.
+         */
+        addi  sp, sp, -76
+  200020:	deffed04 	addi	sp,sp,-76
+         * documentation for details).
+         *
+         * Leave a gap in the stack frame at 4(sp) for the muldiv handler to
+         * store zero into.
+         */
+        stw   ra,  0(sp)
+  200024:	dfc00015 	stw	ra,0(sp)
+        stw   r1,   8(sp)
+  200028:	d8400215 	stw	at,8(sp)
+        stw   r2,  12(sp)
+  20002c:	d8800315 	stw	r2,12(sp)
+        stw   r3,  16(sp)
+  200030:	d8c00415 	stw	r3,16(sp)
+        stw   r4,  20(sp)
+  200034:	d9000515 	stw	r4,20(sp)
+        stw   r5,  24(sp)
+  200038:	d9400615 	stw	r5,24(sp)
+        stw   r6,  28(sp)
+  20003c:	d9800715 	stw	r6,28(sp)
+        stw   r7,  32(sp)
+  200040:	d9c00815 	stw	r7,32(sp)
+        rdctl r5, estatus   /* Read early to avoid usage stall */
+  200044:	000b307a 	rdctl	r5,estatus
+        stw   r8,  36(sp)
+  200048:	da000915 	stw	r8,36(sp)
+        stw   r9,  40(sp)
+  20004c:	da400a15 	stw	r9,40(sp)
+        stw   r10, 44(sp)
+  200050:	da800b15 	stw	r10,44(sp)
+        stw   r11, 48(sp)
+  200054:	dac00c15 	stw	r11,48(sp)
+        stw   r12, 52(sp)
+  200058:	db000d15 	stw	r12,52(sp)
+        stw   r13, 56(sp)
+  20005c:	db400e15 	stw	r13,56(sp)
+        stw   r14, 60(sp)
+  200060:	db800f15 	stw	r14,60(sp)
+        stw   r15, 64(sp)
+  200064:	dbc01015 	stw	r15,64(sp)
+        /*
+         * ea-4 contains the address of the instruction being executed
+         * when the exception occured. For interrupt exceptions, we will
+         * will be re-issue the isntruction. Store it in 72(sp)
+         */
+        stw   r5,  68(sp)  /* estatus */
+  200068:	d9401115 	stw	r5,68(sp)
+        addi  r15, ea, -4  /* instruction that caused exception */
+  20006c:	ebffff04 	addi	r15,ea,-4
+        stw   r15,  72(sp)
+  200070:	dbc01215 	stw	r15,72(sp)
+#else
+        /*
+         * Test to see if the exception was a software exception or caused 
+         * by an external interrupt, and vector accordingly.
+         */
+        rdctl r4, ipending
+  200074:	0009313a 	rdctl	r4,ipending
+        andi  r2, r5, 1
+  200078:	2880004c 	andi	r2,r5,1
+        beq   r2, zero, .Lnot_irq
+  20007c:	10000326 	beq	r2,zero,20008c <alt_exception+0x6c>
+        beq   r4, zero, .Lnot_irq
+  200080:	20000226 	beq	r4,zero,20008c <alt_exception+0x6c>
+        /*
+         * Now that all necessary registers have been preserved, call 
+         * alt_irq_handler() to process the interrupts.
+         */
+
+        call alt_irq_handler
+  200084:	02000fc0 	call	2000fc <alt_irq_handler>
+
+        .section .exceptions.irqreturn, "xa"
+
+        br    .Lexception_exit
+  200088:	00000706 	br	2000a8 <alt_exception+0x88>
+         * upon completion, so we write ea (address of instruction *after*
+         * the one where the exception occured) into 72(sp). The actual
+         * instruction that caused the exception is written in r2, which these
+         * handlers will utilize.
+         */
+        stw ea, 72(sp) /* EA is PC+4 so will skip over instruction causing exception */
+  20008c:	df401215 	stw	ea,72(sp)
+.Lunknown_16bit:
+        addi.n r4, r4, 2 /* Need PC+2 to skip over instruction causing exception */
+        stw r4, 72(sp)
+
+#else /* CDX is not Enabled and all instructions are 32bits */
+        ldw r2, -4(ea) /* Instruction value that caused exception */
+  200090:	e8bfff17 	ldw	r2,-4(ea)
+         * debugger is present) or go into an infinite loop since the
+         * handling behavior is undefined; in that case we will not return here.
+         */
+
+        /* Load exception-causing address as first argument (r4) */
+        addi   r4, ea, -4
+  200094:	e93fff04 	addi	r4,ea,-4
+
+        /* Call the instruction-exception entry */
+        call   alt_instruction_exception_entry
+  200098:	020015c0 	call	20015c <alt_instruction_exception_entry>
+         * instruction
+         *
+         * Return code was 0: Skip. The instruction after the exception is
+         * already stored in 72(sp).
+         */
+        bne   r2, r0, .Lexception_exit
+  20009c:	1000021e 	bne	r2,zero,2000a8 <alt_exception+0x88>
+
+        /*
+         * Otherwise, modify 72(sp) to re-issue the instruction that caused the
+         * exception.
+         */
+        addi  r15, ea, -4  /* instruction that caused exception */
+  2000a0:	ebffff04 	addi	r15,ea,-4
+        stw   r15,  72(sp)
+  2000a4:	dbc01215 	stw	r15,72(sp)
+        /* 
+         * Restore the saved registers, so that all general purpose registers 
+         * have been restored to their state at the time the interrupt occured.
+         */
+
+        ldw   r5,  68(sp)
+  2000a8:	d9401117 	ldw	r5,68(sp)
+        ldw   ea,  72(sp)  /* This becomes the PC once eret is executed */
+  2000ac:	df401217 	ldw	ea,72(sp)
+        ldw   ra,   0(sp)
+  2000b0:	dfc00017 	ldw	ra,0(sp)
+
+        wrctl estatus, r5
+  2000b4:	2801707a 	wrctl	estatus,r5
+
+        ldw   r1,   8(sp)
+  2000b8:	d8400217 	ldw	at,8(sp)
+        ldw   r2,  12(sp)
+  2000bc:	d8800317 	ldw	r2,12(sp)
+        ldw   r3,  16(sp)
+  2000c0:	d8c00417 	ldw	r3,16(sp)
+        ldw   r4,  20(sp)
+  2000c4:	d9000517 	ldw	r4,20(sp)
+        ldw   r5,  24(sp)
+  2000c8:	d9400617 	ldw	r5,24(sp)
+        ldw   r6,  28(sp)
+  2000cc:	d9800717 	ldw	r6,28(sp)
+        ldw   r7,  32(sp)
+  2000d0:	d9c00817 	ldw	r7,32(sp)
+
+#if defined(ALT_EXCEPTION_STACK) && defined(ALT_STACK_CHECK)
+        ldw   et, %gprel(alt_exception_old_stack_limit)(gp)
+#endif
+
+        ldw   r8,  36(sp)
+  2000d4:	da000917 	ldw	r8,36(sp)
+        ldw   r9,  40(sp)
+  2000d8:	da400a17 	ldw	r9,40(sp)
+        ldw   r10, 44(sp)
+  2000dc:	da800b17 	ldw	r10,44(sp)
+        ldw   r11, 48(sp)
+  2000e0:	dac00c17 	ldw	r11,48(sp)
+        ldw   r12, 52(sp)
+  2000e4:	db000d17 	ldw	r12,52(sp)
+        ldw   r13, 56(sp)
+  2000e8:	db400e17 	ldw	r13,56(sp)
+        ldw   r14, 60(sp)
+  2000ec:	db800f17 	ldw	r14,60(sp)
+        ldw   r15, 64(sp)
+  2000f0:	dbc01017 	ldw	r15,64(sp)
+        stw   et, %gprel(alt_stack_limit_value)(gp)
+        stw   zero, %gprel(alt_exception_old_stack_limit)(gp)
+#endif /* ALT_STACK_CHECK */
+        ldw   sp,  76(sp)
+#else /* ALT_EXCEPTION_STACK disabled */
+        addi  sp, sp, 76
+  2000f4:	dec01304 	addi	sp,sp,76
+
+        /*
+         * Return to the interrupted instruction.
+         */
+
+        eret
+  2000f8:	ef80083a 	eret
+
+002000fc <alt_irq_handler>:
+ * instruction is present if the macro ALT_CI_INTERRUPT_VECTOR defined.
+ */
+
+void alt_irq_handler (void) __attribute__ ((section (".exceptions")));
+void alt_irq_handler (void)
+{
+  2000fc:	defffe04 	addi	sp,sp,-8
+  200100:	dfc00115 	stw	ra,4(sp)
+  200104:	dc000015 	stw	r16,0(sp)
+#ifndef NIOS2_EIC_PRESENT
+static ALT_INLINE alt_u32 ALT_ALWAYS_INLINE alt_irq_pending (void)
+{
+  alt_u32 active;
+
+  NIOS2_READ_IPENDING (active);
+  200108:	0009313a 	rdctl	r4,ipending
+    do
+    {
+      if (active & mask)
+      { 
+#ifdef ALT_ENHANCED_INTERRUPT_API_PRESENT
+        alt_irq[i].handler(alt_irq[i].context); 
+  20010c:	04000834 	movhi	r16,32
+  200110:	84064f04 	addi	r16,r16,6460
+
+  active = alt_irq_pending ();
+
+  do
+  {
+    i = 0;
+  200114:	0005883a 	mov	r2,zero
+    mask = 1;
+  200118:	00c00044 	movi	r3,1
+     * called to clear the interrupt condition.
+     */
+
+    do
+    {
+      if (active & mask)
+  20011c:	20ca703a 	and	r5,r4,r3
+  200120:	28000b26 	beq	r5,zero,200150 <alt_irq_handler+0x54>
+      { 
+#ifdef ALT_ENHANCED_INTERRUPT_API_PRESENT
+        alt_irq[i].handler(alt_irq[i].context); 
+  200124:	100490fa 	slli	r2,r2,3
+  200128:	8085883a 	add	r2,r16,r2
+  20012c:	10c00017 	ldw	r3,0(r2)
+  200130:	11000117 	ldw	r4,4(r2)
+  200134:	183ee83a 	callr	r3
+  200138:	0009313a 	rdctl	r4,ipending
+
+    } while (1);
+
+    active = alt_irq_pending ();
+    
+  } while (active);
+  20013c:	203ff51e 	bne	r4,zero,200114 <__alt_data_end+0xfff09114>
+  /*
+   * Notify the operating system that interrupt processing is complete.
+   */ 
+
+  ALT_OS_INT_EXIT();
+}
+  200140:	dfc00117 	ldw	ra,4(sp)
+  200144:	dc000017 	ldw	r16,0(sp)
+  200148:	dec00204 	addi	sp,sp,8
+  20014c:	f800283a 	ret
+#else
+        alt_irq[i].handler(alt_irq[i].context, i); 
+#endif
+        break;
+      }
+      mask <<= 1;
+  200150:	18c7883a 	add	r3,r3,r3
+      i++;
+  200154:	10800044 	addi	r2,r2,1
+
+    } while (1);
+  200158:	003ff006 	br	20011c <__alt_data_end+0xfff0911c>
+
+0020015c <alt_instruction_exception_entry>:
+ * NIOS2_EXCEPTION_CAUSE_NOT_PRESENT. Your handling routine should
+ * check the validity of the cause argument before proceeding.
+ */
+#ifdef NIOS2_HAS_EXTRA_EXCEPTION_INFO
+  /* Get exception cause & "badaddr" */
+  NIOS2_READ_EXCEPTION(cause);
+  20015c:	000531fa 	rdctl	r2,exception
+  cause = ( (cause & NIOS2_EXCEPTION_REG_CAUSE_MASK) >>
+              NIOS2_EXCEPTION_REG_CAUSE_OFST );
+
+  NIOS2_READ_BADADDR(badaddr);
+  200160:	000d333a 	rdctl	r6,badaddr
+#else
+  cause = NIOS2_EXCEPTION_CAUSE_NOT_PRESENT;
+  badaddr = 0;
+#endif /* NIOS2_HAS_EXTRA_EXCEPTION_INFO */
+
+  if(alt_instruction_exception_handler) {
+  200164:	d0e05d17 	ldw	r3,-32396(gp)
+  200168:	18000426 	beq	r3,zero,20017c <alt_instruction_exception_entry+0x20>
+ * check the validity of the cause argument before proceeding.
+ */
+#ifdef NIOS2_HAS_EXTRA_EXCEPTION_INFO
+  /* Get exception cause & "badaddr" */
+  NIOS2_READ_EXCEPTION(cause);
+  cause = ( (cause & NIOS2_EXCEPTION_REG_CAUSE_MASK) >>
+  20016c:	10801f0c 	andi	r2,r2,124
+     * Call handler. Its return value indicates whether the exception-causing
+     * instruction should be re-issued. The code that called us,
+     * alt_eceptions_entry.S, will look at this value and adjust the ea
+     * register as necessary
+     */
+    return alt_instruction_exception_handler(cause, exception_pc, badaddr);
+  200170:	200b883a 	mov	r5,r4
+  200174:	1008d0ba 	srli	r4,r2,2
+  200178:	1800683a 	jmp	r3
+   *    (a peripheral which negates its interrupt output before its
+   *    interrupt handler has been executed will cause spurious interrupts)
+   */
+  else {
+#ifdef NIOS2_HAS_DEBUG_STUB
+    NIOS2_BREAK();
+  20017c:	003da03a 	break	0
+#endif /* NIOS2_HAS_DEBUG_STUB */
+  }
+
+  /* We should not get here. Remove compiler warning. */
+  return NIOS2_EXCEPTION_RETURN_REISSUE_INST;
+}
+  200180:	0005883a 	mov	r2,zero
+  200184:	f800283a 	ret
+
+Disassembly of section .text:
+
+00200188 <_start>:
+
+    /* Assume the data cache size is always a power of two. */
+#if NIOS2_DCACHE_SIZE > 0x8000
+    movhi r2, %hi(NIOS2_DCACHE_SIZE)
+#else
+    movui r2, NIOS2_DCACHE_SIZE
+  200188:	00810014 	movui	r2,1024
+#endif
+
+0:
+    initd 0(r2)
+  20018c:	10000033 	initd	0(r2)
+#ifdef NIOS2_ECC_PRESENT
+    addi r2, r2, -4
+#else
+    addi r2, r2, -NIOS2_DCACHE_LINE_SIZE
+  200190:	10bff804 	addi	r2,r2,-32
+#endif
+    bgt r2, zero, 0b
+  200194:	00bffd16 	blt	zero,r2,20018c <__alt_data_end+0xfff0918c>
+
+    /*
+     * Now that the caches are initialized, set up the stack pointer and global pointer.
+     * The values provided by the linker are assumed to be correctly aligned.
+     */
+    movhi sp, %hi(__alt_stack_pointer)
+  200198:	06c00bf4 	movhi	sp,47
+    ori sp, sp, %lo(__alt_stack_pointer)
+  20019c:	dedc0014 	ori	sp,sp,28672
+    movhi gp, %hi(_gp)
+  2001a0:	06800834 	movhi	gp,32
+    ori gp, gp, %lo(_gp)
+  2001a4:	d6a5f114 	ori	gp,gp,38852
+ */
+#ifndef ALT_SIM_OPTIMIZE
+    /* Log that the BSS is about to be cleared. */
+    ALT_LOG_PUTS(alt_log_msg_bss)
+
+    movhi r2, %hi(__bss_start)
+  2001a8:	00800834 	movhi	r2,32
+    ori r2, r2, %lo(__bss_start)
+  2001ac:	10864514 	ori	r2,r2,6420
+
+    movhi r3, %hi(__bss_end)
+  2001b0:	00c00834 	movhi	r3,32
+    ori r3, r3, %lo(__bss_end)
+  2001b4:	18c68f14 	ori	r3,r3,6716
+
+    beq r2, r3, 1f
+  2001b8:	10c00326 	beq	r2,r3,2001c8 <_start+0x40>
+
+0:
+    stw zero, (r2)
+  2001bc:	10000015 	stw	zero,0(r2)
+    addi r2, r2, 4
+  2001c0:	10800104 	addi	r2,r2,4
+    bltu r2, r3, 0b
+  2001c4:	10fffd36 	bltu	r2,r3,2001bc <__alt_data_end+0xfff091bc>
+     * section aren't defined until alt_load() has been called).
+     */
+    mov   et, zero
+#endif
+
+    call alt_load
+  2001c8:	02010980 	call	201098 <alt_load>
+
+    /* Log that alt_main is about to be called. */
+    ALT_LOG_PUTS(alt_log_msg_alt_main)
+
+    /* Call the C entry point. It should never return. */
+    call alt_main
+  2001cc:	02011780 	call	201178 <alt_main>
+
+002001d0 <alt_after_alt_main>:
+
+    /* Wait in infinite loop in case alt_main does return. */
+alt_after_alt_main:
+    br alt_after_alt_main
+  2001d0:	003fff06 	br	2001d0 <__alt_data_end+0xfff091d0>
+
+002001d4 <read_accel_axis>:
+static void accel_isr(void* context) {
+    IOWR_ALTERA_AVALON_PIO_IRQ_MASK(ACCELIRQ_BASE, 0);
+    doubleTapFlag = 1;
+}
+
+static alt_16 read_accel_axis(alt_u8 command) {
+  2001d4:	defffa04 	addi	sp,sp,-24
+    /*
+     * Read two bytes from the ADXL345 axis register.
+     * rx[0] = low byte
+     * rx[1] = high byte
+     */
+    alt_avalon_spi_command(SPI_BASE, 1, 1, &command, 2, rx, 0);
+  2001d8:	d8800304 	addi	r2,sp,12
+static void accel_isr(void* context) {
+    IOWR_ALTERA_AVALON_PIO_IRQ_MASK(ACCELIRQ_BASE, 0);
+    doubleTapFlag = 1;
+}
+
+static alt_16 read_accel_axis(alt_u8 command) {
+  2001dc:	d9000405 	stb	r4,16(sp)
+    /*
+     * Read two bytes from the ADXL345 axis register.
+     * rx[0] = low byte
+     * rx[1] = high byte
+     */
+    alt_avalon_spi_command(SPI_BASE, 1, 1, &command, 2, rx, 0);
+  2001e0:	d8800115 	stw	r2,4(sp)
+  2001e4:	01800044 	movi	r6,1
+  2001e8:	00800084 	movi	r2,2
+  2001ec:	01010034 	movhi	r4,1024
+  2001f0:	d8000215 	stw	zero,8(sp)
+  2001f4:	d8800015 	stw	r2,0(sp)
+  2001f8:	d9c00404 	addi	r7,sp,16
+  2001fc:	300b883a 	mov	r5,r6
+  200200:	21140004 	addi	r4,r4,20480
+static void accel_isr(void* context) {
+    IOWR_ALTERA_AVALON_PIO_IRQ_MASK(ACCELIRQ_BASE, 0);
+    doubleTapFlag = 1;
+}
+
+static alt_16 read_accel_axis(alt_u8 command) {
+  200204:	dfc00515 	stw	ra,20(sp)
+    alt_u8 rx[2] = {0, 0};
+  200208:	d8000305 	stb	zero,12(sp)
+  20020c:	d8000345 	stb	zero,13(sp)
+    /*
+     * Read two bytes from the ADXL345 axis register.
+     * rx[0] = low byte
+     * rx[1] = high byte
+     */
+    alt_avalon_spi_command(SPI_BASE, 1, 1, &command, 2, rx, 0);
+  200210:	02013940 	call	201394 <alt_avalon_spi_command>
+
+    return (alt_16)((rx[1] << 8) | rx[0]);
+  200214:	d8800343 	ldbu	r2,13(sp)
+  200218:	d8c00303 	ldbu	r3,12(sp)
+  20021c:	1004923a 	slli	r2,r2,8
+}
+  200220:	10c4b03a 	or	r2,r2,r3
+  200224:	dfc00517 	ldw	ra,20(sp)
+  200228:	dec00604 	addi	sp,sp,24
+  20022c:	f800283a 	ret
+
+00200230 <accel_isr>:
+
+alt_u16 loopNum = 0;
+alt_u8 accelPrintDivider = 0;
+
+static void accel_isr(void* context) {
+    IOWR_ALTERA_AVALON_PIO_IRQ_MASK(ACCELIRQ_BASE, 0);
+  200230:	00810034 	movhi	r2,1024
+  200234:	10940a04 	addi	r2,r2,20520
+  200238:	10000035 	stwio	zero,0(r2)
+    doubleTapFlag = 1;
+  20023c:	00800044 	movi	r2,1
+  200240:	d0a05505 	stb	r2,-32428(gp)
+  200244:	f800283a 	ret
+
+00200248 <poll>:
+
+    return (alt_16)((rx[1] << 8) | rx[0]);
+}
+
+void poll() {
+    if (doubleTapFlag) {
+  200248:	d0a05503 	ldbu	r2,-32428(gp)
+    alt_avalon_spi_command(SPI_BASE, 1, 1, &command, 2, rx, 0);
+
+    return (alt_16)((rx[1] << 8) | rx[0]);
+}
+
+void poll() {
+  20024c:	defff804 	addi	sp,sp,-32
+  200250:	dfc00715 	stw	ra,28(sp)
+  200254:	dc800615 	stw	r18,24(sp)
+  200258:	dc400515 	stw	r17,20(sp)
+  20025c:	dc000415 	stw	r16,16(sp)
+    if (doubleTapFlag) {
+  200260:	10002026 	beq	r2,zero,2002e4 <poll+0x9c>
+        doubleTapFlag = 0;
+
+        alt_u8 tx = INT_SOURCE | 0x80;
+  200264:	00bfec04 	movi	r2,-80
+        alt_u8 rx = 0;
+
+        alt_avalon_spi_command(SPI_BASE, 1, 1, &tx, 1, &rx, 0);
+  200268:	04000044 	movi	r16,1
+
+void poll() {
+    if (doubleTapFlag) {
+        doubleTapFlag = 0;
+
+        alt_u8 tx = INT_SOURCE | 0x80;
+  20026c:	d8800345 	stb	r2,13(sp)
+        alt_u8 rx = 0;
+
+        alt_avalon_spi_command(SPI_BASE, 1, 1, &tx, 1, &rx, 0);
+  200270:	01010034 	movhi	r4,1024
+  200274:	d8800304 	addi	r2,sp,12
+  200278:	d9c00344 	addi	r7,sp,13
+  20027c:	800d883a 	mov	r6,r16
+  200280:	800b883a 	mov	r5,r16
+  200284:	d8000215 	stw	zero,8(sp)
+  200288:	d8800115 	stw	r2,4(sp)
+  20028c:	dc000015 	stw	r16,0(sp)
+  200290:	21140004 	addi	r4,r4,20480
+void poll() {
+    if (doubleTapFlag) {
+        doubleTapFlag = 0;
+
+        alt_u8 tx = INT_SOURCE | 0x80;
+        alt_u8 rx = 0;
+  200294:	d8000305 	stb	zero,12(sp)
+    return (alt_16)((rx[1] << 8) | rx[0]);
+}
+
+void poll() {
+    if (doubleTapFlag) {
+        doubleTapFlag = 0;
+  200298:	d0205505 	stb	zero,-32428(gp)
+
+        alt_u8 tx = INT_SOURCE | 0x80;
+        alt_u8 rx = 0;
+
+        alt_avalon_spi_command(SPI_BASE, 1, 1, &tx, 1, &rx, 0);
+  20029c:	02013940 	call	201394 <alt_avalon_spi_command>
+
+        alt_putstr("Double tapped\n");
+  2002a0:	01000834 	movhi	r4,32
+  2002a4:	21059904 	addi	r4,r4,5732
+  2002a8:	02011a40 	call	2011a4 <alt_putstr>
+
+        altera_avalon_mutex_lock(mutex, 1);
+  2002ac:	d1205717 	ldw	r4,-32420(gp)
+  2002b0:	800b883a 	mov	r5,r16
+  2002b4:	02012f00 	call	2012f0 <altera_avalon_mutex_lock>
+        *DOUBLE_TAP_FLAG = 1;
+  2002b8:	00a02034 	movhi	r2,32896
+  2002bc:	108004c4 	addi	r2,r2,19
+  2002c0:	14000005 	stb	r16,0(r2)
+        altera_avalon_mutex_unlock(mutex);
+  2002c4:	d1205717 	ldw	r4,-32420(gp)
+  2002c8:	020133c0 	call	20133c <altera_avalon_mutex_unlock>
+
+        IOWR_ALTERA_AVALON_PIO_EDGE_CAP(ACCELIRQ_BASE, 0x1);
+  2002cc:	00810034 	movhi	r2,1024
+  2002d0:	10940b04 	addi	r2,r2,20524
+  2002d4:	14000035 	stwio	r16,0(r2)
+        IOWR_ALTERA_AVALON_PIO_IRQ_MASK(ACCELIRQ_BASE, 1);
+  2002d8:	00810034 	movhi	r2,1024
+  2002dc:	10940a04 	addi	r2,r2,20520
+  2002e0:	14000035 	stwio	r16,0(r2)
+     *     if (loopNum == 0)
+     *
+     * That only updated when the 16-bit counter overflowed,
+     * which was too infrequent.
+     */
+    loopNum += 1;
+  2002e4:	d0a0548b 	ldhu	r2,-32430(gp)
+
+    if (loopNum >= 100) {
+  2002e8:	010018c4 	movi	r4,99
+     *     if (loopNum == 0)
+     *
+     * That only updated when the 16-bit counter overflowed,
+     * which was too infrequent.
+     */
+    loopNum += 1;
+  2002ec:	10800044 	addi	r2,r2,1
+
+    if (loopNum >= 100) {
+  2002f0:	10ffffcc 	andi	r3,r2,65535
+  2002f4:	20c00236 	bltu	r4,r3,200300 <poll+0xb8>
+     *     if (loopNum == 0)
+     *
+     * That only updated when the 16-bit counter overflowed,
+     * which was too infrequent.
+     */
+    loopNum += 1;
+  2002f8:	d0a0548d 	sth	r2,-32430(gp)
+  2002fc:	00002c06 	br	2003b0 <poll+0x168>
+
+    if (loopNum >= 100) {
+        loopNum = 0;
+
+        alt_16 xData = read_accel_axis(readX);
+  200300:	d1200083 	ldbu	r4,-32766(gp)
+     * which was too infrequent.
+     */
+    loopNum += 1;
+
+    if (loopNum >= 100) {
+        loopNum = 0;
+  200304:	d020548d 	sth	zero,-32430(gp)
+
+        alt_16 xData = read_accel_axis(readX);
+  200308:	02001d40 	call	2001d4 <read_accel_axis>
+        alt_16 yData = read_accel_axis(readY);
+  20030c:	d1200043 	ldbu	r4,-32767(gp)
+    loopNum += 1;
+
+    if (loopNum >= 100) {
+        loopNum = 0;
+
+        alt_16 xData = read_accel_axis(readX);
+  200310:	1021883a 	mov	r16,r2
+        alt_16 yData = read_accel_axis(readY);
+  200314:	02001d40 	call	2001d4 <read_accel_axis>
+        alt_16 zData = read_accel_axis(readZ);
+  200318:	d1200003 	ldbu	r4,-32768(gp)
+
+    if (loopNum >= 100) {
+        loopNum = 0;
+
+        alt_16 xData = read_accel_axis(readX);
+        alt_16 yData = read_accel_axis(readY);
+  20031c:	1023883a 	mov	r17,r2
+        alt_16 zData = read_accel_axis(readZ);
+  200320:	02001d40 	call	2001d4 <read_accel_axis>
+
+        altera_avalon_mutex_lock(mutex, 1);
+  200324:	d1205717 	ldw	r4,-32420(gp)
+  200328:	01400044 	movi	r5,1
+    if (loopNum >= 100) {
+        loopNum = 0;
+
+        alt_16 xData = read_accel_axis(readX);
+        alt_16 yData = read_accel_axis(readY);
+        alt_16 zData = read_accel_axis(readZ);
+  20032c:	1025883a 	mov	r18,r2
+
+        altera_avalon_mutex_lock(mutex, 1);
+  200330:	02012f00 	call	2012f0 <altera_avalon_mutex_lock>
+        *X_ACCEL = xData;
+  200334:	00a02034 	movhi	r2,32896
+  200338:	10800804 	addi	r2,r2,32
+  20033c:	1400000d 	sth	r16,0(r2)
+        *Y_ACCEL = yData;
+  200340:	00a02034 	movhi	r2,32896
+  200344:	10800884 	addi	r2,r2,34
+  200348:	1440000d 	sth	r17,0(r2)
+        *Z_ACCEL = zData;
+        altera_avalon_mutex_unlock(mutex);
+  20034c:	d1205717 	ldw	r4,-32420(gp)
+        alt_16 zData = read_accel_axis(readZ);
+
+        altera_avalon_mutex_lock(mutex, 1);
+        *X_ACCEL = xData;
+        *Y_ACCEL = yData;
+        *Z_ACCEL = zData;
+  200350:	00a02034 	movhi	r2,32896
+  200354:	10800904 	addi	r2,r2,36
+  200358:	1480000d 	sth	r18,0(r2)
+        altera_avalon_mutex_unlock(mutex);
+  20035c:	020133c0 	call	20133c <altera_avalon_mutex_unlock>
+
+        accelPrintDivider++;
+  200360:	d0e05403 	ldbu	r3,-32432(gp)
+
+        if (accelPrintDivider >= 10) {
+  200364:	01000244 	movi	r4,9
+        *X_ACCEL = xData;
+        *Y_ACCEL = yData;
+        *Z_ACCEL = zData;
+        altera_avalon_mutex_unlock(mutex);
+
+        accelPrintDivider++;
+  200368:	18c00044 	addi	r3,r3,1
+
+        if (accelPrintDivider >= 10) {
+  20036c:	18803fcc 	andi	r2,r3,255
+  200370:	20800236 	bltu	r4,r2,20037c <poll+0x134>
+        *X_ACCEL = xData;
+        *Y_ACCEL = yData;
+        *Z_ACCEL = zData;
+        altera_avalon_mutex_unlock(mutex);
+
+        accelPrintDivider++;
+  200374:	d0e05405 	stb	r3,-32432(gp)
+  200378:	00000d06 	br	2003b0 <poll+0x168>
+
+        if (accelPrintDivider >= 10) {
+            accelPrintDivider = 0;
+            printf("COMMS ACCEL: X=%d Y=%d Z=%d\n", xData, yData, zData);
+  20037c:	91ffffcc 	andi	r7,r18,65535
+  200380:	89bfffcc 	andi	r6,r17,65535
+  200384:	817fffcc 	andi	r5,r16,65535
+  200388:	39e0001c 	xori	r7,r7,32768
+  20038c:	31a0001c 	xori	r6,r6,32768
+  200390:	2960001c 	xori	r5,r5,32768
+  200394:	01000834 	movhi	r4,32
+  200398:	39e00004 	addi	r7,r7,-32768
+  20039c:	31a00004 	addi	r6,r6,-32768
+  2003a0:	29600004 	addi	r5,r5,-32768
+  2003a4:	21059d04 	addi	r4,r4,5748
+        altera_avalon_mutex_unlock(mutex);
+
+        accelPrintDivider++;
+
+        if (accelPrintDivider >= 10) {
+            accelPrintDivider = 0;
+  2003a8:	d0205405 	stb	zero,-32432(gp)
+            printf("COMMS ACCEL: X=%d Y=%d Z=%d\n", xData, yData, zData);
+  2003ac:	02006cc0 	call	2006cc <printf>
+        }
+    }
+}
+  2003b0:	dfc00717 	ldw	ra,28(sp)
+  2003b4:	dc800617 	ldw	r18,24(sp)
+  2003b8:	dc400517 	ldw	r17,20(sp)
+  2003bc:	dc000417 	ldw	r16,16(sp)
+  2003c0:	dec00804 	addi	sp,sp,32
+  2003c4:	f800283a 	ret
+
+002003c8 <main>:
+
+int main() {
+    mutex = altera_avalon_mutex_open(MUTEX_NAME);
+  2003c8:	01000834 	movhi	r4,32
+            printf("COMMS ACCEL: X=%d Y=%d Z=%d\n", xData, yData, zData);
+        }
+    }
+}
+
+int main() {
+  2003cc:	defff104 	addi	sp,sp,-60
+    mutex = altera_avalon_mutex_open(MUTEX_NAME);
+  2003d0:	2105a504 	addi	r4,r4,5780
+            printf("COMMS ACCEL: X=%d Y=%d Z=%d\n", xData, yData, zData);
+        }
+    }
+}
+
+int main() {
+  2003d4:	dfc00e15 	stw	ra,56(sp)
+  2003d8:	dcc00815 	stw	r19,32(sp)
+  2003dc:	dc800715 	stw	r18,28(sp)
+  2003e0:	dc400615 	stw	r17,24(sp)
+  2003e4:	df000d15 	stw	fp,52(sp)
+  2003e8:	ddc00c15 	stw	r23,48(sp)
+  2003ec:	dd800b15 	stw	r22,44(sp)
+  2003f0:	dd400a15 	stw	r21,40(sp)
+  2003f4:	dd000915 	stw	r20,36(sp)
+  2003f8:	dc000515 	stw	r16,20(sp)
+    mutex = altera_avalon_mutex_open(MUTEX_NAME);
+  2003fc:	02012a00 	call	2012a0 <altera_avalon_mutex_open>
+
+    altera_avalon_mutex_lock(mutex, 1);
+  200400:	1009883a 	mov	r4,r2
+  200404:	01400044 	movi	r5,1
+        }
+    }
+}
+
+int main() {
+    mutex = altera_avalon_mutex_open(MUTEX_NAME);
+  200408:	d0a05715 	stw	r2,-32420(gp)
+
+    altera_avalon_mutex_lock(mutex, 1);
+  20040c:	02012f00 	call	2012f0 <altera_avalon_mutex_lock>
+    *FLAG_RAW_READY = 0;
+  200410:	00a02034 	movhi	r2,32896
+  200414:	10000005 	stb	zero,0(r2)
+    *FLAG_SORT_READY = 0;
+  200418:	10800044 	addi	r2,r2,1
+  20041c:	10000005 	stb	zero,0(r2)
+    *DOUBLE_TAP_FLAG = 0;
+  200420:	00a02034 	movhi	r2,32896
+  200424:	108004c4 	addi	r2,r2,19
+  200428:	10000005 	stb	zero,0(r2)
+    *X_ACCEL = 0;
+  20042c:	00a02034 	movhi	r2,32896
+  200430:	10800804 	addi	r2,r2,32
+  200434:	1000000d 	sth	zero,0(r2)
+    *Y_ACCEL = 0;
+  200438:	00a02034 	movhi	r2,32896
+  20043c:	10800884 	addi	r2,r2,34
+  200440:	1000000d 	sth	zero,0(r2)
+    *Z_ACCEL = 0;
+    altera_avalon_mutex_unlock(mutex);
+  200444:	d1205717 	ldw	r4,-32420(gp)
+    *FLAG_RAW_READY = 0;
+    *FLAG_SORT_READY = 0;
+    *DOUBLE_TAP_FLAG = 0;
+    *X_ACCEL = 0;
+    *Y_ACCEL = 0;
+    *Z_ACCEL = 0;
+  200448:	00a02034 	movhi	r2,32896
+  20044c:	10800904 	addi	r2,r2,36
+  200450:	1000000d 	sth	zero,0(r2)
+
+    /*
+     * Configure accelerometer.
+     */
+    for (int i = 0; i < CONFIG_LENGTH; i += 2) {
+        alt_avalon_spi_command(SPI_BASE, 1, 2, &gyro_config[i], 0, &gyro_data_out, 0);
+  200454:	04800834 	movhi	r18,32
+    *FLAG_SORT_READY = 0;
+    *DOUBLE_TAP_FLAG = 0;
+    *X_ACCEL = 0;
+    *Y_ACCEL = 0;
+    *Z_ACCEL = 0;
+    altera_avalon_mutex_unlock(mutex);
+  200458:	020133c0 	call	20133c <altera_avalon_mutex_unlock>
+    alt_u8 bufferToFill = 0;
+
+    /*
+     * Configure accelerometer.
+     */
+    for (int i = 0; i < CONFIG_LENGTH; i += 2) {
+  20045c:	0023883a 	mov	r17,zero
+        alt_avalon_spi_command(SPI_BASE, 1, 2, &gyro_config[i], 0, &gyro_data_out, 0);
+  200460:	9485ad04 	addi	r18,r18,5812
+  200464:	d4e05604 	addi	r19,gp,-32424
+  200468:	04000044 	movi	r16,1
+  20046c:	01010034 	movhi	r4,1024
+  200470:	944f883a 	add	r7,r18,r17
+  200474:	d8000215 	stw	zero,8(sp)
+  200478:	dcc00115 	stw	r19,4(sp)
+  20047c:	d8000015 	stw	zero,0(sp)
+  200480:	01800084 	movi	r6,2
+  200484:	800b883a 	mov	r5,r16
+  200488:	21140004 	addi	r4,r4,20480
+  20048c:	02013940 	call	201394 <alt_avalon_spi_command>
+    alt_u8 bufferToFill = 0;
+
+    /*
+     * Configure accelerometer.
+     */
+    for (int i = 0; i < CONFIG_LENGTH; i += 2) {
+  200490:	8c400084 	addi	r17,r17,2
+  200494:	00800804 	movi	r2,32
+  200498:	88bff31e 	bne	r17,r2,200468 <__alt_data_end+0xfff09468>
+        alt_avalon_spi_command(SPI_BASE, 1, 2, &gyro_config[i], 0, &gyro_data_out, 0);
+    }
+
+    IOWR_ALTERA_AVALON_PIO_EDGE_CAP(ACCELIRQ_BASE, 0);
+  20049c:	00810034 	movhi	r2,1024
+  2004a0:	10940b04 	addi	r2,r2,20524
+  2004a4:	10000035 	stwio	zero,0(r2)
+    IOWR_ALTERA_AVALON_PIO_IRQ_MASK(ACCELIRQ_BASE, 1);
+  2004a8:	00810034 	movhi	r2,1024
+  2004ac:	10940a04 	addi	r2,r2,20520
+  2004b0:	14000035 	stwio	r16,0(r2)
+
+    alt_u8 tx = INT_SOURCE | 0x80;
+  2004b4:	00bfec04 	movi	r2,-80
+  2004b8:	d8800385 	stb	r2,14(sp)
+    alt_u8 rx = 0;
+
+    alt_avalon_spi_command(SPI_BASE, 1, 1, &tx, 1, &rx, 0);
+  2004bc:	01010034 	movhi	r4,1024
+  2004c0:	d8800344 	addi	r2,sp,13
+  2004c4:	800d883a 	mov	r6,r16
+  2004c8:	800b883a 	mov	r5,r16
+  2004cc:	dc000015 	stw	r16,0(sp)
+  2004d0:	d9c00384 	addi	r7,sp,14
+  2004d4:	21140004 	addi	r4,r4,20480
+  2004d8:	d8000215 	stw	zero,8(sp)
+  2004dc:	d8800115 	stw	r2,4(sp)
+
+    IOWR_ALTERA_AVALON_PIO_EDGE_CAP(ACCELIRQ_BASE, 0);
+    IOWR_ALTERA_AVALON_PIO_IRQ_MASK(ACCELIRQ_BASE, 1);
+
+    alt_u8 tx = INT_SOURCE | 0x80;
+    alt_u8 rx = 0;
+  2004e0:	d8000345 	stb	zero,13(sp)
+
+    alt_avalon_spi_command(SPI_BASE, 1, 1, &tx, 1, &rx, 0);
+  2004e4:	02013940 	call	201394 <alt_avalon_spi_command>
+
+    alt_ic_isr_register(
+  2004e8:	01800834 	movhi	r6,32
+  2004ec:	d8000015 	stw	zero,0(sp)
+  2004f0:	000f883a 	mov	r7,zero
+  2004f4:	31808c04 	addi	r6,r6,560
+  2004f8:	01400084 	movi	r5,2
+  2004fc:	0009883a 	mov	r4,zero
+
+        alt_u8 currentSettings;
+        int currentRawSize;
+
+        altera_avalon_mutex_lock(mutex, 1);
+        alt_u8 isSmall = *SMALLIMGFLAG;
+  200500:	05202034 	movhi	r20,32896
+        int ready = 1;
+
+        alt_u8 currentSettings;
+        int currentRawSize;
+
+        altera_avalon_mutex_lock(mutex, 1);
+  200504:	8023883a 	mov	r17,r16
+    alt_u8 tx = INT_SOURCE | 0x80;
+    alt_u8 rx = 0;
+
+    alt_avalon_spi_command(SPI_BASE, 1, 1, &tx, 1, &rx, 0);
+
+    alt_ic_isr_register(
+  200508:	0200fa40 	call	200fa4 <alt_ic_isr_register>
+    *X_ACCEL = 0;
+    *Y_ACCEL = 0;
+    *Z_ACCEL = 0;
+    altera_avalon_mutex_unlock(mutex);
+
+    alt_u8 bufferToFill = 0;
+  20050c:	0027883a 	mov	r19,zero
+
+        alt_u8 currentSettings;
+        int currentRawSize;
+
+        altera_avalon_mutex_lock(mutex, 1);
+        alt_u8 isSmall = *SMALLIMGFLAG;
+  200510:	a5000604 	addi	r20,r20,24
+        }
+        else {
+            // Wait until the second buffer has been emptied.
+            while (ready) {
+                altera_avalon_mutex_lock(mutex, 1);
+                ready = *FLAG_RAW_READY & 0b10;
+  200514:	04202034 	movhi	r16,32896
+        int ready = 1;
+
+        alt_u8 currentSettings;
+        int currentRawSize;
+
+        altera_avalon_mutex_lock(mutex, 1);
+  200518:	d1205717 	ldw	r4,-32420(gp)
+  20051c:	01400044 	movi	r5,1
+  200520:	02012f00 	call	2012f0 <altera_avalon_mutex_lock>
+        alt_u8 isSmall = *SMALLIMGFLAG;
+  200524:	a4800003 	ldbu	r18,0(r20)
+        altera_avalon_mutex_unlock(mutex);
+  200528:	d1205717 	ldw	r4,-32420(gp)
+
+        if (isSmall) {
+  20052c:	94803fcc 	andi	r18,r18,255
+        alt_u8 currentSettings;
+        int currentRawSize;
+
+        altera_avalon_mutex_lock(mutex, 1);
+        alt_u8 isSmall = *SMALLIMGFLAG;
+        altera_avalon_mutex_unlock(mutex);
+  200530:	020133c0 	call	20133c <altera_avalon_mutex_unlock>
+
+        if (isSmall) {
+  200534:	90000426 	beq	r18,zero,200548 <main+0x180>
+            currentSettings = 0b11111;
+  200538:	008007c4 	movi	r2,31
+  20053c:	d8800305 	stb	r2,12(sp)
+            currentRawSize = (160 * 120 * 3 / 2);
+  200540:	05dc2004 	movi	r23,28800
+  200544:	00000406 	br	200558 <main+0x190>
+        }
+        else {
+            currentSettings = 0b11101;
+  200548:	00800744 	movi	r2,29
+            currentRawSize = (320 * 240 * 3 / 2);
+  20054c:	05c000b4 	movhi	r23,2
+        if (isSmall) {
+            currentSettings = 0b11111;
+            currentRawSize = (160 * 120 * 3 / 2);
+        }
+        else {
+            currentSettings = 0b11101;
+  200550:	d8800305 	stb	r2,12(sp)
+            currentRawSize = (320 * 240 * 3 / 2);
+  200554:	bdf08004 	addi	r23,r23,-15872
+        }
+
+        if (bufferToFill == 0) {
+  200558:	9d803fcc 	andi	r22,r19,255
+  20055c:	b0000b1e 	bne	r22,zero,20058c <main+0x1c4>
+            // Wait until the first buffer has been emptied.
+            while (ready) {
+                altera_avalon_mutex_lock(mutex, 1);
+  200560:	d1205717 	ldw	r4,-32420(gp)
+  200564:	01400044 	movi	r5,1
+  200568:	02012f00 	call	2012f0 <altera_avalon_mutex_lock>
+                ready = *FLAG_RAW_READY & 0b01;
+  20056c:	85400003 	ldbu	r21,0(r16)
+                altera_avalon_mutex_unlock(mutex);
+  200570:	d1205717 	ldw	r4,-32420(gp)
+            currentRawSize = (320 * 240 * 3 / 2);
+        }
+
+        if (bufferToFill == 0) {
+            // Wait until the first buffer has been emptied.
+            while (ready) {
+  200574:	ad40004c 	andi	r21,r21,1
+                altera_avalon_mutex_lock(mutex, 1);
+                ready = *FLAG_RAW_READY & 0b01;
+                altera_avalon_mutex_unlock(mutex);
+  200578:	020133c0 	call	20133c <altera_avalon_mutex_unlock>
+
+                poll();
+  20057c:	02002480 	call	200248 <poll>
+            currentRawSize = (320 * 240 * 3 / 2);
+        }
+
+        if (bufferToFill == 0) {
+            // Wait until the first buffer has been emptied.
+            while (ready) {
+  200580:	a83ff71e 	bne	r21,zero,200560 <__alt_data_end+0xfff09560>
+                altera_avalon_mutex_unlock(mutex);
+
+                poll();
+            }
+
+            buff = RAW_BUF_BASE;
+  200584:	05601034 	movhi	r21,32832
+  200588:	00000a06 	br	2005b4 <main+0x1ec>
+        }
+        else {
+            // Wait until the second buffer has been emptied.
+            while (ready) {
+                altera_avalon_mutex_lock(mutex, 1);
+  20058c:	d1205717 	ldw	r4,-32420(gp)
+  200590:	01400044 	movi	r5,1
+  200594:	02012f00 	call	2012f0 <altera_avalon_mutex_lock>
+                ready = *FLAG_RAW_READY & 0b10;
+  200598:	85400003 	ldbu	r21,0(r16)
+                altera_avalon_mutex_unlock(mutex);
+  20059c:	d1205717 	ldw	r4,-32420(gp)
+
+            buff = RAW_BUF_BASE;
+        }
+        else {
+            // Wait until the second buffer has been emptied.
+            while (ready) {
+  2005a0:	ad40008c 	andi	r21,r21,2
+                altera_avalon_mutex_lock(mutex, 1);
+                ready = *FLAG_RAW_READY & 0b10;
+                altera_avalon_mutex_unlock(mutex);
+  2005a4:	020133c0 	call	20133c <altera_avalon_mutex_unlock>
+
+                poll();
+  2005a8:	02002480 	call	200248 <poll>
+
+            buff = RAW_BUF_BASE;
+        }
+        else {
+            // Wait until the second buffer has been emptied.
+            while (ready) {
+  2005ac:	a83ff71e 	bne	r21,zero,20058c <__alt_data_end+0xfff0958c>
+                altera_avalon_mutex_unlock(mutex);
+
+                poll();
+            }
+
+            buff = RAW_BUF_BASE_2;
+  2005b0:	05601434 	movhi	r21,32848
+        }
+
+        while (IORD(CAMREADY_BASE, 0) != 1) {
+  2005b4:	00c10034 	movhi	r3,1024
+  2005b8:	18d41004 	addi	r3,r3,20544
+  2005bc:	18800037 	ldwio	r2,0(r3)
+  2005c0:	07010034 	movhi	fp,1024
+  2005c4:	e7141004 	addi	fp,fp,20544
+  2005c8:	14400426 	beq	r2,r17,2005dc <main+0x214>
+            poll();
+  2005cc:	d8c00415 	stw	r3,16(sp)
+  2005d0:	02002480 	call	200248 <poll>
+  2005d4:	d8c00417 	ldw	r3,16(sp)
+  2005d8:	003ff806 	br	2005bc <__alt_data_end+0xfff095bc>
+         * Read the frame.
+         *
+         * Camera is slave 0.
+         * Accelerometer is slave 1.
+         */
+        alt_avalon_spi_command(
+  2005dc:	01010034 	movhi	r4,1024
+  2005e0:	d8000215 	stw	zero,8(sp)
+  2005e4:	dd400115 	stw	r21,4(sp)
+  2005e8:	ddc00015 	stw	r23,0(sp)
+  2005ec:	d9c00304 	addi	r7,sp,12
+  2005f0:	880d883a 	mov	r6,r17
+  2005f4:	000b883a 	mov	r5,zero
+  2005f8:	21140004 	addi	r4,r4,20480
+  2005fc:	02013940 	call	201394 <alt_avalon_spi_command>
+            currentRawSize,
+            (alt_u8*)buff,
+            0
+        );
+
+        while (IORD(CAMREADY_BASE, 0) != 0) {
+  200600:	e0800037 	ldwio	r2,0(fp)
+  200604:	10000226 	beq	r2,zero,200610 <main+0x248>
+            poll();
+  200608:	02002480 	call	200248 <poll>
+  20060c:	003ffc06 	br	200600 <__alt_data_end+0xfff09600>
+        }
+
+        alt_putstr("Raw frame stored\n");
+  200610:	01000834 	movhi	r4,32
+  200614:	2105a804 	addi	r4,r4,5792
+  200618:	02011a40 	call	2011a4 <alt_putstr>
+
+        // Tell master data is ready to be processed.
+        altera_avalon_mutex_lock(mutex, 1);
+  20061c:	d1205717 	ldw	r4,-32420(gp)
+  200620:	01400044 	movi	r5,1
+  200624:	02012f00 	call	2012f0 <altera_avalon_mutex_lock>
+
+        if (bufferToFill == 0) {
+            *FLAG_RAW_READY = (*FLAG_RAW_READY & ~0b01) | 0b01;
+  200628:	80800003 	ldbu	r2,0(r16)
+        alt_putstr("Raw frame stored\n");
+
+        // Tell master data is ready to be processed.
+        altera_avalon_mutex_lock(mutex, 1);
+
+        if (bufferToFill == 0) {
+  20062c:	b000091e 	bne	r22,zero,200654 <main+0x28c>
+            *FLAG_RAW_READY = (*FLAG_RAW_READY & ~0b01) | 0b01;
+  200630:	10800054 	ori	r2,r2,1
+  200634:	80800005 	stb	r2,0(r16)
+
+            if (isSmall) {
+  200638:	90000326 	beq	r18,zero,200648 <main+0x280>
+                *FLAG_RAW_READY |= 0b0100; // Bit 2 means buffer 0 is small.
+  20063c:	80800003 	ldbu	r2,0(r16)
+  200640:	10800114 	ori	r2,r2,4
+  200644:	00000c06 	br	200678 <main+0x2b0>
+            }
+            else {
+                *FLAG_RAW_READY &= ~0b0100;
+  200648:	80c00003 	ldbu	r3,0(r16)
+  20064c:	00bffec4 	movi	r2,-5
+  200650:	00000806 	br	200674 <main+0x2ac>
+            }
+        }
+        else {
+            *FLAG_RAW_READY = (*FLAG_RAW_READY & ~0b10) | 0b10;
+  200654:	10800094 	ori	r2,r2,2
+  200658:	80800005 	stb	r2,0(r16)
+
+            if (isSmall) {
+  20065c:	90000326 	beq	r18,zero,20066c <main+0x2a4>
+                *FLAG_RAW_READY |= 0b1000; // Bit 3 means buffer 1 is small.
+  200660:	80800003 	ldbu	r2,0(r16)
+  200664:	10800214 	ori	r2,r2,8
+  200668:	00000306 	br	200678 <main+0x2b0>
+            }
+            else {
+                *FLAG_RAW_READY &= ~0b1000;
+  20066c:	80c00003 	ldbu	r3,0(r16)
+  200670:	00bffdc4 	movi	r2,-9
+  200674:	1884703a 	and	r2,r3,r2
+  200678:	80800005 	stb	r2,0(r16)
+            }
+        }
+
+        altera_avalon_mutex_unlock(mutex);
+  20067c:	d1205717 	ldw	r4,-32420(gp)
+  200680:	9cc0005c 	xori	r19,r19,1
+  200684:	020133c0 	call	20133c <altera_avalon_mutex_unlock>
+
+        bufferToFill = !bufferToFill;
+
+        poll();
+  200688:	02002480 	call	200248 <poll>
+    }
+  20068c:	003fa206 	br	200518 <__alt_data_end+0xfff09518>
+
+00200690 <_printf_r>:
+  200690:	defffd04 	addi	sp,sp,-12
+  200694:	dfc00015 	stw	ra,0(sp)
+  200698:	d9800115 	stw	r6,4(sp)
+  20069c:	d9c00215 	stw	r7,8(sp)
+  2006a0:	20c00217 	ldw	r3,8(r4)
+  2006a4:	01800834 	movhi	r6,32
+  2006a8:	31833104 	addi	r6,r6,3268
+  2006ac:	19800115 	stw	r6,4(r3)
+  2006b0:	280d883a 	mov	r6,r5
+  2006b4:	21400217 	ldw	r5,8(r4)
+  2006b8:	d9c00104 	addi	r7,sp,4
+  2006bc:	02007840 	call	200784 <___vfprintf_internal_r>
+  2006c0:	dfc00017 	ldw	ra,0(sp)
+  2006c4:	dec00304 	addi	sp,sp,12
+  2006c8:	f800283a 	ret
+
+002006cc <printf>:
+  2006cc:	defffc04 	addi	sp,sp,-16
+  2006d0:	dfc00015 	stw	ra,0(sp)
+  2006d4:	d9400115 	stw	r5,4(sp)
+  2006d8:	d9800215 	stw	r6,8(sp)
+  2006dc:	d9c00315 	stw	r7,12(sp)
+  2006e0:	00800834 	movhi	r2,32
+  2006e4:	1085f304 	addi	r2,r2,6092
+  2006e8:	10800017 	ldw	r2,0(r2)
+  2006ec:	01400834 	movhi	r5,32
+  2006f0:	29433104 	addi	r5,r5,3268
+  2006f4:	10c00217 	ldw	r3,8(r2)
+  2006f8:	d9800104 	addi	r6,sp,4
+  2006fc:	19400115 	stw	r5,4(r3)
+  200700:	200b883a 	mov	r5,r4
+  200704:	11000217 	ldw	r4,8(r2)
+  200708:	0200ca80 	call	200ca8 <__vfprintf_internal>
+  20070c:	dfc00017 	ldw	ra,0(sp)
+  200710:	dec00404 	addi	sp,sp,16
+  200714:	f800283a 	ret
+
+00200718 <print_repeat>:
+  200718:	defffb04 	addi	sp,sp,-20
+  20071c:	dc800315 	stw	r18,12(sp)
+  200720:	dc400215 	stw	r17,8(sp)
+  200724:	dc000115 	stw	r16,4(sp)
+  200728:	dfc00415 	stw	ra,16(sp)
+  20072c:	2025883a 	mov	r18,r4
+  200730:	2823883a 	mov	r17,r5
+  200734:	d9800005 	stb	r6,0(sp)
+  200738:	3821883a 	mov	r16,r7
+  20073c:	04000a0e 	bge	zero,r16,200768 <print_repeat+0x50>
+  200740:	88800117 	ldw	r2,4(r17)
+  200744:	01c00044 	movi	r7,1
+  200748:	d80d883a 	mov	r6,sp
+  20074c:	880b883a 	mov	r5,r17
+  200750:	9009883a 	mov	r4,r18
+  200754:	103ee83a 	callr	r2
+  200758:	843fffc4 	addi	r16,r16,-1
+  20075c:	103ff726 	beq	r2,zero,20073c <__alt_data_end+0xfff0973c>
+  200760:	00bfffc4 	movi	r2,-1
+  200764:	00000106 	br	20076c <print_repeat+0x54>
+  200768:	0005883a 	mov	r2,zero
+  20076c:	dfc00417 	ldw	ra,16(sp)
+  200770:	dc800317 	ldw	r18,12(sp)
+  200774:	dc400217 	ldw	r17,8(sp)
+  200778:	dc000117 	ldw	r16,4(sp)
+  20077c:	dec00504 	addi	sp,sp,20
+  200780:	f800283a 	ret
+
+00200784 <___vfprintf_internal_r>:
+  200784:	deffe504 	addi	sp,sp,-108
+  200788:	d8c00804 	addi	r3,sp,32
+  20078c:	df001915 	stw	fp,100(sp)
+  200790:	ddc01815 	stw	r23,96(sp)
+  200794:	dd801715 	stw	r22,92(sp)
+  200798:	dd401615 	stw	r21,88(sp)
+  20079c:	dd001515 	stw	r20,84(sp)
+  2007a0:	dcc01415 	stw	r19,80(sp)
+  2007a4:	dc801315 	stw	r18,76(sp)
+  2007a8:	dc401215 	stw	r17,72(sp)
+  2007ac:	dc001115 	stw	r16,68(sp)
+  2007b0:	dfc01a15 	stw	ra,104(sp)
+  2007b4:	2027883a 	mov	r19,r4
+  2007b8:	2839883a 	mov	fp,r5
+  2007bc:	382d883a 	mov	r22,r7
+  2007c0:	d9800f15 	stw	r6,60(sp)
+  2007c4:	0021883a 	mov	r16,zero
+  2007c8:	d8000e15 	stw	zero,56(sp)
+  2007cc:	002f883a 	mov	r23,zero
+  2007d0:	002b883a 	mov	r21,zero
+  2007d4:	0025883a 	mov	r18,zero
+  2007d8:	0023883a 	mov	r17,zero
+  2007dc:	d8000c15 	stw	zero,48(sp)
+  2007e0:	d8000b15 	stw	zero,44(sp)
+  2007e4:	0029883a 	mov	r20,zero
+  2007e8:	d8c00915 	stw	r3,36(sp)
+  2007ec:	d8c00f17 	ldw	r3,60(sp)
+  2007f0:	19000003 	ldbu	r4,0(r3)
+  2007f4:	20803fcc 	andi	r2,r4,255
+  2007f8:	1080201c 	xori	r2,r2,128
+  2007fc:	10bfe004 	addi	r2,r2,-128
+  200800:	10011c26 	beq	r2,zero,200c74 <___vfprintf_internal_r+0x4f0>
+  200804:	00c00044 	movi	r3,1
+  200808:	a0c01426 	beq	r20,r3,20085c <___vfprintf_internal_r+0xd8>
+  20080c:	1d000216 	blt	r3,r20,200818 <___vfprintf_internal_r+0x94>
+  200810:	a0000626 	beq	r20,zero,20082c <___vfprintf_internal_r+0xa8>
+  200814:	00011306 	br	200c64 <___vfprintf_internal_r+0x4e0>
+  200818:	01400084 	movi	r5,2
+  20081c:	a1401d26 	beq	r20,r5,200894 <___vfprintf_internal_r+0x110>
+  200820:	014000c4 	movi	r5,3
+  200824:	a1402926 	beq	r20,r5,2008cc <___vfprintf_internal_r+0x148>
+  200828:	00010e06 	br	200c64 <___vfprintf_internal_r+0x4e0>
+  20082c:	01400944 	movi	r5,37
+  200830:	1140fb26 	beq	r2,r5,200c20 <___vfprintf_internal_r+0x49c>
+  200834:	e0800117 	ldw	r2,4(fp)
+  200838:	d9000005 	stb	r4,0(sp)
+  20083c:	01c00044 	movi	r7,1
+  200840:	d80d883a 	mov	r6,sp
+  200844:	e00b883a 	mov	r5,fp
+  200848:	9809883a 	mov	r4,r19
+  20084c:	103ee83a 	callr	r2
+  200850:	1000d61e 	bne	r2,zero,200bac <___vfprintf_internal_r+0x428>
+  200854:	84000044 	addi	r16,r16,1
+  200858:	00010206 	br	200c64 <___vfprintf_internal_r+0x4e0>
+  20085c:	01400c04 	movi	r5,48
+  200860:	1140f826 	beq	r2,r5,200c44 <___vfprintf_internal_r+0x4c0>
+  200864:	01400944 	movi	r5,37
+  200868:	11400a1e 	bne	r2,r5,200894 <___vfprintf_internal_r+0x110>
+  20086c:	d8800005 	stb	r2,0(sp)
+  200870:	e0800117 	ldw	r2,4(fp)
+  200874:	a00f883a 	mov	r7,r20
+  200878:	d80d883a 	mov	r6,sp
+  20087c:	e00b883a 	mov	r5,fp
+  200880:	9809883a 	mov	r4,r19
+  200884:	103ee83a 	callr	r2
+  200888:	1000c81e 	bne	r2,zero,200bac <___vfprintf_internal_r+0x428>
+  20088c:	84000044 	addi	r16,r16,1
+  200890:	0000f306 	br	200c60 <___vfprintf_internal_r+0x4dc>
+  200894:	217ff404 	addi	r5,r4,-48
+  200898:	29403fcc 	andi	r5,r5,255
+  20089c:	00c00244 	movi	r3,9
+  2008a0:	19400736 	bltu	r3,r5,2008c0 <___vfprintf_internal_r+0x13c>
+  2008a4:	00bfffc4 	movi	r2,-1
+  2008a8:	88800226 	beq	r17,r2,2008b4 <___vfprintf_internal_r+0x130>
+  2008ac:	8c4002a4 	muli	r17,r17,10
+  2008b0:	00000106 	br	2008b8 <___vfprintf_internal_r+0x134>
+  2008b4:	0023883a 	mov	r17,zero
+  2008b8:	2c63883a 	add	r17,r5,r17
+  2008bc:	0000e206 	br	200c48 <___vfprintf_internal_r+0x4c4>
+  2008c0:	01400b84 	movi	r5,46
+  2008c4:	1140e426 	beq	r2,r5,200c58 <___vfprintf_internal_r+0x4d4>
+  2008c8:	05000084 	movi	r20,2
+  2008cc:	213ff404 	addi	r4,r4,-48
+  2008d0:	21003fcc 	andi	r4,r4,255
+  2008d4:	00c00244 	movi	r3,9
+  2008d8:	19000736 	bltu	r3,r4,2008f8 <___vfprintf_internal_r+0x174>
+  2008dc:	00bfffc4 	movi	r2,-1
+  2008e0:	90800226 	beq	r18,r2,2008ec <___vfprintf_internal_r+0x168>
+  2008e4:	948002a4 	muli	r18,r18,10
+  2008e8:	00000106 	br	2008f0 <___vfprintf_internal_r+0x16c>
+  2008ec:	0025883a 	mov	r18,zero
+  2008f0:	24a5883a 	add	r18,r4,r18
+  2008f4:	0000db06 	br	200c64 <___vfprintf_internal_r+0x4e0>
+  2008f8:	00c01b04 	movi	r3,108
+  2008fc:	10c0d426 	beq	r2,r3,200c50 <___vfprintf_internal_r+0x4cc>
+  200900:	013fffc4 	movi	r4,-1
+  200904:	91000226 	beq	r18,r4,200910 <___vfprintf_internal_r+0x18c>
+  200908:	d8000b15 	stw	zero,44(sp)
+  20090c:	00000106 	br	200914 <___vfprintf_internal_r+0x190>
+  200910:	04800044 	movi	r18,1
+  200914:	01001a44 	movi	r4,105
+  200918:	11001626 	beq	r2,r4,200974 <___vfprintf_internal_r+0x1f0>
+  20091c:	20800916 	blt	r4,r2,200944 <___vfprintf_internal_r+0x1c0>
+  200920:	010018c4 	movi	r4,99
+  200924:	11008a26 	beq	r2,r4,200b50 <___vfprintf_internal_r+0x3cc>
+  200928:	01001904 	movi	r4,100
+  20092c:	11001126 	beq	r2,r4,200974 <___vfprintf_internal_r+0x1f0>
+  200930:	01001604 	movi	r4,88
+  200934:	1100ca1e 	bne	r2,r4,200c60 <___vfprintf_internal_r+0x4dc>
+  200938:	00c00044 	movi	r3,1
+  20093c:	d8c00e15 	stw	r3,56(sp)
+  200940:	00001406 	br	200994 <___vfprintf_internal_r+0x210>
+  200944:	01001cc4 	movi	r4,115
+  200948:	11009a26 	beq	r2,r4,200bb4 <___vfprintf_internal_r+0x430>
+  20094c:	20800416 	blt	r4,r2,200960 <___vfprintf_internal_r+0x1dc>
+  200950:	01001bc4 	movi	r4,111
+  200954:	1100c21e 	bne	r2,r4,200c60 <___vfprintf_internal_r+0x4dc>
+  200958:	05400204 	movi	r21,8
+  20095c:	00000e06 	br	200998 <___vfprintf_internal_r+0x214>
+  200960:	01001d44 	movi	r4,117
+  200964:	11000c26 	beq	r2,r4,200998 <___vfprintf_internal_r+0x214>
+  200968:	01001e04 	movi	r4,120
+  20096c:	11000926 	beq	r2,r4,200994 <___vfprintf_internal_r+0x210>
+  200970:	0000bb06 	br	200c60 <___vfprintf_internal_r+0x4dc>
+  200974:	b5000104 	addi	r20,r22,4
+  200978:	b8000726 	beq	r23,zero,200998 <___vfprintf_internal_r+0x214>
+  20097c:	dd000d15 	stw	r20,52(sp)
+  200980:	b5800017 	ldw	r22,0(r22)
+  200984:	b000080e 	bge	r22,zero,2009a8 <___vfprintf_internal_r+0x224>
+  200988:	05adc83a 	sub	r22,zero,r22
+  20098c:	02800044 	movi	r10,1
+  200990:	00000606 	br	2009ac <___vfprintf_internal_r+0x228>
+  200994:	05400404 	movi	r21,16
+  200998:	b0c00104 	addi	r3,r22,4
+  20099c:	d8c00d15 	stw	r3,52(sp)
+  2009a0:	b5800017 	ldw	r22,0(r22)
+  2009a4:	002f883a 	mov	r23,zero
+  2009a8:	0015883a 	mov	r10,zero
+  2009ac:	d829883a 	mov	r20,sp
+  2009b0:	b0001426 	beq	r22,zero,200a04 <___vfprintf_internal_r+0x280>
+  2009b4:	b009883a 	mov	r4,r22
+  2009b8:	a80b883a 	mov	r5,r21
+  2009bc:	da801015 	stw	r10,64(sp)
+  2009c0:	0200ee80 	call	200ee8 <__udivsi3>
+  2009c4:	1549383a 	mul	r4,r2,r21
+  2009c8:	00c00244 	movi	r3,9
+  2009cc:	da801017 	ldw	r10,64(sp)
+  2009d0:	b12dc83a 	sub	r22,r22,r4
+  2009d4:	1d800216 	blt	r3,r22,2009e0 <___vfprintf_internal_r+0x25c>
+  2009d8:	b5800c04 	addi	r22,r22,48
+  2009dc:	00000506 	br	2009f4 <___vfprintf_internal_r+0x270>
+  2009e0:	d8c00e17 	ldw	r3,56(sp)
+  2009e4:	18000226 	beq	r3,zero,2009f0 <___vfprintf_internal_r+0x26c>
+  2009e8:	b5800dc4 	addi	r22,r22,55
+  2009ec:	00000106 	br	2009f4 <___vfprintf_internal_r+0x270>
+  2009f0:	b58015c4 	addi	r22,r22,87
+  2009f4:	a5800005 	stb	r22,0(r20)
+  2009f8:	a5000044 	addi	r20,r20,1
+  2009fc:	102d883a 	mov	r22,r2
+  200a00:	003feb06 	br	2009b0 <__alt_data_end+0xfff099b0>
+  200a04:	a6c7c83a 	sub	r3,r20,sp
+  200a08:	d8c00a15 	stw	r3,40(sp)
+  200a0c:	90c5c83a 	sub	r2,r18,r3
+  200a10:	00800a0e 	bge	zero,r2,200a3c <___vfprintf_internal_r+0x2b8>
+  200a14:	a085883a 	add	r2,r20,r2
+  200a18:	01400c04 	movi	r5,48
+  200a1c:	d8c00917 	ldw	r3,36(sp)
+  200a20:	a009883a 	mov	r4,r20
+  200a24:	a0c0032e 	bgeu	r20,r3,200a34 <___vfprintf_internal_r+0x2b0>
+  200a28:	a5000044 	addi	r20,r20,1
+  200a2c:	21400005 	stb	r5,0(r4)
+  200a30:	a0bffa1e 	bne	r20,r2,200a1c <__alt_data_end+0xfff09a1c>
+  200a34:	a6c7c83a 	sub	r3,r20,sp
+  200a38:	d8c00a15 	stw	r3,40(sp)
+  200a3c:	d8c00a17 	ldw	r3,40(sp)
+  200a40:	50d3883a 	add	r9,r10,r3
+  200a44:	d8c00b17 	ldw	r3,44(sp)
+  200a48:	8a6dc83a 	sub	r22,r17,r9
+  200a4c:	18001726 	beq	r3,zero,200aac <___vfprintf_internal_r+0x328>
+  200a50:	50000a26 	beq	r10,zero,200a7c <___vfprintf_internal_r+0x2f8>
+  200a54:	00800b44 	movi	r2,45
+  200a58:	d8800805 	stb	r2,32(sp)
+  200a5c:	e0800117 	ldw	r2,4(fp)
+  200a60:	01c00044 	movi	r7,1
+  200a64:	d9800804 	addi	r6,sp,32
+  200a68:	e00b883a 	mov	r5,fp
+  200a6c:	9809883a 	mov	r4,r19
+  200a70:	103ee83a 	callr	r2
+  200a74:	10004d1e 	bne	r2,zero,200bac <___vfprintf_internal_r+0x428>
+  200a78:	84000044 	addi	r16,r16,1
+  200a7c:	0580070e 	bge	zero,r22,200a9c <___vfprintf_internal_r+0x318>
+  200a80:	b00f883a 	mov	r7,r22
+  200a84:	01800c04 	movi	r6,48
+  200a88:	e00b883a 	mov	r5,fp
+  200a8c:	9809883a 	mov	r4,r19
+  200a90:	02007180 	call	200718 <print_repeat>
+  200a94:	1000451e 	bne	r2,zero,200bac <___vfprintf_internal_r+0x428>
+  200a98:	85a1883a 	add	r16,r16,r22
+  200a9c:	d8c00a17 	ldw	r3,40(sp)
+  200aa0:	a013883a 	mov	r9,r20
+  200aa4:	1d2dc83a 	sub	r22,r3,r20
+  200aa8:	00002206 	br	200b34 <___vfprintf_internal_r+0x3b0>
+  200aac:	0580090e 	bge	zero,r22,200ad4 <___vfprintf_internal_r+0x350>
+  200ab0:	b00f883a 	mov	r7,r22
+  200ab4:	01800804 	movi	r6,32
+  200ab8:	e00b883a 	mov	r5,fp
+  200abc:	9809883a 	mov	r4,r19
+  200ac0:	da801015 	stw	r10,64(sp)
+  200ac4:	02007180 	call	200718 <print_repeat>
+  200ac8:	da801017 	ldw	r10,64(sp)
+  200acc:	1000371e 	bne	r2,zero,200bac <___vfprintf_internal_r+0x428>
+  200ad0:	85a1883a 	add	r16,r16,r22
+  200ad4:	503ff126 	beq	r10,zero,200a9c <__alt_data_end+0xfff09a9c>
+  200ad8:	00800b44 	movi	r2,45
+  200adc:	d8800805 	stb	r2,32(sp)
+  200ae0:	e0800117 	ldw	r2,4(fp)
+  200ae4:	01c00044 	movi	r7,1
+  200ae8:	d9800804 	addi	r6,sp,32
+  200aec:	e00b883a 	mov	r5,fp
+  200af0:	9809883a 	mov	r4,r19
+  200af4:	103ee83a 	callr	r2
+  200af8:	10002c1e 	bne	r2,zero,200bac <___vfprintf_internal_r+0x428>
+  200afc:	84000044 	addi	r16,r16,1
+  200b00:	003fe606 	br	200a9c <__alt_data_end+0xfff09a9c>
+  200b04:	4a7fffc4 	addi	r9,r9,-1
+  200b08:	48800003 	ldbu	r2,0(r9)
+  200b0c:	01c00044 	movi	r7,1
+  200b10:	d9800804 	addi	r6,sp,32
+  200b14:	d8800805 	stb	r2,32(sp)
+  200b18:	e0800117 	ldw	r2,4(fp)
+  200b1c:	e00b883a 	mov	r5,fp
+  200b20:	da401015 	stw	r9,64(sp)
+  200b24:	9809883a 	mov	r4,r19
+  200b28:	103ee83a 	callr	r2
+  200b2c:	da401017 	ldw	r9,64(sp)
+  200b30:	10001e1e 	bne	r2,zero,200bac <___vfprintf_internal_r+0x428>
+  200b34:	8245c83a 	sub	r2,r16,r9
+  200b38:	4d89883a 	add	r4,r9,r22
+  200b3c:	a085883a 	add	r2,r20,r2
+  200b40:	013ff016 	blt	zero,r4,200b04 <__alt_data_end+0xfff09b04>
+  200b44:	1021883a 	mov	r16,r2
+  200b48:	dd800d17 	ldw	r22,52(sp)
+  200b4c:	00004406 	br	200c60 <___vfprintf_internal_r+0x4dc>
+  200b50:	00800044 	movi	r2,1
+  200b54:	1440080e 	bge	r2,r17,200b78 <___vfprintf_internal_r+0x3f4>
+  200b58:	8d3fffc4 	addi	r20,r17,-1
+  200b5c:	a00f883a 	mov	r7,r20
+  200b60:	01800804 	movi	r6,32
+  200b64:	e00b883a 	mov	r5,fp
+  200b68:	9809883a 	mov	r4,r19
+  200b6c:	02007180 	call	200718 <print_repeat>
+  200b70:	10000e1e 	bne	r2,zero,200bac <___vfprintf_internal_r+0x428>
+  200b74:	8521883a 	add	r16,r16,r20
+  200b78:	b0800017 	ldw	r2,0(r22)
+  200b7c:	01c00044 	movi	r7,1
+  200b80:	d80d883a 	mov	r6,sp
+  200b84:	d8800005 	stb	r2,0(sp)
+  200b88:	e0800117 	ldw	r2,4(fp)
+  200b8c:	e00b883a 	mov	r5,fp
+  200b90:	9809883a 	mov	r4,r19
+  200b94:	b5000104 	addi	r20,r22,4
+  200b98:	103ee83a 	callr	r2
+  200b9c:	1000031e 	bne	r2,zero,200bac <___vfprintf_internal_r+0x428>
+  200ba0:	84000044 	addi	r16,r16,1
+  200ba4:	a02d883a 	mov	r22,r20
+  200ba8:	00002d06 	br	200c60 <___vfprintf_internal_r+0x4dc>
+  200bac:	00bfffc4 	movi	r2,-1
+  200bb0:	00003106 	br	200c78 <___vfprintf_internal_r+0x4f4>
+  200bb4:	b5000017 	ldw	r20,0(r22)
+  200bb8:	b0c00104 	addi	r3,r22,4
+  200bbc:	d8c00a15 	stw	r3,40(sp)
+  200bc0:	a009883a 	mov	r4,r20
+  200bc4:	0200d7c0 	call	200d7c <strlen>
+  200bc8:	8893c83a 	sub	r9,r17,r2
+  200bcc:	102d883a 	mov	r22,r2
+  200bd0:	0240090e 	bge	zero,r9,200bf8 <___vfprintf_internal_r+0x474>
+  200bd4:	480f883a 	mov	r7,r9
+  200bd8:	01800804 	movi	r6,32
+  200bdc:	e00b883a 	mov	r5,fp
+  200be0:	9809883a 	mov	r4,r19
+  200be4:	da401015 	stw	r9,64(sp)
+  200be8:	02007180 	call	200718 <print_repeat>
+  200bec:	da401017 	ldw	r9,64(sp)
+  200bf0:	103fee1e 	bne	r2,zero,200bac <__alt_data_end+0xfff09bac>
+  200bf4:	8261883a 	add	r16,r16,r9
+  200bf8:	e0800117 	ldw	r2,4(fp)
+  200bfc:	b00f883a 	mov	r7,r22
+  200c00:	a00d883a 	mov	r6,r20
+  200c04:	e00b883a 	mov	r5,fp
+  200c08:	9809883a 	mov	r4,r19
+  200c0c:	103ee83a 	callr	r2
+  200c10:	103fe61e 	bne	r2,zero,200bac <__alt_data_end+0xfff09bac>
+  200c14:	85a1883a 	add	r16,r16,r22
+  200c18:	dd800a17 	ldw	r22,40(sp)
+  200c1c:	00001006 	br	200c60 <___vfprintf_internal_r+0x4dc>
+  200c20:	05c00044 	movi	r23,1
+  200c24:	04bfffc4 	movi	r18,-1
+  200c28:	d8000e15 	stw	zero,56(sp)
+  200c2c:	05400284 	movi	r21,10
+  200c30:	9023883a 	mov	r17,r18
+  200c34:	d8000c15 	stw	zero,48(sp)
+  200c38:	d8000b15 	stw	zero,44(sp)
+  200c3c:	b829883a 	mov	r20,r23
+  200c40:	00000806 	br	200c64 <___vfprintf_internal_r+0x4e0>
+  200c44:	dd000b15 	stw	r20,44(sp)
+  200c48:	05000084 	movi	r20,2
+  200c4c:	00000506 	br	200c64 <___vfprintf_internal_r+0x4e0>
+  200c50:	00c00044 	movi	r3,1
+  200c54:	d8c00c15 	stw	r3,48(sp)
+  200c58:	050000c4 	movi	r20,3
+  200c5c:	00000106 	br	200c64 <___vfprintf_internal_r+0x4e0>
+  200c60:	0029883a 	mov	r20,zero
+  200c64:	d8c00f17 	ldw	r3,60(sp)
+  200c68:	18c00044 	addi	r3,r3,1
+  200c6c:	d8c00f15 	stw	r3,60(sp)
+  200c70:	003ede06 	br	2007ec <__alt_data_end+0xfff097ec>
+  200c74:	8005883a 	mov	r2,r16
+  200c78:	dfc01a17 	ldw	ra,104(sp)
+  200c7c:	df001917 	ldw	fp,100(sp)
+  200c80:	ddc01817 	ldw	r23,96(sp)
+  200c84:	dd801717 	ldw	r22,92(sp)
+  200c88:	dd401617 	ldw	r21,88(sp)
+  200c8c:	dd001517 	ldw	r20,84(sp)
+  200c90:	dcc01417 	ldw	r19,80(sp)
+  200c94:	dc801317 	ldw	r18,76(sp)
+  200c98:	dc401217 	ldw	r17,72(sp)
+  200c9c:	dc001117 	ldw	r16,68(sp)
+  200ca0:	dec01b04 	addi	sp,sp,108
+  200ca4:	f800283a 	ret
+
+00200ca8 <__vfprintf_internal>:
+  200ca8:	00800834 	movhi	r2,32
+  200cac:	1085f304 	addi	r2,r2,6092
+  200cb0:	300f883a 	mov	r7,r6
+  200cb4:	280d883a 	mov	r6,r5
+  200cb8:	200b883a 	mov	r5,r4
+  200cbc:	11000017 	ldw	r4,0(r2)
+  200cc0:	02007841 	jmpi	200784 <___vfprintf_internal_r>
+
+00200cc4 <__sfvwrite_small_dev>:
+  200cc4:	2880000b 	ldhu	r2,0(r5)
+  200cc8:	1080020c 	andi	r2,r2,8
+  200ccc:	10002126 	beq	r2,zero,200d54 <__sfvwrite_small_dev+0x90>
+  200cd0:	2880008f 	ldh	r2,2(r5)
+  200cd4:	defffa04 	addi	sp,sp,-24
+  200cd8:	dc000015 	stw	r16,0(sp)
+  200cdc:	dfc00515 	stw	ra,20(sp)
+  200ce0:	dd000415 	stw	r20,16(sp)
+  200ce4:	dcc00315 	stw	r19,12(sp)
+  200ce8:	dc800215 	stw	r18,8(sp)
+  200cec:	dc400115 	stw	r17,4(sp)
+  200cf0:	2821883a 	mov	r16,r5
+  200cf4:	10001216 	blt	r2,zero,200d40 <__sfvwrite_small_dev+0x7c>
+  200cf8:	2027883a 	mov	r19,r4
+  200cfc:	3025883a 	mov	r18,r6
+  200d00:	3823883a 	mov	r17,r7
+  200d04:	05010004 	movi	r20,1024
+  200d08:	04400b0e 	bge	zero,r17,200d38 <__sfvwrite_small_dev+0x74>
+  200d0c:	880f883a 	mov	r7,r17
+  200d10:	a440010e 	bge	r20,r17,200d18 <__sfvwrite_small_dev+0x54>
+  200d14:	01c10004 	movi	r7,1024
+  200d18:	8140008f 	ldh	r5,2(r16)
+  200d1c:	900d883a 	mov	r6,r18
+  200d20:	9809883a 	mov	r4,r19
+  200d24:	0200d980 	call	200d98 <_write_r>
+  200d28:	0080050e 	bge	zero,r2,200d40 <__sfvwrite_small_dev+0x7c>
+  200d2c:	88a3c83a 	sub	r17,r17,r2
+  200d30:	90a5883a 	add	r18,r18,r2
+  200d34:	003ff406 	br	200d08 <__alt_data_end+0xfff09d08>
+  200d38:	0005883a 	mov	r2,zero
+  200d3c:	00000706 	br	200d5c <__sfvwrite_small_dev+0x98>
+  200d40:	8080000b 	ldhu	r2,0(r16)
+  200d44:	10801014 	ori	r2,r2,64
+  200d48:	8080000d 	sth	r2,0(r16)
+  200d4c:	00bfffc4 	movi	r2,-1
+  200d50:	00000206 	br	200d5c <__sfvwrite_small_dev+0x98>
+  200d54:	00bfffc4 	movi	r2,-1
+  200d58:	f800283a 	ret
+  200d5c:	dfc00517 	ldw	ra,20(sp)
+  200d60:	dd000417 	ldw	r20,16(sp)
+  200d64:	dcc00317 	ldw	r19,12(sp)
+  200d68:	dc800217 	ldw	r18,8(sp)
+  200d6c:	dc400117 	ldw	r17,4(sp)
+  200d70:	dc000017 	ldw	r16,0(sp)
+  200d74:	dec00604 	addi	sp,sp,24
+  200d78:	f800283a 	ret
+
+00200d7c <strlen>:
+  200d7c:	2005883a 	mov	r2,r4
+  200d80:	10c00007 	ldb	r3,0(r2)
+  200d84:	18000226 	beq	r3,zero,200d90 <strlen+0x14>
+  200d88:	10800044 	addi	r2,r2,1
+  200d8c:	003ffc06 	br	200d80 <__alt_data_end+0xfff09d80>
+  200d90:	1105c83a 	sub	r2,r2,r4
+  200d94:	f800283a 	ret
+
+00200d98 <_write_r>:
+  200d98:	defffd04 	addi	sp,sp,-12
+  200d9c:	dc000015 	stw	r16,0(sp)
+  200da0:	04000834 	movhi	r16,32
+  200da4:	dc400115 	stw	r17,4(sp)
+  200da8:	84064904 	addi	r16,r16,6436
+  200dac:	2023883a 	mov	r17,r4
+  200db0:	2809883a 	mov	r4,r5
+  200db4:	300b883a 	mov	r5,r6
+  200db8:	380d883a 	mov	r6,r7
+  200dbc:	dfc00215 	stw	ra,8(sp)
+  200dc0:	80000015 	stw	zero,0(r16)
+  200dc4:	02011dc0 	call	2011dc <write>
+  200dc8:	00ffffc4 	movi	r3,-1
+  200dcc:	10c0031e 	bne	r2,r3,200ddc <_write_r+0x44>
+  200dd0:	80c00017 	ldw	r3,0(r16)
+  200dd4:	18000126 	beq	r3,zero,200ddc <_write_r+0x44>
+  200dd8:	88c00015 	stw	r3,0(r17)
+  200ddc:	dfc00217 	ldw	ra,8(sp)
+  200de0:	dc400117 	ldw	r17,4(sp)
+  200de4:	dc000017 	ldw	r16,0(sp)
+  200de8:	dec00304 	addi	sp,sp,12
+  200dec:	f800283a 	ret
+
+00200df0 <__divsi3>:
+  200df0:	20001b16 	blt	r4,zero,200e60 <__divsi3+0x70>
+  200df4:	000f883a 	mov	r7,zero
+  200df8:	28001616 	blt	r5,zero,200e54 <__divsi3+0x64>
+  200dfc:	200d883a 	mov	r6,r4
+  200e00:	29001a2e 	bgeu	r5,r4,200e6c <__divsi3+0x7c>
+  200e04:	00800804 	movi	r2,32
+  200e08:	00c00044 	movi	r3,1
+  200e0c:	00000106 	br	200e14 <__divsi3+0x24>
+  200e10:	10000d26 	beq	r2,zero,200e48 <__divsi3+0x58>
+  200e14:	294b883a 	add	r5,r5,r5
+  200e18:	10bfffc4 	addi	r2,r2,-1
+  200e1c:	18c7883a 	add	r3,r3,r3
+  200e20:	293ffb36 	bltu	r5,r4,200e10 <__alt_data_end+0xfff09e10>
+  200e24:	0005883a 	mov	r2,zero
+  200e28:	18000726 	beq	r3,zero,200e48 <__divsi3+0x58>
+  200e2c:	0005883a 	mov	r2,zero
+  200e30:	31400236 	bltu	r6,r5,200e3c <__divsi3+0x4c>
+  200e34:	314dc83a 	sub	r6,r6,r5
+  200e38:	10c4b03a 	or	r2,r2,r3
+  200e3c:	1806d07a 	srli	r3,r3,1
+  200e40:	280ad07a 	srli	r5,r5,1
+  200e44:	183ffa1e 	bne	r3,zero,200e30 <__alt_data_end+0xfff09e30>
+  200e48:	38000126 	beq	r7,zero,200e50 <__divsi3+0x60>
+  200e4c:	0085c83a 	sub	r2,zero,r2
+  200e50:	f800283a 	ret
+  200e54:	014bc83a 	sub	r5,zero,r5
+  200e58:	39c0005c 	xori	r7,r7,1
+  200e5c:	003fe706 	br	200dfc <__alt_data_end+0xfff09dfc>
+  200e60:	0109c83a 	sub	r4,zero,r4
+  200e64:	01c00044 	movi	r7,1
+  200e68:	003fe306 	br	200df8 <__alt_data_end+0xfff09df8>
+  200e6c:	00c00044 	movi	r3,1
+  200e70:	003fee06 	br	200e2c <__alt_data_end+0xfff09e2c>
+
+00200e74 <__modsi3>:
+  200e74:	20001716 	blt	r4,zero,200ed4 <__modsi3+0x60>
+  200e78:	000f883a 	mov	r7,zero
+  200e7c:	2005883a 	mov	r2,r4
+  200e80:	28001216 	blt	r5,zero,200ecc <__modsi3+0x58>
+  200e84:	2900162e 	bgeu	r5,r4,200ee0 <__modsi3+0x6c>
+  200e88:	01800804 	movi	r6,32
+  200e8c:	00c00044 	movi	r3,1
+  200e90:	00000106 	br	200e98 <__modsi3+0x24>
+  200e94:	30000a26 	beq	r6,zero,200ec0 <__modsi3+0x4c>
+  200e98:	294b883a 	add	r5,r5,r5
+  200e9c:	31bfffc4 	addi	r6,r6,-1
+  200ea0:	18c7883a 	add	r3,r3,r3
+  200ea4:	293ffb36 	bltu	r5,r4,200e94 <__alt_data_end+0xfff09e94>
+  200ea8:	18000526 	beq	r3,zero,200ec0 <__modsi3+0x4c>
+  200eac:	1806d07a 	srli	r3,r3,1
+  200eb0:	11400136 	bltu	r2,r5,200eb8 <__modsi3+0x44>
+  200eb4:	1145c83a 	sub	r2,r2,r5
+  200eb8:	280ad07a 	srli	r5,r5,1
+  200ebc:	183ffb1e 	bne	r3,zero,200eac <__alt_data_end+0xfff09eac>
+  200ec0:	38000126 	beq	r7,zero,200ec8 <__modsi3+0x54>
+  200ec4:	0085c83a 	sub	r2,zero,r2
+  200ec8:	f800283a 	ret
+  200ecc:	014bc83a 	sub	r5,zero,r5
+  200ed0:	003fec06 	br	200e84 <__alt_data_end+0xfff09e84>
+  200ed4:	0109c83a 	sub	r4,zero,r4
+  200ed8:	01c00044 	movi	r7,1
+  200edc:	003fe706 	br	200e7c <__alt_data_end+0xfff09e7c>
+  200ee0:	00c00044 	movi	r3,1
+  200ee4:	003ff106 	br	200eac <__alt_data_end+0xfff09eac>
+
+00200ee8 <__udivsi3>:
+  200ee8:	200d883a 	mov	r6,r4
+  200eec:	2900152e 	bgeu	r5,r4,200f44 <__udivsi3+0x5c>
+  200ef0:	28001416 	blt	r5,zero,200f44 <__udivsi3+0x5c>
+  200ef4:	00800804 	movi	r2,32
+  200ef8:	00c00044 	movi	r3,1
+  200efc:	00000206 	br	200f08 <__udivsi3+0x20>
+  200f00:	10000e26 	beq	r2,zero,200f3c <__udivsi3+0x54>
+  200f04:	28000516 	blt	r5,zero,200f1c <__udivsi3+0x34>
+  200f08:	294b883a 	add	r5,r5,r5
+  200f0c:	10bfffc4 	addi	r2,r2,-1
+  200f10:	18c7883a 	add	r3,r3,r3
+  200f14:	293ffa36 	bltu	r5,r4,200f00 <__alt_data_end+0xfff09f00>
+  200f18:	18000826 	beq	r3,zero,200f3c <__udivsi3+0x54>
+  200f1c:	0005883a 	mov	r2,zero
+  200f20:	31400236 	bltu	r6,r5,200f2c <__udivsi3+0x44>
+  200f24:	314dc83a 	sub	r6,r6,r5
+  200f28:	10c4b03a 	or	r2,r2,r3
+  200f2c:	1806d07a 	srli	r3,r3,1
+  200f30:	280ad07a 	srli	r5,r5,1
+  200f34:	183ffa1e 	bne	r3,zero,200f20 <__alt_data_end+0xfff09f20>
+  200f38:	f800283a 	ret
+  200f3c:	0005883a 	mov	r2,zero
+  200f40:	f800283a 	ret
+  200f44:	00c00044 	movi	r3,1
+  200f48:	003ff406 	br	200f1c <__alt_data_end+0xfff09f1c>
+
+00200f4c <__umodsi3>:
+  200f4c:	2005883a 	mov	r2,r4
+  200f50:	2900122e 	bgeu	r5,r4,200f9c <__umodsi3+0x50>
+  200f54:	28001116 	blt	r5,zero,200f9c <__umodsi3+0x50>
+  200f58:	01800804 	movi	r6,32
+  200f5c:	00c00044 	movi	r3,1
+  200f60:	00000206 	br	200f6c <__umodsi3+0x20>
+  200f64:	30000c26 	beq	r6,zero,200f98 <__umodsi3+0x4c>
+  200f68:	28000516 	blt	r5,zero,200f80 <__umodsi3+0x34>
+  200f6c:	294b883a 	add	r5,r5,r5
+  200f70:	31bfffc4 	addi	r6,r6,-1
+  200f74:	18c7883a 	add	r3,r3,r3
+  200f78:	293ffa36 	bltu	r5,r4,200f64 <__alt_data_end+0xfff09f64>
+  200f7c:	18000626 	beq	r3,zero,200f98 <__umodsi3+0x4c>
+  200f80:	1806d07a 	srli	r3,r3,1
+  200f84:	11400136 	bltu	r2,r5,200f8c <__umodsi3+0x40>
+  200f88:	1145c83a 	sub	r2,r2,r5
+  200f8c:	280ad07a 	srli	r5,r5,1
+  200f90:	183ffb1e 	bne	r3,zero,200f80 <__alt_data_end+0xfff09f80>
+  200f94:	f800283a 	ret
+  200f98:	f800283a 	ret
+  200f9c:	00c00044 	movi	r3,1
+  200fa0:	003ff706 	br	200f80 <__alt_data_end+0xfff09f80>
+
+00200fa4 <alt_ic_isr_register>:
+  * @return                 0 if successful, else error (-1)
+  */
+int alt_ic_isr_register(alt_u32 ic_id, alt_u32 irq, alt_isr_func isr, 
+  void *isr_context, void *flags)
+{
+    return alt_iic_isr_register(ic_id, irq, isr, isr_context, flags);
+  200fa4:	02010301 	jmpi	201030 <alt_iic_isr_register>
+
+00200fa8 <alt_ic_irq_enable>:
+static ALT_INLINE alt_irq_context ALT_ALWAYS_INLINE 
+       alt_irq_disable_all (void)
+{
+  alt_irq_context context;
+
+  NIOS2_READ_STATUS (context);
+  200fa8:	0009303a 	rdctl	r4,status
+
+  NIOS2_WRITE_STATUS (context & ~NIOS2_STATUS_PIE_MSK);
+  200fac:	00bfff84 	movi	r2,-2
+  200fb0:	2084703a 	and	r2,r4,r2
+  200fb4:	1001703a 	wrctl	status,r2
+  alt_irq_context  status;
+  extern volatile alt_u32 alt_irq_active;
+
+  status = alt_irq_disable_all ();
+
+  alt_irq_active |= (1 << id);
+  200fb8:	00c00044 	movi	r3,1
+  200fbc:	d0a05917 	ldw	r2,-32412(gp)
+  200fc0:	194a983a 	sll	r5,r3,r5
+  200fc4:	288ab03a 	or	r5,r5,r2
+  200fc8:	d1605915 	stw	r5,-32412(gp)
+  NIOS2_WRITE_IENABLE (alt_irq_active);
+  200fcc:	d0a05917 	ldw	r2,-32412(gp)
+  200fd0:	100170fa 	wrctl	ienable,r2
+  status &= ~NIOS2_STATUS_PIE_MSK;
+  status |= (context & NIOS2_STATUS_PIE_MSK);
+  
+  NIOS2_WRITE_STATUS (status);
+#else
+  NIOS2_WRITE_STATUS (context);
+  200fd4:	2001703a 	wrctl	status,r4
+  * @return                 0 if successful, else error (-1)
+  */
+int alt_ic_irq_enable (alt_u32 ic_id, alt_u32 irq)
+{
+    return alt_irq_enable(irq);
+}
+  200fd8:	0005883a 	mov	r2,zero
+  200fdc:	f800283a 	ret
+
+00200fe0 <alt_ic_irq_disable>:
+static ALT_INLINE alt_irq_context ALT_ALWAYS_INLINE 
+       alt_irq_disable_all (void)
+{
+  alt_irq_context context;
+
+  NIOS2_READ_STATUS (context);
+  200fe0:	0009303a 	rdctl	r4,status
+
+  NIOS2_WRITE_STATUS (context & ~NIOS2_STATUS_PIE_MSK);
+  200fe4:	00bfff84 	movi	r2,-2
+  200fe8:	2084703a 	and	r2,r4,r2
+  200fec:	1001703a 	wrctl	status,r2
+  alt_irq_context  status;
+  extern volatile alt_u32 alt_irq_active;
+
+  status = alt_irq_disable_all ();
+
+  alt_irq_active &= ~(1 << id);
+  200ff0:	00ffff84 	movi	r3,-2
+  200ff4:	d0a05917 	ldw	r2,-32412(gp)
+  200ff8:	194a183a 	rol	r5,r3,r5
+  200ffc:	288a703a 	and	r5,r5,r2
+  201000:	d1605915 	stw	r5,-32412(gp)
+  NIOS2_WRITE_IENABLE (alt_irq_active);
+  201004:	d0a05917 	ldw	r2,-32412(gp)
+  201008:	100170fa 	wrctl	ienable,r2
+  status &= ~NIOS2_STATUS_PIE_MSK;
+  status |= (context & NIOS2_STATUS_PIE_MSK);
+  
+  NIOS2_WRITE_STATUS (status);
+#else
+  NIOS2_WRITE_STATUS (context);
+  20100c:	2001703a 	wrctl	status,r4
+  * @return                 0 if successful, else error (-1)
+  */
+int alt_ic_irq_disable(alt_u32 ic_id, alt_u32 irq)
+{
+    return alt_irq_disable(irq);
+}
+  201010:	0005883a 	mov	r2,zero
+  201014:	f800283a 	ret
+
+00201018 <alt_ic_irq_enabled>:
+  */
+alt_u32 alt_ic_irq_enabled(alt_u32 ic_id, alt_u32 irq)
+{
+    alt_u32 irq_enabled;
+
+    NIOS2_READ_IENABLE(irq_enabled);
+  201018:	000730fa 	rdctl	r3,ienable
+
+    return (irq_enabled & (1 << irq)) ? 1: 0;
+  20101c:	00800044 	movi	r2,1
+  201020:	1144983a 	sll	r2,r2,r5
+  201024:	10c4703a 	and	r2,r2,r3
+}
+  201028:	1004c03a 	cmpne	r2,r2,zero
+  20102c:	f800283a 	ret
+
+00201030 <alt_iic_isr_register>:
+{
+  int rc = -EINVAL;  
+  int id = irq;             /* IRQ interpreted as the interrupt ID. */
+  alt_irq_context status;
+
+  if (id < ALT_NIRQ)
+  201030:	00c007c4 	movi	r3,31
+  201034:	19401616 	blt	r3,r5,201090 <alt_iic_isr_register+0x60>
+  * @param flags            
+  * @return                 0 if successful, else error (-1)
+  */
+int alt_iic_isr_register(alt_u32 ic_id, alt_u32 irq, alt_isr_func isr, 
+  void *isr_context, void *flags)
+{
+  201038:	defffe04 	addi	sp,sp,-8
+  20103c:	dfc00115 	stw	ra,4(sp)
+  201040:	dc000015 	stw	r16,0(sp)
+static ALT_INLINE alt_irq_context ALT_ALWAYS_INLINE 
+       alt_irq_disable_all (void)
+{
+  alt_irq_context context;
+
+  NIOS2_READ_STATUS (context);
+  201044:	0021303a 	rdctl	r16,status
+
+  NIOS2_WRITE_STATUS (context & ~NIOS2_STATUS_PIE_MSK);
+  201048:	00ffff84 	movi	r3,-2
+  20104c:	80c6703a 	and	r3,r16,r3
+  201050:	1801703a 	wrctl	status,r3
+     * state.
+     */
+
+    status = alt_irq_disable_all();
+
+    alt_irq[id].handler = isr;
+  201054:	280490fa 	slli	r2,r5,3
+  201058:	00c00834 	movhi	r3,32
+  20105c:	18c64f04 	addi	r3,r3,6460
+  201060:	1885883a 	add	r2,r3,r2
+  201064:	11800015 	stw	r6,0(r2)
+    alt_irq[id].context = isr_context;
+  201068:	11c00115 	stw	r7,4(r2)
+
+    rc = (isr) ? alt_ic_irq_enable(ic_id, id) : alt_ic_irq_disable(ic_id, id);
+  20106c:	30000226 	beq	r6,zero,201078 <alt_iic_isr_register+0x48>
+  201070:	0200fa80 	call	200fa8 <alt_ic_irq_enable>
+  201074:	00000106 	br	20107c <alt_iic_isr_register+0x4c>
+  201078:	0200fe00 	call	200fe0 <alt_ic_irq_disable>
+  status &= ~NIOS2_STATUS_PIE_MSK;
+  status |= (context & NIOS2_STATUS_PIE_MSK);
+  
+  NIOS2_WRITE_STATUS (status);
+#else
+  NIOS2_WRITE_STATUS (context);
+  20107c:	8001703a 	wrctl	status,r16
+
+    alt_irq_enable_all(status);
+  }
+
+  return rc; 
+}
+  201080:	dfc00117 	ldw	ra,4(sp)
+  201084:	dc000017 	ldw	r16,0(sp)
+  201088:	dec00204 	addi	sp,sp,8
+  20108c:	f800283a 	ret
+  * @return                 0 if successful, else error (-1)
+  */
+int alt_iic_isr_register(alt_u32 ic_id, alt_u32 irq, alt_isr_func isr, 
+  void *isr_context, void *flags)
+{
+  int rc = -EINVAL;  
+  201090:	00bffa84 	movi	r2,-22
+  201094:	f800283a 	ret
+
+00201098 <alt_load>:
+ * there is no bootloader, so this application is responsible for loading to
+ * RAM any sections that are required.
+ */  
+
+void alt_load (void)
+{
+  201098:	deffff04 	addi	sp,sp,-4
+  20109c:	01000834 	movhi	r4,32
+  2010a0:	01400834 	movhi	r5,32
+  2010a4:	dfc00015 	stw	ra,0(sp)
+  2010a8:	2105ad04 	addi	r4,r4,5812
+  2010ac:	2945f904 	addi	r5,r5,6116
+
+static void ALT_INLINE alt_load_section (alt_u32* from, 
+                                         alt_u32* to, 
+                                         alt_u32* end)
+{
+  if (to != from)
+  2010b0:	2140061e 	bne	r4,r5,2010cc <alt_load+0x34>
+  2010b4:	01000834 	movhi	r4,32
+  2010b8:	01400834 	movhi	r5,32
+  2010bc:	21000804 	addi	r4,r4,32
+  2010c0:	29400804 	addi	r5,r5,32
+  2010c4:	2140121e 	bne	r4,r5,201110 <alt_load+0x78>
+  2010c8:	00000b06 	br	2010f8 <alt_load+0x60>
+  2010cc:	00c00834 	movhi	r3,32
+  2010d0:	18c5f904 	addi	r3,r3,6116
+  2010d4:	1907c83a 	sub	r3,r3,r4
+  2010d8:	0005883a 	mov	r2,zero
+  {
+    while( to != end )
+  2010dc:	10fff526 	beq	r2,r3,2010b4 <__alt_data_end+0xfff0a0b4>
+    {
+      *to++ = *from++;
+  2010e0:	114f883a 	add	r7,r2,r5
+  2010e4:	39c00017 	ldw	r7,0(r7)
+  2010e8:	110d883a 	add	r6,r2,r4
+  2010ec:	10800104 	addi	r2,r2,4
+  2010f0:	31c00015 	stw	r7,0(r6)
+  2010f4:	003ff906 	br	2010dc <__alt_data_end+0xfff0a0dc>
+  2010f8:	01000834 	movhi	r4,32
+  2010fc:	01400834 	movhi	r5,32
+  201100:	21059904 	addi	r4,r4,5732
+  201104:	29459904 	addi	r5,r5,5732
+
+static void ALT_INLINE alt_load_section (alt_u32* from, 
+                                         alt_u32* to, 
+                                         alt_u32* end)
+{
+  if (to != from)
+  201108:	2140101e 	bne	r4,r5,20114c <alt_load+0xb4>
+  20110c:	00000b06 	br	20113c <alt_load+0xa4>
+  201110:	00c00834 	movhi	r3,32
+  201114:	18c06204 	addi	r3,r3,392
+  201118:	1907c83a 	sub	r3,r3,r4
+  20111c:	0005883a 	mov	r2,zero
+  {
+    while( to != end )
+  201120:	10fff526 	beq	r2,r3,2010f8 <__alt_data_end+0xfff0a0f8>
+    {
+      *to++ = *from++;
+  201124:	114f883a 	add	r7,r2,r5
+  201128:	39c00017 	ldw	r7,0(r7)
+  20112c:	110d883a 	add	r6,r2,r4
+  201130:	10800104 	addi	r2,r2,4
+  201134:	31c00015 	stw	r7,0(r6)
+  201138:	003ff906 	br	201120 <__alt_data_end+0xfff0a120>
+  
+  /*
+   * Now ensure that the caches are in synch.
+   */
+  
+  alt_dcache_flush_all();
+  20113c:	020147c0 	call	20147c <alt_dcache_flush_all>
+  alt_icache_flush_all();
+}
+  201140:	dfc00017 	ldw	ra,0(sp)
+  201144:	dec00104 	addi	sp,sp,4
+  /*
+   * Now ensure that the caches are in synch.
+   */
+  
+  alt_dcache_flush_all();
+  alt_icache_flush_all();
+  201148:	02015741 	jmpi	201574 <alt_icache_flush_all>
+  20114c:	00c00834 	movhi	r3,32
+  201150:	18c5ad04 	addi	r3,r3,5812
+  201154:	1907c83a 	sub	r3,r3,r4
+
+static void ALT_INLINE alt_load_section (alt_u32* from, 
+                                         alt_u32* to, 
+                                         alt_u32* end)
+{
+  if (to != from)
+  201158:	0005883a 	mov	r2,zero
+  {
+    while( to != end )
+  20115c:	18bff726 	beq	r3,r2,20113c <__alt_data_end+0xfff0a13c>
+    {
+      *to++ = *from++;
+  201160:	114f883a 	add	r7,r2,r5
+  201164:	39c00017 	ldw	r7,0(r7)
+  201168:	110d883a 	add	r6,r2,r4
+  20116c:	10800104 	addi	r2,r2,4
+  201170:	31c00015 	stw	r7,0(r6)
+  201174:	003ff906 	br	20115c <__alt_data_end+0xfff0a15c>
+
+00201178 <alt_main>:
+ * devices/filesystems/components in the system; and call the entry point for
+ * the users application, i.e. main().
+ */
+
+void alt_main (void)
+{
+  201178:	deffff04 	addi	sp,sp,-4
+#endif
+
+  /* ALT LOG - please see HAL/sys/alt_log_printf.h for details */
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Entering alt_main, calling alt_irq_init.\r\n");
+  /* Initialize the interrupt controller. */
+  alt_irq_init (NULL);
+  20117c:	0009883a 	mov	r4,zero
+ * devices/filesystems/components in the system; and call the entry point for
+ * the users application, i.e. main().
+ */
+
+void alt_main (void)
+{
+  201180:	dfc00015 	stw	ra,0(sp)
+#endif
+
+  /* ALT LOG - please see HAL/sys/alt_log_printf.h for details */
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Entering alt_main, calling alt_irq_init.\r\n");
+  /* Initialize the interrupt controller. */
+  alt_irq_init (NULL);
+  201184:	020123c0 	call	20123c <alt_irq_init>
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Done OS Init, calling alt_sem_create.\r\n");
+  ALT_SEM_CREATE (&alt_fd_list_lock, 1);
+
+  /* Initialize the device drivers/software components. */
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Calling alt_sys_init.\r\n");
+  alt_sys_init();
+  201188:	020125c0 	call	20125c <alt_sys_init>
+   */
+
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Calling main.\r\n");
+
+#ifdef ALT_NO_EXIT
+  main (alt_argc, alt_argv, alt_envp);
+  20118c:	d1a05a17 	ldw	r6,-32408(gp)
+  201190:	d1605b17 	ldw	r5,-32404(gp)
+  201194:	d1205c17 	ldw	r4,-32400(gp)
+  close(STDOUT_FILENO);
+  exit (result);
+#endif
+
+  ALT_LOG_PRINT_BOOT("[alt_main.c] After main - we should not be here?.\r\n");
+}
+  201198:	dfc00017 	ldw	ra,0(sp)
+  20119c:	dec00104 	addi	sp,sp,4
+   */
+
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Calling main.\r\n");
+
+#ifdef ALT_NO_EXIT
+  main (alt_argc, alt_argv, alt_envp);
+  2011a0:	02003c81 	jmpi	2003c8 <main>
+
+002011a4 <alt_putstr>:
+ * Uses the ALT_DRIVER_WRITE() macro to call directly to driver if available.
+ * Otherwise, uses newlib provided fputs() routine.
+ */
+int 
+alt_putstr(const char* str)
+{
+  2011a4:	defffe04 	addi	sp,sp,-8
+  2011a8:	dc000015 	stw	r16,0(sp)
+  2011ac:	dfc00115 	stw	ra,4(sp)
+  2011b0:	2021883a 	mov	r16,r4
+#ifdef ALT_SEMIHOSTING
+    return write(STDOUT_FILENO,str,strlen(str));
+#else
+#ifdef ALT_USE_DIRECT_DRIVERS
+    ALT_DRIVER_WRITE_EXTERNS(ALT_STDOUT_DEV);
+    return ALT_DRIVER_WRITE(ALT_STDOUT_DEV, str, strlen(str), 0);
+  2011b4:	0200d7c0 	call	200d7c <strlen>
+  2011b8:	01000834 	movhi	r4,32
+  2011bc:	000f883a 	mov	r7,zero
+  2011c0:	100d883a 	mov	r6,r2
+  2011c4:	800b883a 	mov	r5,r16
+  2011c8:	2105f504 	addi	r4,r4,6100
+#else
+    return fputs(str, stdout);
+#endif
+#endif
+}
+  2011cc:	dfc00117 	ldw	ra,4(sp)
+  2011d0:	dc000017 	ldw	r16,0(sp)
+  2011d4:	dec00204 	addi	sp,sp,8
+#ifdef ALT_SEMIHOSTING
+    return write(STDOUT_FILENO,str,strlen(str));
+#else
+#ifdef ALT_USE_DIRECT_DRIVERS
+    ALT_DRIVER_WRITE_EXTERNS(ALT_STDOUT_DEV);
+    return ALT_DRIVER_WRITE(ALT_STDOUT_DEV, str, strlen(str), 0);
+  2011d8:	020126c1 	jmpi	20126c <altera_avalon_jtag_uart_write>
+
+002011dc <write>:
+#if !defined(ALT_STDOUT_PRESENT) && !defined(ALT_STDERR_PRESENT)
+    /* Generate a link time warning, should this function ever be called. */
+    ALT_STUB_WARNING(write);
+#endif
+
+    switch (file) {
+  2011dc:	00800044 	movi	r2,1
+  2011e0:	20800226 	beq	r4,r2,2011ec <write+0x10>
+  2011e4:	00800084 	movi	r2,2
+  2011e8:	2080041e 	bne	r4,r2,2011fc <write+0x20>
+    case 1: /* stdout file descriptor */
+        return ALT_DRIVER_WRITE(ALT_STDOUT_DEV, ptr, len, 0);
+#endif /* ALT_STDOUT_PRESENT */
+#ifdef ALT_STDERR_PRESENT
+    case 2: /* stderr file descriptor */
+        return ALT_DRIVER_WRITE(ALT_STDERR_DEV, ptr, len, 0);
+  2011ec:	01000834 	movhi	r4,32
+  2011f0:	000f883a 	mov	r7,zero
+  2011f4:	2105f504 	addi	r4,r4,6100
+  2011f8:	020126c1 	jmpi	20126c <altera_avalon_jtag_uart_write>
+
+extern int errno;
+
+static ALT_INLINE int* alt_get_errno(void)
+{
+  return ((alt_errno) ? alt_errno() : &errno);
+  2011fc:	d0a00717 	ldw	r2,-32740(gp)
+  201200:	10000926 	beq	r2,zero,201228 <write+0x4c>
+ * Provide minimal version that just writes to the stdout/stderr devices
+ * when provided.
+ */
+
+int ALT_WRITE (int file, const void *ptr, size_t len)
+{
+  201204:	deffff04 	addi	sp,sp,-4
+  201208:	dfc00015 	stw	ra,0(sp)
+  20120c:	103ee83a 	callr	r2
+#ifdef ALT_STDERR_PRESENT
+    case 2: /* stderr file descriptor */
+        return ALT_DRIVER_WRITE(ALT_STDERR_DEV, ptr, len, 0);
+#endif /* ALT_STDERR_PRESENT */
+    default:
+        ALT_ERRNO = EBADFD;
+  201210:	00c01444 	movi	r3,81
+  201214:	10c00015 	stw	r3,0(r2)
+        return -1;
+    }
+}
+  201218:	00bfffc4 	movi	r2,-1
+  20121c:	dfc00017 	ldw	ra,0(sp)
+  201220:	dec00104 	addi	sp,sp,4
+  201224:	f800283a 	ret
+  201228:	d0a05804 	addi	r2,gp,-32416
+#ifdef ALT_STDERR_PRESENT
+    case 2: /* stderr file descriptor */
+        return ALT_DRIVER_WRITE(ALT_STDERR_DEV, ptr, len, 0);
+#endif /* ALT_STDERR_PRESENT */
+    default:
+        ALT_ERRNO = EBADFD;
+  20122c:	00c01444 	movi	r3,81
+  201230:	10c00015 	stw	r3,0(r2)
+        return -1;
+    }
+}
+  201234:	00bfffc4 	movi	r2,-1
+  201238:	f800283a 	ret
+
+0020123c <alt_irq_init>:
+ * The "base" parameter is ignored and only
+ * present for backwards-compatibility.
+ */
+
+void alt_irq_init ( const void* base )
+{
+  20123c:	deffff04 	addi	sp,sp,-4
+  201240:	dfc00015 	stw	ra,0(sp)
+    ALTERA_NIOS2_GEN2_IRQ_INIT ( COMMSNIOS, commsNIOS);
+  201244:	02015f40 	call	2015f4 <altera_nios2_gen2_irq_init>
+ * alt_irq_cpu_enable_interrupts() enables the CPU to start taking interrupts.
+ */
+static ALT_INLINE void ALT_ALWAYS_INLINE 
+       alt_irq_cpu_enable_interrupts (void)
+{
+    NIOS2_WRITE_STATUS(NIOS2_STATUS_PIE_MSK
+  201248:	00800044 	movi	r2,1
+  20124c:	1001703a 	wrctl	status,r2
+    alt_irq_cpu_enable_interrupts();
+}
+  201250:	dfc00017 	ldw	ra,0(sp)
+  201254:	dec00104 	addi	sp,sp,4
+  201258:	f800283a 	ret
+
+0020125c <alt_sys_init>:
+  int ret_code;
+  extern alt_llist alt_mutex_list;
+  ret_code = ALT_SEM_CREATE (&dev->lock, 1);
+  if (!ret_code)
+  {
+    ret_code = alt_dev_llist_insert((alt_dev_llist*) dev, &alt_mutex_list);
+  20125c:	01000834 	movhi	r4,32
+  201260:	d1600504 	addi	r5,gp,-32748
+  201264:	2105ed04 	addi	r4,r4,6068
+  201268:	02014941 	jmpi	201494 <alt_dev_llist_insert>
+
+0020126c <altera_avalon_jtag_uart_write>:
+ */
+
+int altera_avalon_jtag_uart_write(altera_avalon_jtag_uart_state* sp, 
+  const char * ptr, int count, int flags)
+{
+  unsigned int base = sp->base;
+  20126c:	21000017 	ldw	r4,0(r4)
+ * one FIFOs worth of data.  But you said you didn't want to use interrupts :-)
+ */
+
+int altera_avalon_jtag_uart_write(altera_avalon_jtag_uart_state* sp, 
+  const char * ptr, int count, int flags)
+{
+  201270:	3005883a 	mov	r2,r6
+  unsigned int base = sp->base;
+
+  const char * end = ptr + count;
+  201274:	298d883a 	add	r6,r5,r6
+
+  while (ptr < end)
+    if ((IORD_ALTERA_AVALON_JTAG_UART_CONTROL(base) & ALTERA_AVALON_JTAG_UART_CONTROL_WSPACE_MSK) != 0)
+  201278:	21c00104 	addi	r7,r4,4
+{
+  unsigned int base = sp->base;
+
+  const char * end = ptr + count;
+
+  while (ptr < end)
+  20127c:	2980072e 	bgeu	r5,r6,20129c <altera_avalon_jtag_uart_write+0x30>
+    if ((IORD_ALTERA_AVALON_JTAG_UART_CONTROL(base) & ALTERA_AVALON_JTAG_UART_CONTROL_WSPACE_MSK) != 0)
+  201280:	38c00037 	ldwio	r3,0(r7)
+  201284:	18ffffec 	andhi	r3,r3,65535
+  201288:	183ffc26 	beq	r3,zero,20127c <__alt_data_end+0xfff0a27c>
+      IOWR_ALTERA_AVALON_JTAG_UART_DATA(base, *ptr++);
+  20128c:	28c00007 	ldb	r3,0(r5)
+  201290:	20c00035 	stwio	r3,0(r4)
+  201294:	29400044 	addi	r5,r5,1
+  201298:	003ff806 	br	20127c <__alt_data_end+0xfff0a27c>
+
+  return count;
+}
+  20129c:	f800283a 	ret
+
+002012a0 <altera_avalon_mutex_open>:
+ * Search the list of registered mutexes for one with the supplied name.
+ *
+ * The return value will be NULL on failure, and non-NULL otherwise.
+ */
+alt_mutex_dev* altera_avalon_mutex_open (const char* name)
+{
+  2012a0:	defffe04 	addi	sp,sp,-8
+  alt_mutex_dev* dev;
+
+  dev = (alt_mutex_dev*) alt_find_dev (name, &alt_mutex_list);
+  2012a4:	d1600504 	addi	r5,gp,-32748
+ * Search the list of registered mutexes for one with the supplied name.
+ *
+ * The return value will be NULL on failure, and non-NULL otherwise.
+ */
+alt_mutex_dev* altera_avalon_mutex_open (const char* name)
+{
+  2012a8:	dc000015 	stw	r16,0(sp)
+  2012ac:	dfc00115 	stw	ra,4(sp)
+  alt_mutex_dev* dev;
+
+  dev = (alt_mutex_dev*) alt_find_dev (name, &alt_mutex_list);
+  2012b0:	02015000 	call	201500 <alt_find_dev>
+  2012b4:	1021883a 	mov	r16,r2
+
+  if (NULL == dev)
+  2012b8:	1000071e 	bne	r2,zero,2012d8 <altera_avalon_mutex_open+0x38>
+  2012bc:	d0a00717 	ldw	r2,-32740(gp)
+  2012c0:	10000226 	beq	r2,zero,2012cc <altera_avalon_mutex_open+0x2c>
+  2012c4:	103ee83a 	callr	r2
+  2012c8:	00000106 	br	2012d0 <altera_avalon_mutex_open+0x30>
+  2012cc:	d0a05804 	addi	r2,gp,-32416
+  {
+    ALT_ERRNO = ENODEV;
+  2012d0:	00c004c4 	movi	r3,19
+  2012d4:	10c00015 	stw	r3,0(r2)
+  }
+
+  return dev;
+}
+  2012d8:	8005883a 	mov	r2,r16
+  2012dc:	dfc00117 	ldw	ra,4(sp)
+  2012e0:	dc000017 	ldw	r16,0(sp)
+  2012e4:	dec00204 	addi	sp,sp,8
+  2012e8:	f800283a 	ret
+
+002012ec <altera_avalon_mutex_close>:
+ * altera_avalon_mutex_close - Does nothing at the moment, but included for 
+ * completeness
+ *
+ */
+void altera_avalon_mutex_close (alt_mutex_dev* dev)
+{
+  2012ec:	f800283a 	ret
+
+002012f0 <altera_avalon_mutex_lock>:
+static int alt_mutex_trylock( alt_mutex_dev* dev, alt_u32 value )
+{
+  alt_u32 id, data, check;
+  int ret_code = -1;
+
+  NIOS2_READ_CPUID(id);
+  2012f0:	0005317a 	rdctl	r2,cpuid
+
+  /* the data we want the mutex to hold */
+  data = (id << ALTERA_AVALON_MUTEX_MUTEX_OWNER_OFST) | value;
+  2012f4:	1004943a 	slli	r2,r2,16
+
+  /* attempt to write to the mutex */
+  IOWR_ALTERA_AVALON_MUTEX_MUTEX(dev->mutex_base, data);
+  2012f8:	20c00317 	ldw	r3,12(r4)
+  int ret_code = -1;
+
+  NIOS2_READ_CPUID(id);
+
+  /* the data we want the mutex to hold */
+  data = (id << ALTERA_AVALON_MUTEX_MUTEX_OWNER_OFST) | value;
+  2012fc:	1144b03a 	or	r2,r2,r5
+
+  /* attempt to write to the mutex */
+  IOWR_ALTERA_AVALON_MUTEX_MUTEX(dev->mutex_base, data);
+  201300:	18800035 	stwio	r2,0(r3)
+  
+  check = IORD_ALTERA_AVALON_MUTEX_MUTEX(dev->mutex_base);
+  201304:	20c00317 	ldw	r3,12(r4)
+  201308:	18c00037 	ldwio	r3,0(r3)
+
+  if ( check == data)
+  20130c:	10fff81e 	bne	r2,r3,2012f0 <__alt_data_end+0xfff0a2f0>
+   */
+
+  ALT_SEM_PEND (dev->lock, 0);
+
+  while ( alt_mutex_trylock( dev, value ) != 0);
+}
+  201310:	f800283a 	ret
+
+00201314 <altera_avalon_mutex_trylock>:
+static int alt_mutex_trylock( alt_mutex_dev* dev, alt_u32 value )
+{
+  alt_u32 id, data, check;
+  int ret_code = -1;
+
+  NIOS2_READ_CPUID(id);
+  201314:	0005317a 	rdctl	r2,cpuid
+
+  /* the data we want the mutex to hold */
+  data = (id << ALTERA_AVALON_MUTEX_MUTEX_OWNER_OFST) | value;
+  201318:	1004943a 	slli	r2,r2,16
+  20131c:	114ab03a 	or	r5,r2,r5
+
+  /* attempt to write to the mutex */
+  IOWR_ALTERA_AVALON_MUTEX_MUTEX(dev->mutex_base, data);
+  201320:	20800317 	ldw	r2,12(r4)
+  201324:	11400035 	stwio	r5,0(r2)
+  
+  check = IORD_ALTERA_AVALON_MUTEX_MUTEX(dev->mutex_base);
+  201328:	20800317 	ldw	r2,12(r4)
+  20132c:	10800037 	ldwio	r2,0(r2)
+  if (ret_code)
+  {
+    ALT_SEM_POST (dev->lock);
+  }
+
+  return ret_code;
+  201330:	1144c03a 	cmpne	r2,r2,r5
+}
+  201334:	0085c83a 	sub	r2,zero,r2
+  201338:	f800283a 	ret
+
+0020133c <altera_avalon_mutex_unlock>:
+ *
+ */
+void altera_avalon_mutex_unlock( alt_mutex_dev* dev )
+{
+  alt_u32 id;
+  NIOS2_READ_CPUID(id);
+  20133c:	0005317a 	rdctl	r2,cpuid
+
+  /*
+  * This Mutex has been claimed and released since Reset so clear the Reset bit
+  * This MUST happen before we release the MUTEX
+  */
+  IOWR_ALTERA_AVALON_MUTEX_RESET(dev->mutex_base, 
+  201340:	20c00317 	ldw	r3,12(r4)
+  201344:	01400044 	movi	r5,1
+  201348:	19400135 	stwio	r5,4(r3)
+                                  ALTERA_AVALON_MUTEX_RESET_RESET_MSK);
+  IOWR_ALTERA_AVALON_MUTEX_MUTEX(dev->mutex_base, 
+  20134c:	1004943a 	slli	r2,r2,16
+  201350:	20c00317 	ldw	r3,12(r4)
+  201354:	18800035 	stwio	r2,0(r3)
+  201358:	f800283a 	ret
+
+0020135c <altera_avalon_mutex_is_mine>:
+int altera_avalon_mutex_is_mine( alt_mutex_dev* dev )
+{
+  alt_u32 id, data, owner, value;
+  int ret_code = 0;
+
+  NIOS2_READ_CPUID(id);
+  20135c:	000b317a 	rdctl	r5,cpuid
+
+  /* retrieve the contents of the mutex */
+  data = IORD_ALTERA_AVALON_MUTEX_MUTEX(dev->mutex_base);
+  201360:	20800317 	ldw	r2,12(r4)
+  201364:	10800037 	ldwio	r2,0(r2)
+  owner = (data & ALTERA_AVALON_MUTEX_MUTEX_OWNER_MSK) >> 
+              ALTERA_AVALON_MUTEX_MUTEX_OWNER_OFST;
+
+  if (owner == id) 
+  201368:	1006d43a 	srli	r3,r2,16
+  20136c:	28c0031e 	bne	r5,r3,20137c <altera_avalon_mutex_is_mine+0x20>
+ *  returns non zero if the mutex is owned by this CPU
+ */
+int altera_avalon_mutex_is_mine( alt_mutex_dev* dev )
+{
+  alt_u32 id, data, owner, value;
+  int ret_code = 0;
+  201370:	10bfffcc 	andi	r2,r2,65535
+  201374:	1004c03a 	cmpne	r2,r2,zero
+  201378:	f800283a 	ret
+  20137c:	0005883a 	mov	r2,zero
+      ret_code = 1;
+    }
+  }
+
+  return ret_code;
+}
+  201380:	f800283a 	ret
+
+00201384 <altera_avalon_mutex_first_lock>:
+int altera_avalon_mutex_first_lock( alt_mutex_dev* dev )
+{
+  alt_u32 data;
+  int ret_code = 0;
+
+  data = IORD_ALTERA_AVALON_MUTEX_RESET(dev->mutex_base);
+  201384:	20800317 	ldw	r2,12(r4)
+  201388:	10800137 	ldwio	r2,4(r2)
+  {
+    ret_code = 1;
+  }
+
+  return ret_code;
+}
+  20138c:	1080004c 	andi	r2,r2,1
+  201390:	f800283a 	ret
+
+00201394 <alt_avalon_spi_command>:
+
+int alt_avalon_spi_command(alt_u32 base, alt_u32 slave,
+                           alt_u32 write_length, const alt_u8 * write_data,
+                           alt_u32 read_length, alt_u8 * read_data,
+                           alt_u32 flags)
+{
+  201394:	d8800017 	ldw	r2,0(sp)
+  201398:	da000117 	ldw	r8,4(sp)
+  /* Warning: this function is not currently safe if called in a multi-threaded
+   * environment, something above must perform locking to make it safe if more
+   * than one thread intends to use it.
+   */
+
+  IOWR_ALTERA_AVALON_SPI_SLAVE_SEL(base, 1 << slave);
+  20139c:	00c00044 	movi	r3,1
+
+int alt_avalon_spi_command(alt_u32 base, alt_u32 slave,
+                           alt_u32 write_length, const alt_u8 * write_data,
+                           alt_u32 read_length, alt_u8 * read_data,
+                           alt_u32 flags)
+{
+  2013a0:	da400217 	ldw	r9,8(sp)
+  /* Warning: this function is not currently safe if called in a multi-threaded
+   * environment, something above must perform locking to make it safe if more
+   * than one thread intends to use it.
+   */
+
+  IOWR_ALTERA_AVALON_SPI_SLAVE_SEL(base, 1 << slave);
+  2013a4:	194a983a 	sll	r5,r3,r5
+int alt_avalon_spi_command(alt_u32 base, alt_u32 slave,
+                           alt_u32 write_length, const alt_u8 * write_data,
+                           alt_u32 read_length, alt_u8 * read_data,
+                           alt_u32 flags)
+{
+  const alt_u8 * write_end = write_data + write_length;
+  2013a8:	399d883a 	add	r14,r7,r6
+  alt_u8 * read_end = read_data + read_length;
+  2013ac:	409f883a 	add	r15,r8,r2
+  /* Warning: this function is not currently safe if called in a multi-threaded
+   * environment, something above must perform locking to make it safe if more
+   * than one thread intends to use it.
+   */
+
+  IOWR_ALTERA_AVALON_SPI_SLAVE_SEL(base, 1 << slave);
+  2013b0:	21400535 	stwio	r5,20(r4)
+  
+  /* Set the SSO bit (force chipselect) only if the toggle flag is not set */
+  if ((flags & ALT_AVALON_SPI_COMMAND_TOGGLE_SS_N) == 0) {
+  2013b4:	48c0008c 	andi	r3,r9,2
+  2013b8:	1800021e 	bne	r3,zero,2013c4 <alt_avalon_spi_command+0x30>
+    IOWR_ALTERA_AVALON_SPI_CONTROL(base, ALTERA_AVALON_SPI_CONTROL_SSO_MSK);
+  2013bc:	00c10004 	movi	r3,1024
+  2013c0:	20c00335 	stwio	r3,12(r4)
+  /*
+   * Discard any stale data present in the RXDATA register, in case
+   * previous communication was interrupted and stale data was left
+   * behind.
+   */
+  IORD_ALTERA_AVALON_SPI_RXDATA(base);
+  2013c4:	20c00037 	ldwio	r3,0(r4)
+
+  /* We must not send more than two bytes to the target before it has
+   * returned any as otherwise it will overflow. */
+  /* Unfortunately the hardware does not seem to work with credits > 1,
+   * leave it at 1 for now. */
+  alt_32 credits = 1;
+  2013c8:	00c00044 	movi	r3,1
+                           alt_u32 flags)
+{
+  const alt_u8 * write_end = write_data + write_length;
+  alt_u8 * read_end = read_data + read_length;
+
+  alt_u32 write_zeros = read_length;
+  2013cc:	1015883a 	mov	r10,r2
+  for ( ; ; )
+  {
+    
+    do
+    {
+      status = IORD_ALTERA_AVALON_SPI_STATUS(base);
+  2013d0:	22c00204 	addi	r11,r4,8
+      if (write_data < write_end)
+        IOWR_ALTERA_AVALON_SPI_TXDATA(base, *write_data++);
+      else if (write_zeros > 0)
+      {
+        write_zeros--;
+        IOWR_ALTERA_AVALON_SPI_TXDATA(base, 0);
+  2013d4:	23000104 	addi	r12,r4,4
+  for ( ; ; )
+  {
+    
+    do
+    {
+      status = IORD_ALTERA_AVALON_SPI_STATUS(base);
+  2013d8:	59400037 	ldwio	r5,0(r11)
+    }
+    while (((status & ALTERA_AVALON_SPI_STATUS_TRDY_MSK) == 0 || credits == 0) &&
+  2013dc:	2b40100c 	andi	r13,r5,64
+  2013e0:	2940200c 	andi	r5,r5,128
+            (status & ALTERA_AVALON_SPI_STATUS_RRDY_MSK) == 0);
+  2013e4:	68000126 	beq	r13,zero,2013ec <alt_avalon_spi_command+0x58>
+    
+    do
+    {
+      status = IORD_ALTERA_AVALON_SPI_STATUS(base);
+    }
+    while (((status & ALTERA_AVALON_SPI_STATUS_TRDY_MSK) == 0 || credits == 0) &&
+  2013e8:	1800031e 	bne	r3,zero,2013f8 <alt_avalon_spi_command+0x64>
+  2013ec:	283ffa26 	beq	r5,zero,2013d8 <__alt_data_end+0xfff0a3d8>
+            (status & ALTERA_AVALON_SPI_STATUS_RRDY_MSK) == 0);
+
+    if ((status & ALTERA_AVALON_SPI_STATUS_TRDY_MSK) != 0 && credits > 0)
+  2013f0:	68000e26 	beq	r13,zero,20142c <alt_avalon_spi_command+0x98>
+  2013f4:	00001e06 	br	201470 <alt_avalon_spi_command+0xdc>
+  2013f8:	00c00c0e 	bge	zero,r3,20142c <alt_avalon_spi_command+0x98>
+    {
+      credits--;
+  2013fc:	18ffffc4 	addi	r3,r3,-1
+
+      if (write_data < write_end)
+  201400:	3b80052e 	bgeu	r7,r14,201418 <alt_avalon_spi_command+0x84>
+        IOWR_ALTERA_AVALON_SPI_TXDATA(base, *write_data++);
+  201404:	3b400044 	addi	r13,r7,1
+  201408:	39c00003 	ldbu	r7,0(r7)
+  20140c:	61c00035 	stwio	r7,0(r12)
+  201410:	680f883a 	mov	r7,r13
+  201414:	00000506 	br	20142c <alt_avalon_spi_command+0x98>
+      else if (write_zeros > 0)
+  201418:	50000326 	beq	r10,zero,201428 <alt_avalon_spi_command+0x94>
+      {
+        write_zeros--;
+  20141c:	52bfffc4 	addi	r10,r10,-1
+        IOWR_ALTERA_AVALON_SPI_TXDATA(base, 0);
+  201420:	60000035 	stwio	zero,0(r12)
+  201424:	00000106 	br	20142c <alt_avalon_spi_command+0x98>
+      }
+      else
+        credits = -1024;
+  201428:	00ff0004 	movi	r3,-1024
+    };
+
+    if ((status & ALTERA_AVALON_SPI_STATUS_RRDY_MSK) != 0)
+  20142c:	283fea26 	beq	r5,zero,2013d8 <__alt_data_end+0xfff0a3d8>
+    {
+      alt_u32 rxdata = IORD_ALTERA_AVALON_SPI_RXDATA(base);
+  201430:	21400037 	ldwio	r5,0(r4)
+
+      if (read_ignore > 0)
+  201434:	30000226 	beq	r6,zero,201440 <alt_avalon_spi_command+0xac>
+        read_ignore--;
+  201438:	31bfffc4 	addi	r6,r6,-1
+  20143c:	00000206 	br	201448 <alt_avalon_spi_command+0xb4>
+      else
+        *read_data++ = (alt_u8)rxdata;
+  201440:	41400005 	stb	r5,0(r8)
+  201444:	42000044 	addi	r8,r8,1
+      credits++;
+  201448:	18c00044 	addi	r3,r3,1
+
+      if (read_ignore == 0 && read_data == read_end)
+  20144c:	303fe21e 	bne	r6,zero,2013d8 <__alt_data_end+0xfff0a3d8>
+  201450:	43ffe11e 	bne	r8,r15,2013d8 <__alt_data_end+0xfff0a3d8>
+  }
+
+  /* Wait until the interface has finished transmitting */
+  do
+  {
+    status = IORD_ALTERA_AVALON_SPI_STATUS(base);
+  201454:	58c00037 	ldwio	r3,0(r11)
+  }
+  while ((status & ALTERA_AVALON_SPI_STATUS_TMT_MSK) == 0);
+  201458:	18c0080c 	andi	r3,r3,32
+  20145c:	183ffd26 	beq	r3,zero,201454 <__alt_data_end+0xfff0a454>
+
+  /* Clear SSO (release chipselect) unless the caller is going to
+   * keep using this chip
+   */
+  if ((flags & ALT_AVALON_SPI_COMMAND_MERGE) == 0)
+  201460:	4a40004c 	andi	r9,r9,1
+  201464:	4800041e 	bne	r9,zero,201478 <alt_avalon_spi_command+0xe4>
+    IOWR_ALTERA_AVALON_SPI_CONTROL(base, 0);
+  201468:	20000335 	stwio	zero,12(r4)
+
+  return read_length;
+  20146c:	f800283a 	ret
+      status = IORD_ALTERA_AVALON_SPI_STATUS(base);
+    }
+    while (((status & ALTERA_AVALON_SPI_STATUS_TRDY_MSK) == 0 || credits == 0) &&
+            (status & ALTERA_AVALON_SPI_STATUS_RRDY_MSK) == 0);
+
+    if ((status & ALTERA_AVALON_SPI_STATUS_TRDY_MSK) != 0 && credits > 0)
+  201470:	00ffef0e 	bge	zero,r3,201430 <__alt_data_end+0xfff0a430>
+  201474:	003fe106 	br	2013fc <__alt_data_end+0xfff0a3fc>
+   */
+  if ((flags & ALT_AVALON_SPI_COMMAND_MERGE) == 0)
+    IOWR_ALTERA_AVALON_SPI_CONTROL(base, 0);
+
+  return read_length;
+}
+  201478:	f800283a 	ret
+
+0020147c <alt_dcache_flush_all>:
+void alt_dcache_flush_all (void)
+{
+#if NIOS2_DCACHE_SIZE > 0
+  char* i;
+  
+  for (i = (char*) 0; i < (char*) NIOS2_DCACHE_SIZE; i+= NIOS2_DCACHE_LINE_SIZE)
+  20147c:	0005883a 	mov	r2,zero
+  201480:	00c10004 	movi	r3,1024
+  { 
+    __asm__ volatile ("flushd (%0)" :: "r" (i));
+  201484:	1000003b 	flushd	0(r2)
+void alt_dcache_flush_all (void)
+{
+#if NIOS2_DCACHE_SIZE > 0
+  char* i;
+  
+  for (i = (char*) 0; i < (char*) NIOS2_DCACHE_SIZE; i+= NIOS2_DCACHE_LINE_SIZE)
+  201488:	10800804 	addi	r2,r2,32
+  20148c:	10fffd1e 	bne	r2,r3,201484 <__alt_data_end+0xfff0a484>
+  { 
+    __asm__ volatile ("flushd (%0)" :: "r" (i));
+  }
+#endif /* NIOS2_DCACHE_SIZE > 0 */
+}
+  201490:	f800283a 	ret
+
+00201494 <alt_dev_llist_insert>:
+{
+  /*
+   * check that the device exists, and that it has a valid name.
+   */
+
+  if (!dev || !dev->name)
+  201494:	20000226 	beq	r4,zero,2014a0 <alt_dev_llist_insert+0xc>
+  201498:	20800217 	ldw	r2,8(r4)
+  20149c:	1000101e 	bne	r2,zero,2014e0 <alt_dev_llist_insert+0x4c>
+  2014a0:	d0a00717 	ldw	r2,-32740(gp)
+  2014a4:	10000926 	beq	r2,zero,2014cc <alt_dev_llist_insert+0x38>
+/*
+ *
+ */
+
+int alt_dev_llist_insert (alt_dev_llist* dev, alt_llist* list)
+{
+  2014a8:	deffff04 	addi	sp,sp,-4
+  2014ac:	dfc00015 	stw	ra,0(sp)
+  2014b0:	103ee83a 	callr	r2
+   * check that the device exists, and that it has a valid name.
+   */
+
+  if (!dev || !dev->name)
+  {
+    ALT_ERRNO = EINVAL;
+  2014b4:	00c00584 	movi	r3,22
+  2014b8:	10c00015 	stw	r3,0(r2)
+    return -EINVAL;
+  2014bc:	00bffa84 	movi	r2,-22
+   */
+  
+  alt_llist_insert(list, &dev->llist);
+
+  return 0;  
+}
+  2014c0:	dfc00017 	ldw	ra,0(sp)
+  2014c4:	dec00104 	addi	sp,sp,4
+  2014c8:	f800283a 	ret
+  2014cc:	d0a05804 	addi	r2,gp,-32416
+   * check that the device exists, and that it has a valid name.
+   */
+
+  if (!dev || !dev->name)
+  {
+    ALT_ERRNO = EINVAL;
+  2014d0:	00c00584 	movi	r3,22
+  2014d4:	10c00015 	stw	r3,0(r2)
+    return -EINVAL;
+  2014d8:	00bffa84 	movi	r2,-22
+   */
+  
+  alt_llist_insert(list, &dev->llist);
+
+  return 0;  
+}
+  2014dc:	f800283a 	ret
+
+static ALT_INLINE void ALT_ALWAYS_INLINE alt_llist_insert(alt_llist* list, 
+                alt_llist* entry)
+{
+  entry->previous = list;
+  entry->next     = list->next;
+  2014e0:	28800017 	ldw	r2,0(r5)
+ */
+
+static ALT_INLINE void ALT_ALWAYS_INLINE alt_llist_insert(alt_llist* list, 
+                alt_llist* entry)
+{
+  entry->previous = list;
+  2014e4:	21400115 	stw	r5,4(r4)
+  entry->next     = list->next;
+  2014e8:	20800015 	stw	r2,0(r4)
+
+  list->next->previous = entry;
+  2014ec:	28800017 	ldw	r2,0(r5)
+  2014f0:	11000115 	stw	r4,4(r2)
+  list->next           = entry;
+  2014f4:	29000015 	stw	r4,0(r5)
+   * register the device.
+   */
+  
+  alt_llist_insert(list, &dev->llist);
+
+  return 0;  
+  2014f8:	0005883a 	mov	r2,zero
+  2014fc:	f800283a 	ret
+
+00201500 <alt_find_dev>:
+ * "name" must be an exact match for the devices registered name for a match to
+ * be found.
+ */
+ 
+alt_dev* alt_find_dev(const char* name, alt_llist* llist)
+{
+  201500:	defffb04 	addi	sp,sp,-20
+  201504:	dcc00315 	stw	r19,12(sp)
+  201508:	dc800215 	stw	r18,8(sp)
+  20150c:	dc400115 	stw	r17,4(sp)
+  201510:	dc000015 	stw	r16,0(sp)
+  201514:	dfc00415 	stw	ra,16(sp)
+  201518:	2027883a 	mov	r19,r4
+  20151c:	2823883a 	mov	r17,r5
+  alt_dev* next = (alt_dev*) llist->next;
+  201520:	2c000017 	ldw	r16,0(r5)
+  alt_32 len;
+
+  len  = strlen(name) + 1;
+  201524:	0200d7c0 	call	200d7c <strlen>
+  201528:	14800044 	addi	r18,r2,1
+  /*
+   * Check each list entry in turn, until a match is found, or we reach the
+   * end of the list (i.e. next winds up pointing back to the list head).
+   */ 
+
+  while (next != (alt_dev*) llist)
+  20152c:	84400726 	beq	r16,r17,20154c <alt_find_dev+0x4c>
+    /* 
+     * memcmp() is used here rather than strcmp() in order to reduce the size
+     * of the executable.
+     */
+
+    if (!memcmp (next->name, name, len))
+  201530:	81000217 	ldw	r4,8(r16)
+  201534:	900d883a 	mov	r6,r18
+  201538:	980b883a 	mov	r5,r19
+  20153c:	02016340 	call	201634 <memcmp>
+  201540:	10000426 	beq	r2,zero,201554 <alt_find_dev+0x54>
+    {
+      /* match found */
+
+      return next;
+    }
+    next = (alt_dev*) next->llist.next;
+  201544:	84000017 	ldw	r16,0(r16)
+  201548:	003ff806 	br	20152c <__alt_data_end+0xfff0a52c>
+  }
+  
+  /* No match found */
+  
+  return NULL;
+  20154c:	0005883a 	mov	r2,zero
+  201550:	00000106 	br	201558 <alt_find_dev+0x58>
+  201554:	8005883a 	mov	r2,r16
+}
+  201558:	dfc00417 	ldw	ra,16(sp)
+  20155c:	dcc00317 	ldw	r19,12(sp)
+  201560:	dc800217 	ldw	r18,8(sp)
+  201564:	dc400117 	ldw	r17,4(sp)
+  201568:	dc000017 	ldw	r16,0(sp)
+  20156c:	dec00504 	addi	sp,sp,20
+  201570:	f800283a 	ret
+
+00201574 <alt_icache_flush_all>:
+ */
+
+void alt_icache_flush_all (void)
+{
+#if NIOS2_ICACHE_SIZE > 0
+  alt_icache_flush (0, NIOS2_ICACHE_SIZE);
+  201574:	01440004 	movi	r5,4096
+  201578:	0009883a 	mov	r4,zero
+  20157c:	02015fc1 	jmpi	2015fc <alt_icache_flush>
+
+00201580 <alt_exception_cause_generated_bad_addr>:
+ *         0: BADADDR is not valid
+ */
+int 
+alt_exception_cause_generated_bad_addr(alt_exception_cause cause)
+{
+  switch (cause) {
+  201580:	213ffe84 	addi	r4,r4,-6
+  201584:	008003c4 	movi	r2,15
+  201588:	11001636 	bltu	r2,r4,2015e4 <alt_exception_cause_generated_bad_addr+0x64>
+  20158c:	200890ba 	slli	r4,r4,2
+  201590:	00800834 	movhi	r2,32
+  201594:	10856904 	addi	r2,r2,5540
+  201598:	2089883a 	add	r4,r4,r2
+  20159c:	20800017 	ldw	r2,0(r4)
+  2015a0:	1000683a 	jmp	r2
+  2015a4:	002015ec 	andhi	zero,zero,32855
+  2015a8:	002015ec 	andhi	zero,zero,32855
+  2015ac:	002015e4 	muli	zero,zero,-32681
+  2015b0:	002015e4 	muli	zero,zero,-32681
+  2015b4:	002015e4 	muli	zero,zero,-32681
+  2015b8:	002015ec 	andhi	zero,zero,32855
+  2015bc:	002015e4 	muli	zero,zero,-32681
+  2015c0:	002015e4 	muli	zero,zero,-32681
+  2015c4:	002015ec 	andhi	zero,zero,32855
+  2015c8:	002015ec 	andhi	zero,zero,32855
+  2015cc:	002015e4 	muli	zero,zero,-32681
+  2015d0:	002015ec 	andhi	zero,zero,32855
+  2015d4:	002015e4 	muli	zero,zero,-32681
+  2015d8:	002015e4 	muli	zero,zero,-32681
+  2015dc:	002015e4 	muli	zero,zero,-32681
+  2015e0:	002015ec 	andhi	zero,zero,32855
+  case NIOS2_EXCEPTION_ECC_DATA_ERR:
+    return 1;
+
+  case NIOS2_EXCEPTION_TLB_MISS:
+  case NIOS2_EXCEPTION_ECC_TLB_ERR:
+    return 0;
+  2015e4:	0005883a 	mov	r2,zero
+  2015e8:	f800283a 	ret
+  case NIOS2_EXCEPTION_MISALIGNED_TARGET_PC:
+  case NIOS2_EXCEPTION_TLB_READ_PERM_VIOLATION:
+  case NIOS2_EXCEPTION_TLB_WRITE_PERM_VIOLATION:
+  case NIOS2_EXCEPTION_MPU_DATA_REGION_VIOLATION:
+  case NIOS2_EXCEPTION_ECC_DATA_ERR:
+    return 1;
+  2015ec:	00800044 	movi	r2,1
+    return 0;
+
+  default:
+    return 0;
+  }
+}
+  2015f0:	f800283a 	ret
+
+002015f4 <altera_nios2_gen2_irq_init>:
+ * To initialize the internal interrupt controller, just clear the IENABLE
+ * register so that all possible IRQs are disabled.
+ */
+void altera_nios2_gen2_irq_init(void) 
+{
+    NIOS2_WRITE_IENABLE(0);
+  2015f4:	000170fa 	wrctl	ienable,zero
+  2015f8:	f800283a 	ret
+
+002015fc <alt_icache_flush>:
+  if (len > NIOS2_ICACHE_SIZE)
+  {
+    len = NIOS2_ICACHE_SIZE;
+  }
+
+  end = ((char*) start) + len;
+  2015fc:	00840004 	movi	r2,4096
+  201600:	1140012e 	bgeu	r2,r5,201608 <alt_icache_flush+0xc>
+  201604:	100b883a 	mov	r5,r2
+  201608:	214b883a 	add	r5,r4,r5
+
+  for (i = start; i < end; i+= NIOS2_ICACHE_LINE_SIZE)
+  20160c:	2005883a 	mov	r2,r4
+  201610:	1140032e 	bgeu	r2,r5,201620 <alt_icache_flush+0x24>
+  { 
+    __asm__ volatile ("flushi %0" :: "r" (i)); 
+  201614:	1000603a 	flushi	r2
+    len = NIOS2_ICACHE_SIZE;
+  }
+
+  end = ((char*) start) + len;
+
+  for (i = start; i < end; i+= NIOS2_ICACHE_LINE_SIZE)
+  201618:	10800804 	addi	r2,r2,32
+  20161c:	003ffc06 	br	201610 <__alt_data_end+0xfff0a610>
+   * For an unaligned flush request, we've got one more line left.
+   * Note that this is dependent on NIOS2_ICACHE_LINE_SIZE to be a 
+   * multiple of 2 (which it always is).
+   */
+
+  if (((alt_u32) start) & (NIOS2_ICACHE_LINE_SIZE - 1))
+  201620:	210007cc 	andi	r4,r4,31
+  201624:	20000126 	beq	r4,zero,20162c <alt_icache_flush+0x30>
+  {
+    __asm__ volatile ("flushi %0" :: "r" (i));
+  201628:	1000603a 	flushi	r2
+  /* 
+   * Having flushed the cache, flush any stale instructions in the 
+   * pipeline 
+   */
+
+  __asm__ volatile ("flushp");
+  20162c:	0000203a 	flushp
+  201630:	f800283a 	ret
+
+00201634 <memcmp>:
+  201634:	218d883a 	add	r6,r4,r6
+  201638:	21800826 	beq	r4,r6,20165c <memcmp+0x28>
+  20163c:	20800003 	ldbu	r2,0(r4)
+  201640:	28c00003 	ldbu	r3,0(r5)
+  201644:	10c00226 	beq	r2,r3,201650 <memcmp+0x1c>
+  201648:	10c5c83a 	sub	r2,r2,r3
+  20164c:	f800283a 	ret
+  201650:	21000044 	addi	r4,r4,1
+  201654:	29400044 	addi	r5,r5,1
+  201658:	003ff706 	br	201638 <__alt_data_end+0xfff0a638>
+  20165c:	0005883a 	mov	r2,zero
+  201660:	f800283a 	ret
